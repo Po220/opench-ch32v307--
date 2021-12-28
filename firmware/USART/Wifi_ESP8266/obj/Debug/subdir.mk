@@ -1,0 +1,20 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+C_SRCS += \
+D:/data/百家资料/WCH沁恒/CH32V307EVT/EVT/VMTest/SRC/Debug/debug.c 
+
+OBJS += \
+./Debug/debug.o 
+
+C_DEPS += \
+./Debug/debug.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+Debug/debug.o: D:/data/百家资料/WCH沁恒/CH32V307EVT/EVT/VMTest/SRC/Debug/debug.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\百家资料\WCH沁恒\CH32V307EVT\EVT\VMTest\SRC\Debug" -I"D:\data\百家资料\WCH沁恒\CH32V307EVT\EVT\VMTest\SRC\Core" -I"D:\data\百家资料\WCH沁恒\CH32V307EVT\EVT\VMTest\USART\Wifi_ESP8266\User" -I"D:\data\百家资料\WCH沁恒\CH32V307EVT\EVT\VMTest\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+
