@@ -1,5 +1,5 @@
 ################################################################################
-# 自动生成的文件。不要编辑！
+# Automatically-generated file. Do not edit!
 ################################################################################
 
 -include ../makefile.init
@@ -47,12 +47,12 @@ SECONDARY_SIZE += \
 KEY_TEST.siz \
 
 
-# 所有目标
+# All Target
 all: KEY_TEST.elf secondary-outputs
 
-# 工具调用
+# Tool invocations
 KEY_TEST.elf: $(OBJS) $(USER_OBJS)
-	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "C:\Users\zhang\Desktop\CH32V307\demo\KEY_TEST\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"KEY_TEST.map" --specs=nano.specs --specs=nosys.specs -o "KEY_TEST.elf" $(OBJS) $(USER_OBJS) $(LIBS)
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"KEY_TEST.map" --specs=nano.specs --specs=nosys.specs -o "KEY_TEST.elf" $(OBJS) $(USER_OBJS) $(LIBS)
 	@	@
 KEY_TEST.hex: KEY_TEST.elf
 	@	riscv-none-embed-objcopy -O ihex "KEY_TEST.elf"  "KEY_TEST.hex"
@@ -63,7 +63,7 @@ KEY_TEST.lst: KEY_TEST.elf
 KEY_TEST.siz: KEY_TEST.elf
 	@	riscv-none-embed-size --format=berkeley "KEY_TEST.elf"
 	@	@
-# 其他目标
+# Other Targets
 clean:
 	-$(RM) $(ASM_UPPER_DEPS)$(OBJS)$(SECONDARY_FLASH)$(SECONDARY_LIST)$(SECONDARY_SIZE)$(ASM_DEPS)$(S_DEPS)$(S_UPPER_DEPS)$(C_DEPS) KEY_TEST.elf
 	-@

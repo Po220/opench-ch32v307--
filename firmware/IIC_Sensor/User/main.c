@@ -10,19 +10,6 @@
 #include "MPU6050.h"
 
 
-
-void LED_GPIO_Init(void)
-{
-    GPIO_InitTypeDef  GPIO_InitStructure;
-
-    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOE, ENABLE);
-
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_12;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
-    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
-    GPIO_Init(GPIOE, &GPIO_InitStructure);
-    GPIO_SetBits(GPIOE,GPIO_Pin_12);
-}
 /*******************************************************************************
 * Function Name  : main
 * Description    : Main program.
@@ -45,7 +32,6 @@ int main(void)
 	printf("SystemClk:%d\r\n",SystemCoreClock);
 
     lcd_init();
-    LED_GPIO_Init();
 
     lcd_set_color(BLACK,WHITE);
     lcd_show_string(50, 0, 32,"openCH.io");
@@ -103,36 +89,32 @@ int main(void)
 		lcd_set_color(BLACK,GREEN);
 		lcd_show_string(30, 192, 16,"Temperature : %5d", (int)(temperature));
 		lcd_show_string(30, 208, 16,"Humidity    : %5d", (int)(humidity));
-		for (int j = 0; j < 20; j++) {
 
-            printf("read AP3216\r\n");
-            AP3216C_ReadData(&ir, &ps, &als);       //读取数据
-            lcd_set_color(BLACK,WHITE);
-            lcd_show_string(0, 48, 16,"AP3216C");
-            lcd_set_color(BLACK,GREEN);
-            lcd_show_string(30, 64, 16,"IR : %5d", ir);   //IR
-            lcd_show_string(30, 80, 16,"PS : %5d", ps);   //PS
-            lcd_show_string(30, 96, 16,"ALS: %5d", als);  //ALS
+        printf("read AP3216\r\n");
+        AP3216C_ReadData(&ir, &ps, &als);       //读取数据
+        lcd_set_color(BLACK,WHITE);
+        lcd_show_string(0, 48, 16,"AP3216C");
+        lcd_set_color(BLACK,GREEN);
+        lcd_show_string(30, 64, 16,"IR : %5d", ir);   //IR
+        lcd_show_string(30, 80, 16,"PS : %5d", ps);   //PS
+        lcd_show_string(30, 96, 16,"ALS: %5d", als);  //ALS
 
+        printf("read MPU6050 TEMP start\r\n");
+        temp=MPU_Get_Temperature(); //获得温度
+        printf("read MPU6050 Acc start\r\n");
+        MPU_Get_Accelerometer(&aacx,&aacy,&aacz);   //获得加速度原始数据
+        printf("read MPU6050 GRY start\r\n");
+        MPU_Get_Gyroscope(&gyrox,&gyroy,&gyroz);    //获得陀螺仪原始数据
+        lcd_set_color(BLACK,WHITE);
+        lcd_show_string(0, 112, 16,"MPU6050   temp : %5d", temp);
+        lcd_set_color(BLACK,GREEN);
+        lcd_show_string(30, 128, 16,"X : %6d", aacx);
+        lcd_show_string(30, 144, 16,"Y : %6d", aacy);
+        lcd_show_string(30, 160, 16,"Z : %6d", aacz);
+        lcd_show_string(128, 128, 16,"GX : %6d", gyrox);
+        lcd_show_string(128, 144, 16,"GY : %6d", gyroy);
+        lcd_show_string(128, 160, 16,"GZ : %6d", gyroz);
 
-            printf("read MPU6050 TEMP start\r\n");
-            temp=MPU_Get_Temperature(); //获得温度
-            printf("read MPU6050 Acc start\r\n");
-            MPU_Get_Accelerometer(&aacx,&aacy,&aacz);   //获得加速度原始数据
-            printf("read MPU6050 GRY start\r\n");
-            MPU_Get_Gyroscope(&gyrox,&gyroy,&gyroz);    //获得陀螺仪原始数据
-            lcd_set_color(BLACK,WHITE);
-            lcd_show_string(0, 112, 16,"MPU6050   temp : %5d", temp);
-            lcd_set_color(BLACK,GREEN);
-            lcd_show_string(30, 128, 16,"X : %6d", aacx);
-            lcd_show_string(30, 144, 16,"Y : %6d", aacy);
-            lcd_show_string(30, 160, 16,"Z : %6d", aacz);
-            lcd_show_string(128, 128, 16,"GX : %6d", gyrox);
-            lcd_show_string(128, 144, 16,"GY : %6d", gyroy);
-            lcd_show_string(128, 160, 16,"GZ : %6d", gyroz);
-
-            GPIO_WriteBit(GPIOE, GPIO_Pin_12, (i==0) ? (i=Bit_SET):(i=Bit_RESET));
-		}
 	}
 
 }

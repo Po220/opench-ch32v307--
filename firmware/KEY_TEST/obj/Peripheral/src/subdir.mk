@@ -1,35 +1,35 @@
 ################################################################################
-# 自动生成的文件。不要编辑！
+# Automatically-generated file. Do not edit!
 ################################################################################
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
-../Peripheral/src/ch32v30x_adc.c \
-../Peripheral/src/ch32v30x_bkp.c \
-../Peripheral/src/ch32v30x_can.c \
-../Peripheral/src/ch32v30x_crc.c \
-../Peripheral/src/ch32v30x_dac.c \
-../Peripheral/src/ch32v30x_dbgmcu.c \
-../Peripheral/src/ch32v30x_dma.c \
-../Peripheral/src/ch32v30x_dvp.c \
-../Peripheral/src/ch32v30x_eth.c \
-../Peripheral/src/ch32v30x_exti.c \
-../Peripheral/src/ch32v30x_flash.c \
-../Peripheral/src/ch32v30x_fsmc.c \
-../Peripheral/src/ch32v30x_gpio.c \
-../Peripheral/src/ch32v30x_i2c.c \
-../Peripheral/src/ch32v30x_iwdg.c \
-../Peripheral/src/ch32v30x_misc.c \
-../Peripheral/src/ch32v30x_opa.c \
-../Peripheral/src/ch32v30x_pwr.c \
-../Peripheral/src/ch32v30x_rcc.c \
-../Peripheral/src/ch32v30x_rng.c \
-../Peripheral/src/ch32v30x_rtc.c \
-../Peripheral/src/ch32v30x_sdio.c \
-../Peripheral/src/ch32v30x_spi.c \
-../Peripheral/src/ch32v30x_tim.c \
-../Peripheral/src/ch32v30x_usart.c \
-../Peripheral/src/ch32v30x_wwdg.c 
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_adc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_bkp.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_can.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_crc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dac.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dbgmcu.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dma.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dvp.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_eth.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_exti.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_flash.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_fsmc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_gpio.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_i2c.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_iwdg.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_misc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_opa.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_pwr.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rcc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rng.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rtc.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_sdio.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_spi.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_tim.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_usart.c \
+D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_wwdg.c 
 
 OBJS += \
 ./Peripheral/src/ch32v30x_adc.o \
@@ -89,7 +89,82 @@ C_DEPS += \
 
 
 # Each subdirectory must supply rules for building sources it contributes
-Peripheral/src/%.o: ../Peripheral/src/%.c
-	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"C:\Users\zhang\Desktop\CH32V307\demo\KEY_TEST\Debug" -I"C:\Users\zhang\Desktop\CH32V307\demo\KEY_TEST\Core" -I"C:\Users\zhang\Desktop\CH32V307\demo\KEY_TEST\User" -I"C:\Users\zhang\Desktop\CH32V307\demo\KEY_TEST\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+Peripheral/src/ch32v30x_adc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_adc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_bkp.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_bkp.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_can.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_can.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_crc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_crc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_dac.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dac.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_dbgmcu.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dbgmcu.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_dma.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dma.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_dvp.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_dvp.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_eth.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_eth.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_exti.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_exti.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_flash.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_flash.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_fsmc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_fsmc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_gpio.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_gpio.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_i2c.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_i2c.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_iwdg.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_iwdg.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_misc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_misc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_opa.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_opa.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_pwr.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_pwr.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_rcc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rcc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_rng.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rng.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_rtc.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_rtc.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_sdio.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_sdio.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_spi.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_spi.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_tim.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_tim.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_usart.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_usart.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
+	@	@
+Peripheral/src/ch32v30x_wwdg.o: D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Peripheral/src/ch32v30x_wwdg.c
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Debug" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Core" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\KEY_TEST\User" -I"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Peripheral\inc" -std=gnu99 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -c -o "$@" "$<"
 	@	@
 

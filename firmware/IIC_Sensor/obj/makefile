@@ -52,7 +52,7 @@ all: IIC_Sensor.elf secondary-outputs
 
 # Tool invocations
 IIC_Sensor.elf: $(OBJS) $(USER_OBJS)
-	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\IIC-Sensor\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"IIC_Sensor.map" --specs=nano.specs --specs=nosys.specs  -o "IIC_Sensor.elf" $(OBJS) $(USER_OBJS) $(LIBS) -lprintfloat -lprintf
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"IIC_Sensor.map" --specs=nano.specs --specs=nosys.specs  -o "IIC_Sensor.elf" $(OBJS) $(USER_OBJS) $(LIBS) -lprintfloat -lprintf
 	@	@
 IIC_Sensor.hex: IIC_Sensor.elf
 	@	riscv-none-embed-objcopy -O ihex "IIC_Sensor.elf"  "IIC_Sensor.hex"

@@ -26,7 +26,6 @@
 #define  LCD_CMD         ((u32)0x6001FFFF)
 #define  LCD_DATA        ((u32)0x60020000)
 
-
 #define LCD_W 240
 #define LCD_H 240
 
@@ -50,6 +49,7 @@
 #define GRAY187          0XBDD7
 #define GRAY240          0XF79E
 #define LGRAY            0XC618
+
 
 void lcd_clear(u16 color);
 void lcd_address_set(u16 x1, u16 y1, u16 x2, u16 y2);

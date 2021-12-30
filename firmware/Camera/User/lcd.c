@@ -12,6 +12,7 @@
 
 
 
+
 #define LCD_CLEAR_SEND_NUMBER 5760
 
 u16 BACK_COLOR = BLACK, FORE_COLOR = WHITE;
@@ -72,18 +73,17 @@ void lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOE, &GPIO_InitStructure);
 
-    /*   RS PD12  */
+    /*   RS--D12  */
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_12;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    /* CS: PD11*/
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_11;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
+    /* CS: PD7*/
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
-    GPIO_ResetBits(GPIOD,GPIO_Pin_11);
 
     readWriteTiming.FSMC_AddressSetupTime = 0x01;
     readWriteTiming.FSMC_AddressHoldTime = 0x00;
@@ -122,7 +122,51 @@ void lcd_fsmc_init(void)
 
 }
 
+/*******************************************************************************
+* Function Name  : TIM1_PWMOut_Init
+* Description    : Initializes TIM1 PWM output.
+* Input          : arr: the period value.
+*                  psc: the prescaler value.
+*                                    ccp: the pulse value.
+* Return         : None
+*******************************************************************************/
+void TIM1_PWMOut_Init( u16 arr, u16 psc, u16 ccp )
+{
+    GPIO_InitTypeDef GPIO_InitStructure;
+    TIM_OCInitTypeDef TIM_OCInitStructure;
+    TIM_TimeBaseInitTypeDef TIM_TimeBaseInitStructure;
 
+    RCC_APB2PeriphClockCmd( RCC_APB2Periph_GPIOB | RCC_APB2Periph_TIM1, ENABLE );
+
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_14;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_Init( GPIOB, &GPIO_InitStructure );
+
+    TIM_TimeBaseInitStructure.TIM_Period = arr;
+    TIM_TimeBaseInitStructure.TIM_Prescaler = psc;
+    TIM_TimeBaseInitStructure.TIM_ClockDivision = TIM_CKD_DIV1;
+    TIM_TimeBaseInitStructure.TIM_CounterMode = TIM_CounterMode_Up;
+    TIM_TimeBaseInit( TIM1, &TIM_TimeBaseInitStructure);
+
+#if (PWM_MODE == PWM_MODE1)
+  TIM_OCInitStructure.TIM_OCMode = TIM_OCMode_PWM1;
+
+#elif (PWM_MODE == PWM_MODE2)
+    TIM_OCInitStructure.TIM_OCMode = TIM_OCMode_PWM2;
+
+#endif
+
+    TIM_OCInitStructure.TIM_OutputState = TIM_OutputState_Enable;
+    TIM_OCInitStructure.TIM_Pulse = ccp;
+    TIM_OCInitStructure.TIM_OCPolarity = TIM_OCPolarity_High;
+    TIM_OC1Init( TIM1, &TIM_OCInitStructure );
+
+    TIM_CtrlPWMOutputs(TIM1, ENABLE );
+    TIM_OC1PreloadConfig( TIM1, TIM_OCPreload_Disable );
+    TIM_ARRPreloadConfig( TIM1, ENABLE );
+    TIM_Cmd( TIM1, ENABLE );
+}
 
 void lcd_gpio_init(void)
 {
@@ -141,7 +185,6 @@ void lcd_gpio_init(void)
     //wait at least 100ms for reset
     delay_ms(100);
     GPIO_SetBits(GPIOD,GPIO_Pin_13);
-//    TIM1_PWMOut_Init( 1000, 48000-1, 50 );
 }
 
 void lcd_init(void)
@@ -157,7 +200,7 @@ void lcd_init(void)
     id <<= 8;
     id |= lcd_read_data();     //读取0X52
 
-//    printf("id = %x\r\n",id);
+    printf("id = %x\r\n",id);
     delay_ms(50);
 
     /* Memory Data Access Control */
@@ -239,7 +282,7 @@ void lcd_init(void)
     /* wait for power stability */
     delay_ms(100);
 
-    lcd_clear(WHITE);
+    lcd_clear(BLACK);
 
     /* display on */
     GPIO_SetBits(GPIOB,GPIO_Pin_14);
@@ -439,8 +482,6 @@ void lcd_draw_line(u16 x1, u16 y1, u16 x2, u16 y2)
             line_buf[2 * i + 1] = FORE_COLOR;
         }
 
-//        rt_pin_write(LCD_DC_PIN, PIN_HIGH);
-//        rt_spi_send(spi_dev_lcd, line_buf, (x2 - x1) * 2);
         for(i=0;i<(x2-x1)*2;i++)
         {
             *(__IO u8*)LCD_DATA=line_buf[i];
@@ -711,8 +752,6 @@ void lcd_show_string(u16 x, u16 y, u32 size, const char *fmt, ...)
 void lcd_show_image(u16 x, u16 y, u16 length, u16 wide, const u8 *p)
 {
     u16 i=0;
-//    RT_ASSERT(p);
-
     if (x + length > LCD_W || y + wide > LCD_H)
     {
         printf("Error");
@@ -720,8 +759,6 @@ void lcd_show_image(u16 x, u16 y, u16 length, u16 wide, const u8 *p)
 
     lcd_address_set(x, y, x + length - 1, y + wide - 1);
 
-//    rt_pin_write(LCD_DC_PIN, PIN_HIGH);
-//    rt_spi_send(spi_dev_lcd, p, length * wide * 2);
 
     for(i=0;i<length * wide * 2;i++)
     {

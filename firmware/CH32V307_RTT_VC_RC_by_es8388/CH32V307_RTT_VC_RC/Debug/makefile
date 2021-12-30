@@ -1,5 +1,5 @@
 ################################################################################
-# 自动生成的文件。不要编辑！
+# Automatically-generated file. Do not edit!
 ################################################################################
 
 -include ../makefile.init
@@ -28,6 +28,9 @@ RM := rm -rf
 -include objects.mk
 
 ifneq ($(MAKECMDGOALS),clean)
+ifneq ($(strip $(ASM_UPPER_DEPS)),)
+-include $(ASM_UPPER_DEPS)
+endif
 ifneq ($(strip $(ASM_DEPS)),)
 -include $(ASM_DEPS)
 endif
@@ -55,27 +58,26 @@ SECONDARY_SIZE += \
 rtthread.siz \
 
 
-# 所有目标
+# All Target
 all: rtthread.elf secondary-outputs
 
-# 工具调用
+# Tool invocations
 rtthread.elf: $(OBJS) $(USER_OBJS)
-	riscv-none-embed-gcc -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\CH32V307_RTT_VC_RC_by_es8388\CH32V307_RTT_VC_RC\link.lds" -nostartfiles -Xlinker --gc-sections -L"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\CH32V307_RTT_VC_RC_by_es8388\CH32V307_RTT_VC_RC\applications" -Wl,-Map,"rtthread.map" -Xlinker --cref --specs=nano.specs --specs=nosys.specs -march=rv32imafc -mabi=ilp32f -msmall-data-limit=8 -mno-save-restore -Os -fno-common -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized -nostartfiles -o "rtthread.elf" $(OBJS) $(USER_OBJS) $(LIBS)
-
+	@	@	riscv-none-embed-gcc -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\CH32V307_RTT_VC_RC_by_es8388\CH32V307_RTT_VC_RC\link.lds" -nostartfiles -Xlinker --gc-sections -L"D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\CH32V307_RTT_VC_RC_by_es8388\CH32V307_RTT_VC_RC\applications" -Wl,-Map,"rtthread.map" -Xlinker --cref --specs=nano.specs --specs=nosys.specs -march=rv32imafc -mabi=ilp32f -msmall-data-limit=8 -mno-save-restore -Os -fno-common -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized -nostartfiles -o "rtthread.elf" $(OBJS) $(USER_OBJS) $(LIBS)
+	@	@
 rtthread.bin: rtthread.elf
-	riscv-none-embed-objcopy -O binary "rtthread.elf"  "rtthread.bin"
-
+	@	riscv-none-embed-objcopy -O binary "rtthread.elf"  "rtthread.bin"
+	@	@
 rtthread.lst: rtthread.elf
-	riscv-none-embed-objdump --all-headers --demangle --disassemble "rtthread.elf" > "rtthread.lst"
-
+	@	riscv-none-embed-objdump --all-headers --demangle --disassemble "rtthread.elf" > "rtthread.lst"
+	@	@
 rtthread.siz: rtthread.elf
-	riscv-none-embed-size --format=berkeley "rtthread.elf"
-
-# 其他目标
+	@	riscv-none-embed-size --format=berkeley "rtthread.elf"
+	@	@
+# Other Targets
 clean:
-	-$(RM) $(OBJS)$(SECONDARY_FLASH)$(SECONDARY_LIST)$(SECONDARY_SIZE)$(ASM_DEPS)$(S_DEPS)$(S_UPPER_DEPS)$(C_DEPS) rtthread.elf
-	-@echo ' '
-
+	-$(RM) $(ASM_UPPER_DEPS)$(OBJS)$(SECONDARY_FLASH)$(SECONDARY_LIST)$(SECONDARY_SIZE)$(ASM_DEPS)$(S_DEPS)$(S_UPPER_DEPS)$(C_DEPS) rtthread.elf
+	-@
 secondary-outputs: $(SECONDARY_FLASH) $(SECONDARY_LIST) $(SECONDARY_SIZE)
 
 .PHONY: all clean dependents

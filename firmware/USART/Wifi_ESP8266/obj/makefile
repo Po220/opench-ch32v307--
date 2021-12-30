@@ -52,7 +52,7 @@ all: Wifi_ESP8266.elf secondary-outputs
 
 # Tool invocations
 Wifi_ESP8266.elf: $(OBJS) $(USER_OBJS)
-	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\百家资料\WCH沁恒\CH32V307EVT\EVT\VMTest\SRC\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"Wifi_ESP8266.map" --specs=nano.specs --specs=nosys.specs -o "Wifi_ESP8266.elf" $(OBJS) $(USER_OBJS) $(LIBS)
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"Wifi_ESP8266.map" --specs=nano.specs --specs=nosys.specs -o "Wifi_ESP8266.elf" $(OBJS) $(USER_OBJS) $(LIBS)
 	@	@
 Wifi_ESP8266.hex: Wifi_ESP8266.elf
 	@	riscv-none-embed-objcopy -O ihex "Wifi_ESP8266.elf"  "Wifi_ESP8266.hex"
