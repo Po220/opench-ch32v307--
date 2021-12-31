@@ -243,8 +243,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000      0x150 ./Peripheral/src/ch32v30x_adc.o
  .debug_ranges  0x0000000000000000      0x178 ./Peripheral/src/ch32v30x_adc.o
- .debug_line    0x0000000000000000     0x1901 ./Peripheral/src/ch32v30x_adc.o
- .debug_str     0x0000000000000000      0xc1f ./Peripheral/src/ch32v30x_adc.o
+ .debug_line    0x0000000000000000     0x1934 ./Peripheral/src/ch32v30x_adc.o
+ .debug_str     0x0000000000000000      0xc60 ./Peripheral/src/ch32v30x_adc.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_adc.o
  .debug_frame   0x0000000000000000      0x2c4 ./Peripheral/src/ch32v30x_adc.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_bkp.o
@@ -280,8 +280,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x78 ./Peripheral/src/ch32v30x_bkp.o
  .debug_ranges  0x0000000000000000       0x68 ./Peripheral/src/ch32v30x_bkp.o
- .debug_line    0x0000000000000000      0x6f8 ./Peripheral/src/ch32v30x_bkp.o
- .debug_str     0x0000000000000000      0xaad ./Peripheral/src/ch32v30x_bkp.o
+ .debug_line    0x0000000000000000      0x72b ./Peripheral/src/ch32v30x_bkp.o
+ .debug_str     0x0000000000000000      0xaee ./Peripheral/src/ch32v30x_bkp.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_bkp.o
  .debug_frame   0x0000000000000000       0xec ./Peripheral/src/ch32v30x_bkp.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_can.o
@@ -341,8 +341,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0xd8 ./Peripheral/src/ch32v30x_can.o
  .debug_ranges  0x0000000000000000       0xf8 ./Peripheral/src/ch32v30x_can.o
- .debug_line    0x0000000000000000     0x1a9a ./Peripheral/src/ch32v30x_can.o
- .debug_str     0x0000000000000000      0xbc3 ./Peripheral/src/ch32v30x_can.o
+ .debug_line    0x0000000000000000     0x1acd ./Peripheral/src/ch32v30x_can.o
+ .debug_str     0x0000000000000000      0xc04 ./Peripheral/src/ch32v30x_can.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_can.o
  .debug_frame   0x0000000000000000      0x1a0 ./Peripheral/src/ch32v30x_can.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_crc.o
@@ -366,8 +366,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x48 ./Peripheral/src/ch32v30x_crc.o
  .debug_ranges  0x0000000000000000       0x38 ./Peripheral/src/ch32v30x_crc.o
- .debug_line    0x0000000000000000      0x3f9 ./Peripheral/src/ch32v30x_crc.o
- .debug_str     0x0000000000000000      0x683 ./Peripheral/src/ch32v30x_crc.o
+ .debug_line    0x0000000000000000      0x433 ./Peripheral/src/ch32v30x_crc.o
+ .debug_str     0x0000000000000000      0x6c4 ./Peripheral/src/ch32v30x_crc.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_crc.o
  .debug_frame   0x0000000000000000       0x70 ./Peripheral/src/ch32v30x_crc.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_dac.o
@@ -402,8 +402,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x78 ./Peripheral/src/ch32v30x_dac.o
  .debug_ranges  0x0000000000000000       0x68 ./Peripheral/src/ch32v30x_dac.o
- .debug_line    0x0000000000000000      0x889 ./Peripheral/src/ch32v30x_dac.o
- .debug_str     0x0000000000000000      0x807 ./Peripheral/src/ch32v30x_dac.o
+ .debug_line    0x0000000000000000      0x8bc ./Peripheral/src/ch32v30x_dac.o
+ .debug_str     0x0000000000000000      0x848 ./Peripheral/src/ch32v30x_dac.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_dac.o
  .debug_frame   0x0000000000000000       0xf4 ./Peripheral/src/ch32v30x_dac.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_dbgmcu.o
@@ -417,8 +417,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x20 ./Peripheral/src/ch32v30x_dbgmcu.o
  .debug_ranges  0x0000000000000000       0x10 ./Peripheral/src/ch32v30x_dbgmcu.o
- .debug_line    0x0000000000000000      0x3b5 ./Peripheral/src/ch32v30x_dbgmcu.o
- .debug_str     0x0000000000000000      0x60d ./Peripheral/src/ch32v30x_dbgmcu.o
+ .debug_line    0x0000000000000000      0x3e8 ./Peripheral/src/ch32v30x_dbgmcu.o
+ .debug_str     0x0000000000000000      0x64e ./Peripheral/src/ch32v30x_dbgmcu.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_dbgmcu.o
  .debug_frame   0x0000000000000000       0x20 ./Peripheral/src/ch32v30x_dbgmcu.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_dma.o
@@ -451,8 +451,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x60 ./Peripheral/src/ch32v30x_dma.o
  .debug_ranges  0x0000000000000000       0x50 ./Peripheral/src/ch32v30x_dma.o
- .debug_line    0x0000000000000000      0xa26 ./Peripheral/src/ch32v30x_dma.o
- .debug_str     0x0000000000000000      0x7fb ./Peripheral/src/ch32v30x_dma.o
+ .debug_line    0x0000000000000000      0xa59 ./Peripheral/src/ch32v30x_dma.o
+ .debug_str     0x0000000000000000      0x83c ./Peripheral/src/ch32v30x_dma.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_dma.o
  .debug_frame   0x0000000000000000       0xc0 ./Peripheral/src/ch32v30x_dma.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_dvp.o
@@ -469,8 +469,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x30 ./Peripheral/src/ch32v30x_dvp.o
  .debug_ranges  0x0000000000000000       0x20 ./Peripheral/src/ch32v30x_dvp.o
- .debug_line    0x0000000000000000      0x46d ./Peripheral/src/ch32v30x_dvp.o
- .debug_str     0x0000000000000000      0x744 ./Peripheral/src/ch32v30x_dvp.o
+ .debug_line    0x0000000000000000      0x4a7 ./Peripheral/src/ch32v30x_dvp.o
+ .debug_str     0x0000000000000000      0x785 ./Peripheral/src/ch32v30x_dvp.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_dvp.o
  .debug_frame   0x0000000000000000       0x40 ./Peripheral/src/ch32v30x_dvp.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_eth.o
@@ -686,8 +686,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000      0x300 ./Peripheral/src/ch32v30x_eth.o
  .debug_ranges  0x0000000000000000      0x390 ./Peripheral/src/ch32v30x_eth.o
- .debug_line    0x0000000000000000     0x3253 ./Peripheral/src/ch32v30x_eth.o
- .debug_str     0x0000000000000000     0x1920 ./Peripheral/src/ch32v30x_eth.o
+ .debug_line    0x0000000000000000     0x3286 ./Peripheral/src/ch32v30x_eth.o
+ .debug_str     0x0000000000000000     0x1961 ./Peripheral/src/ch32v30x_eth.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_eth.o
  .debug_frame   0x0000000000000000      0x6a4 ./Peripheral/src/ch32v30x_eth.o
  COMMON         0x0000000000000000       0x10 ./Peripheral/src/ch32v30x_eth.o
@@ -716,8 +716,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x50 ./Peripheral/src/ch32v30x_exti.o
  .debug_ranges  0x0000000000000000       0x40 ./Peripheral/src/ch32v30x_exti.o
- .debug_line    0x0000000000000000      0x62b ./Peripheral/src/ch32v30x_exti.o
- .debug_str     0x0000000000000000      0x795 ./Peripheral/src/ch32v30x_exti.o
+ .debug_line    0x0000000000000000      0x65e ./Peripheral/src/ch32v30x_exti.o
+ .debug_str     0x0000000000000000      0x7d6 ./Peripheral/src/ch32v30x_exti.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_exti.o
  .debug_frame   0x0000000000000000       0x90 ./Peripheral/src/ch32v30x_exti.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_flash.o
@@ -790,15 +790,15 @@ Discarded input sections
  .text.FLASH_EraseBlock_64K_Fast
                 0x0000000000000000       0x30 ./Peripheral/src/ch32v30x_flash.o
  .text.FLASH_ProgramPage_Fast
-                0x0000000000000000       0x64 ./Peripheral/src/ch32v30x_flash.o
+                0x0000000000000000       0x6c ./Peripheral/src/ch32v30x_flash.o
  .debug_info    0x0000000000000000     0x1394 ./Peripheral/src/ch32v30x_flash.o
  .debug_abbrev  0x0000000000000000      0x415 ./Peripheral/src/ch32v30x_flash.o
- .debug_loc     0x0000000000000000      0x920 ./Peripheral/src/ch32v30x_flash.o
+ .debug_loc     0x0000000000000000      0x934 ./Peripheral/src/ch32v30x_flash.o
  .debug_aranges
                 0x0000000000000000      0x100 ./Peripheral/src/ch32v30x_flash.o
  .debug_ranges  0x0000000000000000       0xf0 ./Peripheral/src/ch32v30x_flash.o
- .debug_line    0x0000000000000000     0x170d ./Peripheral/src/ch32v30x_flash.o
- .debug_str     0x0000000000000000      0xada ./Peripheral/src/ch32v30x_flash.o
+ .debug_line    0x0000000000000000     0x1752 ./Peripheral/src/ch32v30x_flash.o
+ .debug_str     0x0000000000000000      0xb1b ./Peripheral/src/ch32v30x_flash.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_flash.o
  .debug_frame   0x0000000000000000      0x31c ./Peripheral/src/ch32v30x_flash.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_fsmc.o
@@ -855,6 +855,8 @@ Discarded input sections
                 0x0000000000000000        0xa ./Peripheral/src/ch32v30x_gpio.o
  .text.GPIO_ReadOutputData
                 0x0000000000000000        0x8 ./Peripheral/src/ch32v30x_gpio.o
+ .text.GPIO_WriteBit
+                0x0000000000000000        0xa ./Peripheral/src/ch32v30x_gpio.o
  .text.GPIO_Write
                 0x0000000000000000        0x4 ./Peripheral/src/ch32v30x_gpio.o
  .text.GPIO_PinLockConfig
@@ -939,8 +941,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x48 ./Peripheral/src/ch32v30x_iwdg.o
  .debug_ranges  0x0000000000000000       0x38 ./Peripheral/src/ch32v30x_iwdg.o
- .debug_line    0x0000000000000000      0x405 ./Peripheral/src/ch32v30x_iwdg.o
- .debug_str     0x0000000000000000      0x6a7 ./Peripheral/src/ch32v30x_iwdg.o
+ .debug_line    0x0000000000000000      0x438 ./Peripheral/src/ch32v30x_iwdg.o
+ .debug_str     0x0000000000000000      0x6e8 ./Peripheral/src/ch32v30x_iwdg.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_iwdg.o
  .debug_frame   0x0000000000000000       0x70 ./Peripheral/src/ch32v30x_iwdg.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_misc.o
@@ -958,8 +960,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x28 ./Peripheral/src/ch32v30x_misc.o
  .debug_ranges  0x0000000000000000       0x48 ./Peripheral/src/ch32v30x_misc.o
- .debug_line    0x0000000000000000      0x527 ./Peripheral/src/ch32v30x_misc.o
- .debug_str     0x0000000000000000      0xcd3 ./Peripheral/src/ch32v30x_misc.o
+ .debug_line    0x0000000000000000      0x55a ./Peripheral/src/ch32v30x_misc.o
+ .debug_str     0x0000000000000000      0xd14 ./Peripheral/src/ch32v30x_misc.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_misc.o
  .debug_frame   0x0000000000000000       0x30 ./Peripheral/src/ch32v30x_misc.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_opa.o
@@ -978,8 +980,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x38 ./Peripheral/src/ch32v30x_opa.o
  .debug_ranges  0x0000000000000000       0x28 ./Peripheral/src/ch32v30x_opa.o
- .debug_line    0x0000000000000000      0x4ac ./Peripheral/src/ch32v30x_opa.o
- .debug_str     0x0000000000000000      0x6bd ./Peripheral/src/ch32v30x_opa.o
+ .debug_line    0x0000000000000000      0x4df ./Peripheral/src/ch32v30x_opa.o
+ .debug_str     0x0000000000000000      0x6fe ./Peripheral/src/ch32v30x_opa.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_opa.o
  .debug_frame   0x0000000000000000       0x50 ./Peripheral/src/ch32v30x_opa.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_pwr.o
@@ -1017,8 +1019,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x80 ./Peripheral/src/ch32v30x_pwr.o
  .debug_ranges  0x0000000000000000       0xb8 ./Peripheral/src/ch32v30x_pwr.o
- .debug_line    0x0000000000000000      0xb06 ./Peripheral/src/ch32v30x_pwr.o
- .debug_str     0x0000000000000000      0x826 ./Peripheral/src/ch32v30x_pwr.o
+ .debug_line    0x0000000000000000      0xb39 ./Peripheral/src/ch32v30x_pwr.o
+ .debug_str     0x0000000000000000      0x867 ./Peripheral/src/ch32v30x_pwr.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_pwr.o
  .debug_frame   0x0000000000000000       0xec ./Peripheral/src/ch32v30x_pwr.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_rcc.o
@@ -1138,8 +1140,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x48 ./Peripheral/src/ch32v30x_rng.o
  .debug_ranges  0x0000000000000000       0x38 ./Peripheral/src/ch32v30x_rng.o
- .debug_line    0x0000000000000000      0x480 ./Peripheral/src/ch32v30x_rng.o
- .debug_str     0x0000000000000000      0x694 ./Peripheral/src/ch32v30x_rng.o
+ .debug_line    0x0000000000000000      0x4b3 ./Peripheral/src/ch32v30x_rng.o
+ .debug_str     0x0000000000000000      0x6d5 ./Peripheral/src/ch32v30x_rng.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_rng.o
  .debug_frame   0x0000000000000000       0x80 ./Peripheral/src/ch32v30x_rng.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_rtc.o
@@ -1179,8 +1181,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x80 ./Peripheral/src/ch32v30x_rtc.o
  .debug_ranges  0x0000000000000000       0x70 ./Peripheral/src/ch32v30x_rtc.o
- .debug_line    0x0000000000000000      0x831 ./Peripheral/src/ch32v30x_rtc.o
- .debug_str     0x0000000000000000      0x7f4 ./Peripheral/src/ch32v30x_rtc.o
+ .debug_line    0x0000000000000000      0x864 ./Peripheral/src/ch32v30x_rtc.o
+ .debug_str     0x0000000000000000      0x835 ./Peripheral/src/ch32v30x_rtc.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_rtc.o
  .debug_frame   0x0000000000000000      0x114 ./Peripheral/src/ch32v30x_rtc.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_sdio.o
@@ -1252,8 +1254,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0xf8 ./Peripheral/src/ch32v30x_sdio.o
  .debug_ranges  0x0000000000000000       0xe8 ./Peripheral/src/ch32v30x_sdio.o
- .debug_line    0x0000000000000000      0xd4d ./Peripheral/src/ch32v30x_sdio.o
- .debug_str     0x0000000000000000      0xa66 ./Peripheral/src/ch32v30x_sdio.o
+ .debug_line    0x0000000000000000      0xd80 ./Peripheral/src/ch32v30x_sdio.o
+ .debug_str     0x0000000000000000      0xaa7 ./Peripheral/src/ch32v30x_sdio.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_sdio.o
  .debug_frame   0x0000000000000000      0x1f8 ./Peripheral/src/ch32v30x_sdio.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_spi.o
@@ -1309,8 +1311,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0xd0 ./Peripheral/src/ch32v30x_spi.o
  .debug_ranges  0x0000000000000000       0xc0 ./Peripheral/src/ch32v30x_spi.o
- .debug_line    0x0000000000000000      0xdf4 ./Peripheral/src/ch32v30x_spi.o
- .debug_str     0x0000000000000000      0xa88 ./Peripheral/src/ch32v30x_spi.o
+ .debug_line    0x0000000000000000      0xe27 ./Peripheral/src/ch32v30x_spi.o
+ .debug_str     0x0000000000000000      0xac9 ./Peripheral/src/ch32v30x_spi.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_spi.o
  .debug_frame   0x0000000000000000      0x1b8 ./Peripheral/src/ch32v30x_spi.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_tim.o
@@ -1499,8 +1501,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000      0x2d0 ./Peripheral/src/ch32v30x_tim.o
  .debug_ranges  0x0000000000000000      0x308 ./Peripheral/src/ch32v30x_tim.o
- .debug_line    0x0000000000000000     0x3468 ./Peripheral/src/ch32v30x_tim.o
- .debug_str     0x0000000000000000     0x1283 ./Peripheral/src/ch32v30x_tim.o
+ .debug_line    0x0000000000000000     0x349b ./Peripheral/src/ch32v30x_tim.o
+ .debug_str     0x0000000000000000     0x12c4 ./Peripheral/src/ch32v30x_tim.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_tim.o
  .debug_frame   0x0000000000000000      0x66c ./Peripheral/src/ch32v30x_tim.o
  .text          0x0000000000000000        0x0 ./Peripheral/src/ch32v30x_usart.o
@@ -1581,8 +1583,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000       0x58 ./Peripheral/src/ch32v30x_wwdg.o
  .debug_ranges  0x0000000000000000       0x48 ./Peripheral/src/ch32v30x_wwdg.o
- .debug_line    0x0000000000000000      0x527 ./Peripheral/src/ch32v30x_wwdg.o
- .debug_str     0x0000000000000000      0x6ba ./Peripheral/src/ch32v30x_wwdg.o
+ .debug_line    0x0000000000000000      0x55a ./Peripheral/src/ch32v30x_wwdg.o
+ .debug_str     0x0000000000000000      0x6fb ./Peripheral/src/ch32v30x_wwdg.o
  .comment       0x0000000000000000       0x34 ./Peripheral/src/ch32v30x_wwdg.o
  .debug_frame   0x0000000000000000       0xa8 ./Peripheral/src/ch32v30x_wwdg.o
  .text          0x0000000000000000        0x0 ./Debug/debug.o
@@ -1670,8 +1672,8 @@ Discarded input sections
  .debug_aranges
                 0x0000000000000000      0x138 ./Core/core_riscv.o
  .debug_ranges  0x0000000000000000      0x128 ./Core/core_riscv.o
- .debug_line    0x0000000000000000      0x714 ./Core/core_riscv.o
- .debug_str     0x0000000000000000      0x37b ./Core/core_riscv.o
+ .debug_line    0x0000000000000000      0x755 ./Core/core_riscv.o
+ .debug_str     0x0000000000000000      0x3bc ./Core/core_riscv.o
  .comment       0x0000000000000000       0x34 ./Core/core_riscv.o
  .debug_frame   0x0000000000000000      0x250 ./Core/core_riscv.o
  .text          0x0000000000000000        0x0 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
@@ -1799,8 +1801,8 @@ Discarded input sections
 Memory Configuration
 
 Name             Origin             Length             Attributes
-FLASH            0x0000000000000000 0x0000000000048000 xr
-RAM              0x0000000020000000 0x0000000000008000 xrw
+FLASH            0x0000000000000000 0x0000000000040000 xr
+RAM              0x0000000020000000 0x0000000000020000 xrw
 *default*        0x0000000000000000 0xffffffffffffffff
 
 Linker script and memory map
@@ -1876,7 +1878,7 @@ END GROUP
                 0x0000000000000200                . = ALIGN (0x40)
  *fill*         0x00000000000001d8       0x28 
 
-.text           0x0000000000000200     0x8e60
+.text           0x0000000000000200     0x8de8
                 0x0000000000000200                . = ALIGN (0x4)
  *(.text)
  .text          0x0000000000000200       0xa8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memset.o)
@@ -1969,396 +1971,389 @@ END GROUP
  .text.lcd_show_string
                 0x00000000000013e4       0xcc ./User/lcd.o
                 0x00000000000013e4                lcd_show_string
- .text.LED_GPIO_Init
-                0x00000000000014b0       0x3e ./User/main.o
-                0x00000000000014b0                LED_GPIO_Init
  .text.startup.main
-                0x00000000000014ee      0x43e ./User/main.o
-                0x00000000000014ee                main
+                0x00000000000014b0      0x40c ./User/main.o
+                0x00000000000014b0                main
  .text.SystemInit
-                0x000000000000192c      0x10e ./User/system_ch32v30x.o
-                0x000000000000192c                SystemInit
+                0x00000000000018bc      0x10e ./User/system_ch32v30x.o
+                0x00000000000018bc                SystemInit
  .text.vector_handler
-                0x0000000000001a3a       0xbe ./Startup/startup_ch32v30x.o
-                0x0000000000001a3e                Ecall_M_Mode_Handler
-                0x0000000000001a40                Ecall_U_Mode_Handler
-                0x0000000000001a42                Break_Point_Handler
-                0x0000000000001a44                SysTick_Handler
-                0x0000000000001a46                SW_handler
-                0x0000000000001a48                WWDG_IRQHandler
-                0x0000000000001a4a                PVD_IRQHandler
-                0x0000000000001a4c                TAMPER_IRQHandler
-                0x0000000000001a4e                RTC_IRQHandler
-                0x0000000000001a50                FLASH_IRQHandler
-                0x0000000000001a52                RCC_IRQHandler
-                0x0000000000001a54                EXTI0_IRQHandler
-                0x0000000000001a56                EXTI1_IRQHandler
-                0x0000000000001a58                EXTI2_IRQHandler
-                0x0000000000001a5a                EXTI3_IRQHandler
-                0x0000000000001a5c                EXTI4_IRQHandler
-                0x0000000000001a5e                DMA1_Channel1_IRQHandler
-                0x0000000000001a60                DMA1_Channel2_IRQHandler
-                0x0000000000001a62                DMA1_Channel3_IRQHandler
-                0x0000000000001a64                DMA1_Channel4_IRQHandler
-                0x0000000000001a66                DMA1_Channel5_IRQHandler
-                0x0000000000001a68                DMA1_Channel6_IRQHandler
-                0x0000000000001a6a                DMA1_Channel7_IRQHandler
-                0x0000000000001a6c                ADC1_2_IRQHandler
-                0x0000000000001a6e                USB_HP_CAN1_TX_IRQHandler
-                0x0000000000001a70                USB_LP_CAN1_RX0_IRQHandler
-                0x0000000000001a72                CAN1_RX1_IRQHandler
-                0x0000000000001a74                CAN1_SCE_IRQHandler
-                0x0000000000001a76                EXTI9_5_IRQHandler
-                0x0000000000001a78                TIM1_BRK_IRQHandler
-                0x0000000000001a7a                TIM1_UP_IRQHandler
-                0x0000000000001a7c                TIM1_TRG_COM_IRQHandler
-                0x0000000000001a7e                TIM1_CC_IRQHandler
-                0x0000000000001a80                TIM2_IRQHandler
-                0x0000000000001a82                TIM3_IRQHandler
-                0x0000000000001a84                TIM4_IRQHandler
-                0x0000000000001a86                I2C1_EV_IRQHandler
-                0x0000000000001a88                I2C1_ER_IRQHandler
-                0x0000000000001a8a                I2C2_EV_IRQHandler
-                0x0000000000001a8c                I2C2_ER_IRQHandler
-                0x0000000000001a8e                SPI1_IRQHandler
-                0x0000000000001a90                SPI2_IRQHandler
-                0x0000000000001a92                USART1_IRQHandler
-                0x0000000000001a94                USART2_IRQHandler
-                0x0000000000001a96                USART3_IRQHandler
-                0x0000000000001a98                EXTI15_10_IRQHandler
-                0x0000000000001a9a                RTCAlarm_IRQHandler
-                0x0000000000001a9c                USBWakeUp_IRQHandler
-                0x0000000000001a9e                TIM8_BRK_IRQHandler
-                0x0000000000001aa0                TIM8_UP_IRQHandler
-                0x0000000000001aa2                TIM8_TRG_COM_IRQHandler
-                0x0000000000001aa4                TIM8_CC_IRQHandler
-                0x0000000000001aa6                RNG_IRQHandler
-                0x0000000000001aa8                FSMC_IRQHandler
-                0x0000000000001aaa                SDIO_IRQHandler
-                0x0000000000001aac                TIM5_IRQHandler
-                0x0000000000001aae                SPI3_IRQHandler
-                0x0000000000001ab0                UART4_IRQHandler
-                0x0000000000001ab2                UART5_IRQHandler
-                0x0000000000001ab4                TIM6_IRQHandler
-                0x0000000000001ab6                TIM7_IRQHandler
-                0x0000000000001ab8                DMA2_Channel1_IRQHandler
-                0x0000000000001aba                DMA2_Channel2_IRQHandler
-                0x0000000000001abc                DMA2_Channel3_IRQHandler
-                0x0000000000001abe                DMA2_Channel4_IRQHandler
-                0x0000000000001ac0                DMA2_Channel5_IRQHandler
-                0x0000000000001ac2                ETH_IRQHandler
-                0x0000000000001ac4                ETH_WKUP_IRQHandler
-                0x0000000000001ac6                CAN2_TX_IRQHandler
-                0x0000000000001ac8                CAN2_RX0_IRQHandler
-                0x0000000000001aca                CAN2_RX1_IRQHandler
-                0x0000000000001acc                CAN2_SCE_IRQHandler
-                0x0000000000001ace                OTG_FS_IRQHandler
-                0x0000000000001ad0                USBHSWakeup_IRQHandler
-                0x0000000000001ad2                USBHS_IRQHandler
-                0x0000000000001ad4                DVP_IRQHandler
-                0x0000000000001ad6                UART6_IRQHandler
-                0x0000000000001ad8                UART7_IRQHandler
-                0x0000000000001ada                UART8_IRQHandler
-                0x0000000000001adc                TIM9_BRK_IRQHandler
-                0x0000000000001ade                TIM9_UP_IRQHandler
-                0x0000000000001ae0                TIM9_TRG_COM_IRQHandler
-                0x0000000000001ae2                TIM9_CC_IRQHandler
-                0x0000000000001ae4                TIM10_BRK_IRQHandler
-                0x0000000000001ae6                TIM10_UP_IRQHandler
-                0x0000000000001ae8                TIM10_TRG_COM_IRQHandler
-                0x0000000000001aea                TIM10_CC_IRQHandler
-                0x0000000000001aec                DMA2_Channel6_IRQHandler
-                0x0000000000001aee                DMA2_Channel7_IRQHandler
-                0x0000000000001af0                DMA2_Channel8_IRQHandler
-                0x0000000000001af2                DMA2_Channel9_IRQHandler
-                0x0000000000001af4                DMA2_Channel10_IRQHandler
-                0x0000000000001af6                DMA2_Channel11_IRQHandler
+                0x00000000000019ca       0xbe ./Startup/startup_ch32v30x.o
+                0x00000000000019ce                Ecall_M_Mode_Handler
+                0x00000000000019d0                Ecall_U_Mode_Handler
+                0x00000000000019d2                Break_Point_Handler
+                0x00000000000019d4                SysTick_Handler
+                0x00000000000019d6                SW_handler
+                0x00000000000019d8                WWDG_IRQHandler
+                0x00000000000019da                PVD_IRQHandler
+                0x00000000000019dc                TAMPER_IRQHandler
+                0x00000000000019de                RTC_IRQHandler
+                0x00000000000019e0                FLASH_IRQHandler
+                0x00000000000019e2                RCC_IRQHandler
+                0x00000000000019e4                EXTI0_IRQHandler
+                0x00000000000019e6                EXTI1_IRQHandler
+                0x00000000000019e8                EXTI2_IRQHandler
+                0x00000000000019ea                EXTI3_IRQHandler
+                0x00000000000019ec                EXTI4_IRQHandler
+                0x00000000000019ee                DMA1_Channel1_IRQHandler
+                0x00000000000019f0                DMA1_Channel2_IRQHandler
+                0x00000000000019f2                DMA1_Channel3_IRQHandler
+                0x00000000000019f4                DMA1_Channel4_IRQHandler
+                0x00000000000019f6                DMA1_Channel5_IRQHandler
+                0x00000000000019f8                DMA1_Channel6_IRQHandler
+                0x00000000000019fa                DMA1_Channel7_IRQHandler
+                0x00000000000019fc                ADC1_2_IRQHandler
+                0x00000000000019fe                USB_HP_CAN1_TX_IRQHandler
+                0x0000000000001a00                USB_LP_CAN1_RX0_IRQHandler
+                0x0000000000001a02                CAN1_RX1_IRQHandler
+                0x0000000000001a04                CAN1_SCE_IRQHandler
+                0x0000000000001a06                EXTI9_5_IRQHandler
+                0x0000000000001a08                TIM1_BRK_IRQHandler
+                0x0000000000001a0a                TIM1_UP_IRQHandler
+                0x0000000000001a0c                TIM1_TRG_COM_IRQHandler
+                0x0000000000001a0e                TIM1_CC_IRQHandler
+                0x0000000000001a10                TIM2_IRQHandler
+                0x0000000000001a12                TIM3_IRQHandler
+                0x0000000000001a14                TIM4_IRQHandler
+                0x0000000000001a16                I2C1_EV_IRQHandler
+                0x0000000000001a18                I2C1_ER_IRQHandler
+                0x0000000000001a1a                I2C2_EV_IRQHandler
+                0x0000000000001a1c                I2C2_ER_IRQHandler
+                0x0000000000001a1e                SPI1_IRQHandler
+                0x0000000000001a20                SPI2_IRQHandler
+                0x0000000000001a22                USART1_IRQHandler
+                0x0000000000001a24                USART2_IRQHandler
+                0x0000000000001a26                USART3_IRQHandler
+                0x0000000000001a28                EXTI15_10_IRQHandler
+                0x0000000000001a2a                RTCAlarm_IRQHandler
+                0x0000000000001a2c                USBWakeUp_IRQHandler
+                0x0000000000001a2e                TIM8_BRK_IRQHandler
+                0x0000000000001a30                TIM8_UP_IRQHandler
+                0x0000000000001a32                TIM8_TRG_COM_IRQHandler
+                0x0000000000001a34                TIM8_CC_IRQHandler
+                0x0000000000001a36                RNG_IRQHandler
+                0x0000000000001a38                FSMC_IRQHandler
+                0x0000000000001a3a                SDIO_IRQHandler
+                0x0000000000001a3c                TIM5_IRQHandler
+                0x0000000000001a3e                SPI3_IRQHandler
+                0x0000000000001a40                UART4_IRQHandler
+                0x0000000000001a42                UART5_IRQHandler
+                0x0000000000001a44                TIM6_IRQHandler
+                0x0000000000001a46                TIM7_IRQHandler
+                0x0000000000001a48                DMA2_Channel1_IRQHandler
+                0x0000000000001a4a                DMA2_Channel2_IRQHandler
+                0x0000000000001a4c                DMA2_Channel3_IRQHandler
+                0x0000000000001a4e                DMA2_Channel4_IRQHandler
+                0x0000000000001a50                DMA2_Channel5_IRQHandler
+                0x0000000000001a52                ETH_IRQHandler
+                0x0000000000001a54                ETH_WKUP_IRQHandler
+                0x0000000000001a56                CAN2_TX_IRQHandler
+                0x0000000000001a58                CAN2_RX0_IRQHandler
+                0x0000000000001a5a                CAN2_RX1_IRQHandler
+                0x0000000000001a5c                CAN2_SCE_IRQHandler
+                0x0000000000001a5e                OTG_FS_IRQHandler
+                0x0000000000001a60                USBHSWakeup_IRQHandler
+                0x0000000000001a62                USBHS_IRQHandler
+                0x0000000000001a64                DVP_IRQHandler
+                0x0000000000001a66                UART6_IRQHandler
+                0x0000000000001a68                UART7_IRQHandler
+                0x0000000000001a6a                UART8_IRQHandler
+                0x0000000000001a6c                TIM9_BRK_IRQHandler
+                0x0000000000001a6e                TIM9_UP_IRQHandler
+                0x0000000000001a70                TIM9_TRG_COM_IRQHandler
+                0x0000000000001a72                TIM9_CC_IRQHandler
+                0x0000000000001a74                TIM10_BRK_IRQHandler
+                0x0000000000001a76                TIM10_UP_IRQHandler
+                0x0000000000001a78                TIM10_TRG_COM_IRQHandler
+                0x0000000000001a7a                TIM10_CC_IRQHandler
+                0x0000000000001a7c                DMA2_Channel6_IRQHandler
+                0x0000000000001a7e                DMA2_Channel7_IRQHandler
+                0x0000000000001a80                DMA2_Channel8_IRQHandler
+                0x0000000000001a82                DMA2_Channel9_IRQHandler
+                0x0000000000001a84                DMA2_Channel10_IRQHandler
+                0x0000000000001a86                DMA2_Channel11_IRQHandler
  .text.handle_reset
-                0x0000000000001af8       0x8a ./Startup/startup_ch32v30x.o
-                0x0000000000001af8                handle_reset
+                0x0000000000001a88       0x8e ./Startup/startup_ch32v30x.o
+                0x0000000000001a88                handle_reset
  .text.FSMC_NORSRAMInit
-                0x0000000000001b82       0xba ./Peripheral/src/ch32v30x_fsmc.o
-                0x0000000000001b82                FSMC_NORSRAMInit
+                0x0000000000001b16       0xba ./Peripheral/src/ch32v30x_fsmc.o
+                0x0000000000001b16                FSMC_NORSRAMInit
  .text.FSMC_NORSRAMCmd
-                0x0000000000001c3c       0x1e ./Peripheral/src/ch32v30x_fsmc.o
-                0x0000000000001c3c                FSMC_NORSRAMCmd
+                0x0000000000001bd0       0x1e ./Peripheral/src/ch32v30x_fsmc.o
+                0x0000000000001bd0                FSMC_NORSRAMCmd
  .text.GPIO_Init
-                0x0000000000001c5a       0xc2 ./Peripheral/src/ch32v30x_gpio.o
-                0x0000000000001c5a                GPIO_Init
+                0x0000000000001bee       0xc2 ./Peripheral/src/ch32v30x_gpio.o
+                0x0000000000001bee                GPIO_Init
  .text.GPIO_SetBits
-                0x0000000000001d1c        0x4 ./Peripheral/src/ch32v30x_gpio.o
-                0x0000000000001d1c                GPIO_SetBits
+                0x0000000000001cb0        0x4 ./Peripheral/src/ch32v30x_gpio.o
+                0x0000000000001cb0                GPIO_SetBits
  .text.GPIO_ResetBits
-                0x0000000000001d20        0x4 ./Peripheral/src/ch32v30x_gpio.o
-                0x0000000000001d20                GPIO_ResetBits
- .text.GPIO_WriteBit
-                0x0000000000001d24        0xa ./Peripheral/src/ch32v30x_gpio.o
-                0x0000000000001d24                GPIO_WriteBit
+                0x0000000000001cb4        0x4 ./Peripheral/src/ch32v30x_gpio.o
+                0x0000000000001cb4                GPIO_ResetBits
  .text.I2C_Init
-                0x0000000000001d2e      0x11a ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001d2e                I2C_Init
- .text.I2C_Cmd  0x0000000000001e48       0x1c ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001e48                I2C_Cmd
+                0x0000000000001cb8      0x11a ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001cb8                I2C_Init
+ .text.I2C_Cmd  0x0000000000001dd2       0x1c ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001dd2                I2C_Cmd
  .text.I2C_GenerateSTART
-                0x0000000000001e64       0x1e ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001e64                I2C_GenerateSTART
+                0x0000000000001dee       0x1e ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001dee                I2C_GenerateSTART
  .text.I2C_GenerateSTOP
-                0x0000000000001e82       0x1e ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001e82                I2C_GenerateSTOP
+                0x0000000000001e0c       0x1e ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e0c                I2C_GenerateSTOP
  .text.I2C_AcknowledgeConfig
-                0x0000000000001ea0       0x1e ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001ea0                I2C_AcknowledgeConfig
+                0x0000000000001e2a       0x1e ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e2a                I2C_AcknowledgeConfig
  .text.I2C_SendData
-                0x0000000000001ebe        0x6 ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001ebe                I2C_SendData
+                0x0000000000001e48        0x6 ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e48                I2C_SendData
  .text.I2C_ReceiveData
-                0x0000000000001ec4        0xa ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001ec4                I2C_ReceiveData
+                0x0000000000001e4e        0xa ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e4e                I2C_ReceiveData
  .text.I2C_Send7bitAddress
-                0x0000000000001ece       0x14 ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001ece                I2C_Send7bitAddress
+                0x0000000000001e58       0x14 ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e58                I2C_Send7bitAddress
  .text.I2C_CheckEvent
-                0x0000000000001ee2       0x1a ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001ee2                I2C_CheckEvent
+                0x0000000000001e6c       0x1a ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e6c                I2C_CheckEvent
  .text.I2C_GetFlagStatus
-                0x0000000000001efc       0x32 ./Peripheral/src/ch32v30x_i2c.o
-                0x0000000000001efc                I2C_GetFlagStatus
+                0x0000000000001e86       0x32 ./Peripheral/src/ch32v30x_i2c.o
+                0x0000000000001e86                I2C_GetFlagStatus
  .text.RCC_GetClocksFreq
-                0x0000000000001f2e      0x10e ./Peripheral/src/ch32v30x_rcc.o
-                0x0000000000001f2e                RCC_GetClocksFreq
+                0x0000000000001eb8      0x10e ./Peripheral/src/ch32v30x_rcc.o
+                0x0000000000001eb8                RCC_GetClocksFreq
  .text.RCC_AHBPeriphClockCmd
-                0x000000000000203c       0x1e ./Peripheral/src/ch32v30x_rcc.o
-                0x000000000000203c                RCC_AHBPeriphClockCmd
+                0x0000000000001fc6       0x1e ./Peripheral/src/ch32v30x_rcc.o
+                0x0000000000001fc6                RCC_AHBPeriphClockCmd
  .text.RCC_APB2PeriphClockCmd
-                0x000000000000205a       0x1e ./Peripheral/src/ch32v30x_rcc.o
-                0x000000000000205a                RCC_APB2PeriphClockCmd
+                0x0000000000001fe4       0x1e ./Peripheral/src/ch32v30x_rcc.o
+                0x0000000000001fe4                RCC_APB2PeriphClockCmd
  .text.RCC_APB1PeriphClockCmd
-                0x0000000000002078       0x1e ./Peripheral/src/ch32v30x_rcc.o
-                0x0000000000002078                RCC_APB1PeriphClockCmd
+                0x0000000000002002       0x1e ./Peripheral/src/ch32v30x_rcc.o
+                0x0000000000002002                RCC_APB1PeriphClockCmd
  .text.USART_Init
-                0x0000000000002096       0xd8 ./Peripheral/src/ch32v30x_usart.o
-                0x0000000000002096                USART_Init
+                0x0000000000002020       0xd8 ./Peripheral/src/ch32v30x_usart.o
+                0x0000000000002020                USART_Init
  .text.USART_Cmd
-                0x000000000000216e       0x1c ./Peripheral/src/ch32v30x_usart.o
-                0x000000000000216e                USART_Cmd
+                0x00000000000020f8       0x1c ./Peripheral/src/ch32v30x_usart.o
+                0x00000000000020f8                USART_Cmd
  .text.USART_SendData
-                0x000000000000218a        0xa ./Peripheral/src/ch32v30x_usart.o
-                0x000000000000218a                USART_SendData
+                0x0000000000002114        0xa ./Peripheral/src/ch32v30x_usart.o
+                0x0000000000002114                USART_SendData
  .text.USART_GetFlagStatus
-                0x0000000000002194        0xc ./Peripheral/src/ch32v30x_usart.o
-                0x0000000000002194                USART_GetFlagStatus
+                0x000000000000211e        0xc ./Peripheral/src/ch32v30x_usart.o
+                0x000000000000211e                USART_GetFlagStatus
  .text.Delay_Init
-                0x00000000000021a0       0x2a ./Debug/debug.o
-                0x00000000000021a0                Delay_Init
+                0x000000000000212a       0x2a ./Debug/debug.o
+                0x000000000000212a                Delay_Init
  .text.Delay_Ms
-                0x00000000000021ca       0x2c ./Debug/debug.o
-                0x00000000000021ca                Delay_Ms
+                0x0000000000002154       0x2c ./Debug/debug.o
+                0x0000000000002154                Delay_Ms
  .text.USART_Printf_Init
-                0x00000000000021f6       0x58 ./Debug/debug.o
-                0x00000000000021f6                USART_Printf_Init
- .text._write   0x000000000000224e       0x4c ./Debug/debug.o
-                0x000000000000224e                _write
+                0x0000000000002180       0x58 ./Debug/debug.o
+                0x0000000000002180                USART_Printf_Init
+ .text._write   0x00000000000021d8       0x4c ./Debug/debug.o
+                0x00000000000021d8                _write
  .text.printchar
-                0x000000000000229a       0x4a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x000000000000229a                printchar
- .text.prints   0x00000000000022e4       0xd8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x00000000000022e4                prints
+                0x0000000000002224       0x4a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x0000000000002224                printchar
+ .text.prints   0x000000000000226e       0xd8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x000000000000226e                prints
  .text.printInt
-                0x00000000000023bc       0xe8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x00000000000023bc                printInt
+                0x0000000000002346       0xe8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x0000000000002346                printInt
  .text.printLongLongInt
-                0x00000000000024a4      0x106 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x00000000000024a4                printLongLongInt
+                0x000000000000242e      0x106 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x000000000000242e                printLongLongInt
  .text.printDouble
-                0x00000000000025aa       0xea d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x00000000000025aa                printDouble
- .text.print    0x0000000000002694      0x340 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x0000000000002694                print
- .text.printf   0x00000000000029d4       0x24 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
-                0x00000000000029d4                printf
- .text.puts     0x00000000000029f8       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintf.a(wchprintf.o)
-                0x00000000000029f8                puts
+                0x0000000000002534       0xea d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x0000000000002534                printDouble
+ .text.print    0x000000000000261e      0x340 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x000000000000261e                print
+ .text.printf   0x000000000000295e       0x24 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+                0x000000000000295e                printf
+ .text.puts     0x0000000000002982       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintf.a(wchprintf.o)
+                0x0000000000002982                puts
  .text.__udivdi3
-                0x0000000000002a4c      0x398 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
-                0x0000000000002a4c                __udivdi3
+                0x00000000000029d6      0x398 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                0x00000000000029d6                __udivdi3
  .text.__umoddi3
-                0x0000000000002de4      0x38e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
-                0x0000000000002de4                __umoddi3
+                0x0000000000002d6e      0x38e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+                0x0000000000002d6e                __umoddi3
  .text.__adddf3
-                0x0000000000003172      0x730 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(adddf3.o)
-                0x0000000000003172                __adddf3
+                0x00000000000030fc      0x730 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(adddf3.o)
+                0x00000000000030fc                __adddf3
  .text.__divdf3
-                0x00000000000038a2      0x5b4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
-                0x00000000000038a2                __divdf3
+                0x000000000000382c      0x5b4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+                0x000000000000382c                __divdf3
  .text.__muldf3
-                0x0000000000003e56      0x4b8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
-                0x0000000000003e56                __muldf3
+                0x0000000000003de0      0x4b8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+                0x0000000000003de0                __muldf3
  .text.__subdf3
-                0x000000000000430e      0x73e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(subdf3.o)
-                0x000000000000430e                __subdf3
+                0x0000000000004298      0x73e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(subdf3.o)
+                0x0000000000004298                __subdf3
  .text.__floatsidf
-                0x0000000000004a4c       0x70 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatsidf.o)
-                0x0000000000004a4c                __floatsidf
+                0x00000000000049d6       0x70 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatsidf.o)
+                0x00000000000049d6                __floatsidf
  .text.__floatunsidf
-                0x0000000000004abc       0x66 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatunsidf.o)
-                0x0000000000004abc                __floatunsidf
+                0x0000000000004a46       0x66 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatunsidf.o)
+                0x0000000000004a46                __floatunsidf
  .text.__fixdfdi
-                0x0000000000004b22       0xbc d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixdfdi.o)
-                0x0000000000004b22                __fixdfdi
+                0x0000000000004aac       0xbc d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixdfdi.o)
+                0x0000000000004aac                __fixdfdi
  .text.__floatdidf
-                0x0000000000004bde      0x1b2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatdidf.o)
-                0x0000000000004bde                __floatdidf
+                0x0000000000004b68      0x1b2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatdidf.o)
+                0x0000000000004b68                __floatdidf
  .text.__mulsf3
-                0x0000000000004d90      0x290 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
-                0x0000000000004d90                __mulsf3
+                0x0000000000004d1a      0x290 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
+                0x0000000000004d1a                __mulsf3
  .text.__fixsfsi
-                0x0000000000005020       0x62 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixsfsi.o)
-                0x0000000000005020                __fixsfsi
+                0x0000000000004faa       0x62 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixsfsi.o)
+                0x0000000000004faa                __fixsfsi
  .text.__truncdfsf2
-                0x0000000000005082      0x16a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(truncdfsf2.o)
-                0x0000000000005082                __truncdfsf2
+                0x000000000000500c      0x16a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(truncdfsf2.o)
+                0x000000000000500c                __truncdfsf2
  .text.__clzsi2
-                0x00000000000051ec       0x76 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
-                0x00000000000051ec                __clzsi2
+                0x0000000000005176       0x76 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+                0x0000000000005176                __clzsi2
  .text._vsnprintf_r
-                0x0000000000005262       0x5e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
-                0x0000000000005262                _vsniprintf_r
-                0x0000000000005262                _vsnprintf_r
+                0x00000000000051ec       0x5e d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
+                0x00000000000051ec                _vsniprintf_r
+                0x00000000000051ec                _vsnprintf_r
  .text.vsnprintf
-                0x00000000000052c0       0x10 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
-                0x00000000000052c0                vsniprintf
-                0x00000000000052c0                vsnprintf
+                0x000000000000524a       0x10 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
+                0x000000000000524a                vsniprintf
+                0x000000000000524a                vsnprintf
  .text.__ssputs_r
-                0x00000000000052d0       0xe8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
-                0x00000000000052d0                __ssputs_r
+                0x000000000000525a       0xe8 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x000000000000525a                __ssputs_r
  .text._svfprintf_r
-                0x00000000000053b8      0x276 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
-                0x00000000000053b8                _svfiprintf_r
-                0x00000000000053b8                _svfprintf_r
+                0x0000000000005342      0x276 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x0000000000005342                _svfiprintf_r
+                0x0000000000005342                _svfprintf_r
  .text._printf_common
-                0x000000000000562e      0x10c d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
-                0x000000000000562e                _printf_common
+                0x00000000000055b8      0x10c d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00000000000055b8                _printf_common
  .text._printf_i
-                0x000000000000573a      0x2a4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
-                0x000000000000573a                _printf_i
- .text.memchr   0x00000000000059de       0x1a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
-                0x00000000000059de                memchr
- .text.memcpy   0x00000000000059f8       0xb6 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
-                0x00000000000059f8                memcpy
- .text.memmove  0x0000000000005aae       0x4a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
-                0x0000000000005aae                memmove
- .text._free_r  0x0000000000005af8       0xa4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
-                0x0000000000005af8                _free_r
+                0x00000000000056c4      0x2a4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00000000000056c4                _printf_i
+ .text.memchr   0x0000000000005968       0x1a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+                0x0000000000005968                memchr
+ .text.memcpy   0x0000000000005982       0xb6 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+                0x0000000000005982                memcpy
+ .text.memmove  0x0000000000005a38       0x4a d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+                0x0000000000005a38                memmove
+ .text._free_r  0x0000000000005a82       0xa4 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+                0x0000000000005a82                _free_r
  .text._malloc_r
-                0x0000000000005b9c       0xce d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
-                0x0000000000005b9c                _malloc_r
+                0x0000000000005b26       0xce d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+                0x0000000000005b26                _malloc_r
  .text._realloc_r
-                0x0000000000005c6a       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
-                0x0000000000005c6a                _realloc_r
- .text._sbrk_r  0x0000000000005cbe       0x28 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
-                0x0000000000005cbe                _sbrk_r
+                0x0000000000005bf4       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+                0x0000000000005bf4                _realloc_r
+ .text._sbrk_r  0x0000000000005c48       0x28 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+                0x0000000000005c48                _sbrk_r
  .text.__malloc_lock
-                0x0000000000005ce6        0x2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
-                0x0000000000005ce6                __malloc_lock
+                0x0000000000005c70        0x2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+                0x0000000000005c70                __malloc_lock
  .text.__malloc_unlock
-                0x0000000000005ce8        0x2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
-                0x0000000000005ce8                __malloc_unlock
+                0x0000000000005c72        0x2 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+                0x0000000000005c72                __malloc_unlock
  .text._malloc_usable_size_r
-                0x0000000000005cea       0x14 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
-                0x0000000000005cea                _malloc_usable_size_r
- .text._sbrk    0x0000000000005cfe       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a(sbrk.o)
-                0x0000000000005cfe                _sbrk
+                0x0000000000005c74       0x14 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+                0x0000000000005c74                _malloc_usable_size_r
+ .text._sbrk    0x0000000000005c88       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a(sbrk.o)
+                0x0000000000005c88                _sbrk
  *(.rodata)
  *(.rodata*)
- *fill*         0x0000000000005d1e        0x2 
  .rodata.AHT10_Read_Humidity.cst8
-                0x0000000000005d20        0x8 ./User/AHT_10.o
+                0x0000000000005ca8        0x8 ./User/AHT_10.o
  .rodata.AHT10_Read_Temperature.cst4
-                0x0000000000005d28        0x4 ./User/AHT_10.o
- *fill*         0x0000000000005d2c        0x4 
+                0x0000000000005cb0        0x4 ./User/AHT_10.o
+ *fill*         0x0000000000005cb4        0x4 
  .rodata.AHT10_Read_Temperature.cst8
-                0x0000000000005d30       0x18 ./User/AHT_10.o
+                0x0000000000005cb8       0x18 ./User/AHT_10.o
  .rodata.MPU_Get_Temperature.cst4
-                0x0000000000005d48        0x4 ./User/MPU6050.o
- *fill*         0x0000000000005d4c        0x4 
+                0x0000000000005cd0        0x4 ./User/MPU6050.o
+ *fill*         0x0000000000005cd4        0x4 
  .rodata.MPU_Get_Temperature.cst8
-                0x0000000000005d50       0x10 ./User/MPU6050.o
+                0x0000000000005cd8       0x10 ./User/MPU6050.o
  .rodata.asc2_1608
-                0x0000000000005d60      0x5e0 ./User/lcd.o
-                0x0000000000005d60                asc2_1608
+                0x0000000000005ce8      0x5e0 ./User/lcd.o
+                0x0000000000005ce8                asc2_1608
  .rodata.asc2_2412
-                0x0000000000006340     0x11a0 ./User/lcd.o
-                0x0000000000006340                asc2_2412
+                0x00000000000062c8     0x11a0 ./User/lcd.o
+                0x00000000000062c8                asc2_2412
  .rodata.asc2_3216
-                0x00000000000074e0     0x1780 ./User/lcd.o
-                0x00000000000074e0                asc2_3216
+                0x0000000000007468     0x1780 ./User/lcd.o
+                0x0000000000007468                asc2_3216
  .rodata.lcd_init.str1.4
-                0x0000000000008c60        0xa ./User/lcd.o
- *fill*         0x0000000000008c6a        0x2 
+                0x0000000000008be8        0xa ./User/lcd.o
+ *fill*         0x0000000000008bf2        0x2 
  .rodata.lcd_show_char.str1.4
-                0x0000000000008c6c       0x4a ./User/lcd.o
- *fill*         0x0000000000008cb6        0x2 
+                0x0000000000008bf4       0x4a ./User/lcd.o
+ *fill*         0x0000000000008c3e        0x2 
  .rodata.lcd_show_string.str1.4
-                0x0000000000008cb8       0x1e ./User/lcd.o
- *fill*         0x0000000000008cd6        0x2 
+                0x0000000000008c40       0x1e ./User/lcd.o
+ *fill*         0x0000000000008c5e        0x2 
  .rodata.main.str1.4
-                0x0000000000008cd8      0x181 ./User/main.o
- *fill*         0x0000000000008e59        0x3 
+                0x0000000000008c60      0x181 ./User/main.o
+ *fill*         0x0000000000008de1        0x3 
  .rodata.print.str1.4
-                0x0000000000008e5c        0x7 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
- *fill*         0x0000000000008e63        0x1 
+                0x0000000000008de4        0x7 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
+ *fill*         0x0000000000008deb        0x1 
  .rodata.__divdf3
-                0x0000000000008e64       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+                0x0000000000008dec       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
  .rodata.__muldf3
-                0x0000000000008ea4       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+                0x0000000000008e2c       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
  .rodata.__mulsf3
-                0x0000000000008ee4       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
+                0x0000000000008e6c       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
  .rodata.__clz_tab
-                0x0000000000008f24      0x100 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
-                0x0000000000008f24                __clz_tab
+                0x0000000000008eac      0x100 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                0x0000000000008eac                __clz_tab
  .rodata._svfprintf_r.str1.4
-                0x0000000000009024       0x13 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
- *fill*         0x0000000000009037        0x1 
+                0x0000000000008fac       0x13 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ *fill*         0x0000000000008fbf        0x1 
  .rodata._printf_i.str1.4
-                0x0000000000009038       0x28 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x0000000000008fc0       0x28 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
                                          0x25 (size before relaxing)
  *(.glue_7)
  *(.glue_7t)
  *(.gnu.linkonce.t.*)
-                0x0000000000009060                . = ALIGN (0x4)
+                0x0000000000008fe8                . = ALIGN (0x4)
 
-.rela.dyn       0x0000000000009060        0x0
- .rela.init     0x0000000000009060        0x0 ./User/AHT_10.o
- .rela.vector   0x0000000000009060        0x0 ./User/AHT_10.o
+.rela.dyn       0x0000000000008fe8        0x0
+ .rela.init     0x0000000000008fe8        0x0 ./User/AHT_10.o
+ .rela.vector   0x0000000000008fe8        0x0 ./User/AHT_10.o
  .rela.text.handle_reset
-                0x0000000000009060        0x0 ./User/AHT_10.o
+                0x0000000000008fe8        0x0 ./User/AHT_10.o
  .rela.data.impure_data
-                0x0000000000009060        0x0 ./User/AHT_10.o
+                0x0000000000008fe8        0x0 ./User/AHT_10.o
  .rela.text._svfprintf_r
-                0x0000000000009060        0x0 ./User/AHT_10.o
+                0x0000000000008fe8        0x0 ./User/AHT_10.o
  .rela.text._sbrk_r
-                0x0000000000009060        0x0 ./User/AHT_10.o
+                0x0000000000008fe8        0x0 ./User/AHT_10.o
  .rela.text._sbrk
-                0x0000000000009060        0x0 ./User/AHT_10.o
+                0x0000000000008fe8        0x0 ./User/AHT_10.o
 
-.fini           0x0000000000009060        0x0
+.fini           0x0000000000008fe8        0x0
  *(SORT_NONE(.fini))
-                0x0000000000009060                . = ALIGN (0x4)
+                0x0000000000008fe8                . = ALIGN (0x4)
                 [!provide]                        PROVIDE (_etext = .)
                 [!provide]                        PROVIDE (_eitcm = .)
 
-.preinit_array  0x0000000000009060        0x0
+.preinit_array  0x0000000000008fe8        0x0
                 [!provide]                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array)
                 [!provide]                        PROVIDE (__preinit_array_end = .)
 
-.init_array     0x0000000000009060        0x0
+.init_array     0x0000000000008fe8        0x0
                 [!provide]                        PROVIDE (__init_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
  *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
                 [!provide]                        PROVIDE (__init_array_end = .)
 
-.fini_array     0x0000000000009060        0x0
+.fini_array     0x0000000000008fe8        0x0
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
  *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
@@ -2378,15 +2373,15 @@ END GROUP
  *(SORT_BY_NAME(.dtors.*))
  *(.dtors)
 
-.dalign         0x0000000020000000        0x0 load address 0x0000000000009060
+.dalign         0x0000000020000000        0x0 load address 0x0000000000008fe8
                 0x0000000020000000                . = ALIGN (0x4)
                 0x0000000020000000                PROVIDE (_data_vma = .)
 
-.dlalign        0x0000000000009060        0x0
-                0x0000000000009060                . = ALIGN (0x4)
-                0x0000000000009060                PROVIDE (_data_lma = .)
+.dlalign        0x0000000000008fe8        0x0
+                0x0000000000008fe8                . = ALIGN (0x4)
+                0x0000000000008fe8                PROVIDE (_data_lma = .)
 
-.data           0x0000000020000000       0x80 load address 0x0000000000009060
+.data           0x0000000020000000       0x80 load address 0x0000000000008fe8
  *(.gnu.linkonce.r.*)
  *(.data .data.*)
  .data.APBAHBPrescTable
@@ -2420,7 +2415,7 @@ END GROUP
                 0x0000000020000080                . = ALIGN (0x4)
                 0x0000000020000080                PROVIDE (_edata = .)
 
-.bss            0x0000000020000080       0x18 load address 0x00000000000090e0
+.bss            0x0000000020000080       0x18 load address 0x0000000000009068
                 0x0000000020000080                . = ALIGN (0x4)
                 0x0000000020000080                PROVIDE (_sbss = .)
  *(.sbss*)
@@ -2449,64 +2444,64 @@ END GROUP
                 [!provide]                        PROVIDE (_end = _ebss)
                 0x0000000020000098                PROVIDE (end = .)
 
-.stack          0x0000000020007800      0x800
-                0x0000000020007800                . = ALIGN (0x4)
+.stack          0x000000002001f800      0x800
+                0x000000002001f800                . = ALIGN (0x4)
                 [!provide]                        PROVIDE (_susrstack = .)
-                0x0000000020008000                . = (. + __stack_size)
- *fill*         0x0000000020007800      0x800 
-                0x0000000020008000                PROVIDE (_eusrstack = .)
+                0x0000000020020000                . = (. + __stack_size)
+ *fill*         0x000000002001f800      0x800 
+                0x0000000020020000                PROVIDE (_eusrstack = .)
 OUTPUT(IIC_Sensor.elf elf32-littleriscv)
 
-.debug_info     0x0000000000000000    0x109f4
+.debug_info     0x0000000000000000    0x1077d
  .debug_info    0x0000000000000000     0x1134 ./User/AHT_10.o
- .debug_info    0x0000000000001134      0xff5 ./User/AP3216C.o
- .debug_info    0x0000000000002129      0xd8c ./User/IIC.o
- .debug_info    0x0000000000002eb5     0x16d8 ./User/MPU6050.o
- .debug_info    0x000000000000458d      0x962 ./User/ch32v30x_it.o
- .debug_info    0x0000000000004eef     0x2a24 ./User/lcd.o
- .debug_info    0x0000000000007913     0x1593 ./User/main.o
- .debug_info    0x0000000000008ea6      0xc0a ./User/system_ch32v30x.o
- .debug_info    0x0000000000009ab0       0x22 ./Startup/startup_ch32v30x.o
- .debug_info    0x0000000000009ad2     0x1209 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_info    0x000000000000acdb     0x10c3 ./Peripheral/src/ch32v30x_gpio.o
- .debug_info    0x000000000000bd9e     0x147e ./Peripheral/src/ch32v30x_i2c.o
- .debug_info    0x000000000000d21c     0x1557 ./Peripheral/src/ch32v30x_rcc.o
- .debug_info    0x000000000000e773     0x13d1 ./Peripheral/src/ch32v30x_usart.o
- .debug_info    0x000000000000fb44      0xeb0 ./Debug/debug.o
+ .debug_info    0x0000000000001134      0xfda ./User/AP3216C.o
+ .debug_info    0x000000000000210e      0xd8c ./User/IIC.o
+ .debug_info    0x0000000000002e9a     0x16d8 ./User/MPU6050.o
+ .debug_info    0x0000000000004572      0x962 ./User/ch32v30x_it.o
+ .debug_info    0x0000000000004ed4     0x2a23 ./User/lcd.o
+ .debug_info    0x00000000000078f7     0x1338 ./User/main.o
+ .debug_info    0x0000000000008c2f      0xc0a ./User/system_ch32v30x.o
+ .debug_info    0x0000000000009839       0x22 ./Startup/startup_ch32v30x.o
+ .debug_info    0x000000000000985b     0x1209 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_info    0x000000000000aa64     0x10c3 ./Peripheral/src/ch32v30x_gpio.o
+ .debug_info    0x000000000000bb27     0x147e ./Peripheral/src/ch32v30x_i2c.o
+ .debug_info    0x000000000000cfa5     0x1557 ./Peripheral/src/ch32v30x_rcc.o
+ .debug_info    0x000000000000e4fc     0x13d1 ./Peripheral/src/ch32v30x_usart.o
+ .debug_info    0x000000000000f8cd      0xeb0 ./Debug/debug.o
 
-.debug_abbrev   0x0000000000000000     0x2bb7
+.debug_abbrev   0x0000000000000000     0x2b42
  .debug_abbrev  0x0000000000000000      0x34c ./User/AHT_10.o
- .debug_abbrev  0x000000000000034c      0x340 ./User/AP3216C.o
- .debug_abbrev  0x000000000000068c      0x280 ./User/IIC.o
- .debug_abbrev  0x000000000000090c      0x392 ./User/MPU6050.o
- .debug_abbrev  0x0000000000000c9e      0x1cf ./User/ch32v30x_it.o
- .debug_abbrev  0x0000000000000e6d      0x483 ./User/lcd.o
- .debug_abbrev  0x00000000000012f0      0x2e5 ./User/main.o
- .debug_abbrev  0x00000000000015d5      0x2c0 ./User/system_ch32v30x.o
- .debug_abbrev  0x0000000000001895       0x12 ./Startup/startup_ch32v30x.o
- .debug_abbrev  0x00000000000018a7      0x2e2 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_abbrev  0x0000000000001b89      0x31a ./Peripheral/src/ch32v30x_gpio.o
- .debug_abbrev  0x0000000000001ea3      0x3aa ./Peripheral/src/ch32v30x_i2c.o
- .debug_abbrev  0x000000000000224d      0x351 ./Peripheral/src/ch32v30x_rcc.o
- .debug_abbrev  0x000000000000259e      0x325 ./Peripheral/src/ch32v30x_usart.o
- .debug_abbrev  0x00000000000028c3      0x2f4 ./Debug/debug.o
+ .debug_abbrev  0x000000000000034c      0x337 ./User/AP3216C.o
+ .debug_abbrev  0x0000000000000683      0x280 ./User/IIC.o
+ .debug_abbrev  0x0000000000000903      0x392 ./User/MPU6050.o
+ .debug_abbrev  0x0000000000000c95      0x1cf ./User/ch32v30x_it.o
+ .debug_abbrev  0x0000000000000e64      0x483 ./User/lcd.o
+ .debug_abbrev  0x00000000000012e7      0x279 ./User/main.o
+ .debug_abbrev  0x0000000000001560      0x2c0 ./User/system_ch32v30x.o
+ .debug_abbrev  0x0000000000001820       0x12 ./Startup/startup_ch32v30x.o
+ .debug_abbrev  0x0000000000001832      0x2e2 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_abbrev  0x0000000000001b14      0x31a ./Peripheral/src/ch32v30x_gpio.o
+ .debug_abbrev  0x0000000000001e2e      0x3aa ./Peripheral/src/ch32v30x_i2c.o
+ .debug_abbrev  0x00000000000021d8      0x351 ./Peripheral/src/ch32v30x_rcc.o
+ .debug_abbrev  0x0000000000002529      0x325 ./Peripheral/src/ch32v30x_usart.o
+ .debug_abbrev  0x000000000000284e      0x2f4 ./Debug/debug.o
 
-.debug_loc      0x0000000000000000     0x4470
+.debug_loc      0x0000000000000000     0x43e1
  .debug_loc     0x0000000000000000      0x24c ./User/AHT_10.o
  .debug_loc     0x000000000000024c      0x15d ./User/AP3216C.o
  .debug_loc     0x00000000000003a9       0x4d ./User/IIC.o
  .debug_loc     0x00000000000003f6      0x4cd ./User/MPU6050.o
  .debug_loc     0x00000000000008c3     0x1524 ./User/lcd.o
- .debug_loc     0x0000000000001de7       0xe0 ./User/main.o
- .debug_loc     0x0000000000001ec7      0x11a ./User/system_ch32v30x.o
- .debug_loc     0x0000000000001fe1      0x392 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_loc     0x0000000000002373      0x647 ./Peripheral/src/ch32v30x_gpio.o
- .debug_loc     0x00000000000029ba      0x726 ./Peripheral/src/ch32v30x_i2c.o
- .debug_loc     0x00000000000030e0      0xa5c ./Peripheral/src/ch32v30x_rcc.o
- .debug_loc     0x0000000000003b3c      0x7ad ./Peripheral/src/ch32v30x_usart.o
- .debug_loc     0x00000000000042e9      0x187 ./Debug/debug.o
+ .debug_loc     0x0000000000001de7       0x51 ./User/main.o
+ .debug_loc     0x0000000000001e38      0x11a ./User/system_ch32v30x.o
+ .debug_loc     0x0000000000001f52      0x392 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_loc     0x00000000000022e4      0x647 ./Peripheral/src/ch32v30x_gpio.o
+ .debug_loc     0x000000000000292b      0x726 ./Peripheral/src/ch32v30x_i2c.o
+ .debug_loc     0x0000000000003051      0xa5c ./Peripheral/src/ch32v30x_rcc.o
+ .debug_loc     0x0000000000003aad      0x7ad ./Peripheral/src/ch32v30x_usart.o
+ .debug_loc     0x000000000000425a      0x187 ./Debug/debug.o
 
-.debug_aranges  0x0000000000000000      0x7f8
+.debug_aranges  0x0000000000000000      0x7f0
  .debug_aranges
                 0x0000000000000000       0x48 ./User/AHT_10.o
  .debug_aranges
@@ -2520,89 +2515,89 @@ OUTPUT(IIC_Sensor.elf elf32-littleriscv)
  .debug_aranges
                 0x0000000000000140       0xe8 ./User/lcd.o
  .debug_aranges
-                0x0000000000000228       0x28 ./User/main.o
+                0x0000000000000228       0x20 ./User/main.o
  .debug_aranges
-                0x0000000000000250       0x28 ./User/system_ch32v30x.o
+                0x0000000000000248       0x28 ./User/system_ch32v30x.o
  .debug_aranges
-                0x0000000000000278       0x30 ./Startup/startup_ch32v30x.o
+                0x0000000000000270       0x30 ./Startup/startup_ch32v30x.o
  .debug_aranges
-                0x00000000000002a8       0xb0 ./Peripheral/src/ch32v30x_fsmc.o
+                0x00000000000002a0       0xb0 ./Peripheral/src/ch32v30x_fsmc.o
  .debug_aranges
-                0x0000000000000358       0xa8 ./Peripheral/src/ch32v30x_gpio.o
+                0x0000000000000350       0xa8 ./Peripheral/src/ch32v30x_gpio.o
  .debug_aranges
-                0x0000000000000400      0x110 ./Peripheral/src/ch32v30x_i2c.o
+                0x00000000000003f8      0x110 ./Peripheral/src/ch32v30x_i2c.o
  .debug_aranges
-                0x0000000000000510      0x1a8 ./Peripheral/src/ch32v30x_rcc.o
+                0x0000000000000508      0x1a8 ./Peripheral/src/ch32v30x_rcc.o
  .debug_aranges
-                0x00000000000006b8      0x100 ./Peripheral/src/ch32v30x_usart.o
+                0x00000000000006b0      0x100 ./Peripheral/src/ch32v30x_usart.o
  .debug_aranges
-                0x00000000000007b8       0x40 ./Debug/debug.o
+                0x00000000000007b0       0x40 ./Debug/debug.o
 
-.debug_ranges   0x0000000000000000      0x8a8
+.debug_ranges   0x0000000000000000      0x878
  .debug_ranges  0x0000000000000000       0x58 ./User/AHT_10.o
  .debug_ranges  0x0000000000000058       0x58 ./User/AP3216C.o
  .debug_ranges  0x00000000000000b0       0x10 ./User/IIC.o
  .debug_ranges  0x00000000000000c0       0xa0 ./User/MPU6050.o
  .debug_ranges  0x0000000000000160       0x18 ./User/ch32v30x_it.o
  .debug_ranges  0x0000000000000178      0x1a0 ./User/lcd.o
- .debug_ranges  0x0000000000000318       0x40 ./User/main.o
- .debug_ranges  0x0000000000000358       0x38 ./User/system_ch32v30x.o
- .debug_ranges  0x0000000000000390       0x28 ./Startup/startup_ch32v30x.o
- .debug_ranges  0x00000000000003b8       0xa0 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_ranges  0x0000000000000458       0x98 ./Peripheral/src/ch32v30x_gpio.o
- .debug_ranges  0x00000000000004f0      0x100 ./Peripheral/src/ch32v30x_i2c.o
- .debug_ranges  0x00000000000005f0      0x198 ./Peripheral/src/ch32v30x_rcc.o
- .debug_ranges  0x0000000000000788       0xf0 ./Peripheral/src/ch32v30x_usart.o
- .debug_ranges  0x0000000000000878       0x30 ./Debug/debug.o
+ .debug_ranges  0x0000000000000318       0x10 ./User/main.o
+ .debug_ranges  0x0000000000000328       0x38 ./User/system_ch32v30x.o
+ .debug_ranges  0x0000000000000360       0x28 ./Startup/startup_ch32v30x.o
+ .debug_ranges  0x0000000000000388       0xa0 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_ranges  0x0000000000000428       0x98 ./Peripheral/src/ch32v30x_gpio.o
+ .debug_ranges  0x00000000000004c0      0x100 ./Peripheral/src/ch32v30x_i2c.o
+ .debug_ranges  0x00000000000005c0      0x198 ./Peripheral/src/ch32v30x_rcc.o
+ .debug_ranges  0x0000000000000758       0xf0 ./Peripheral/src/ch32v30x_usart.o
+ .debug_ranges  0x0000000000000848       0x30 ./Debug/debug.o
 
-.debug_line     0x0000000000000000     0xc4c4
- .debug_line    0x0000000000000000      0xaa2 ./User/AHT_10.o
- .debug_line    0x0000000000000aa2      0x8cd ./User/AP3216C.o
- .debug_line    0x000000000000136f      0x4a2 ./User/IIC.o
- .debug_line    0x0000000000001811     0x1055 ./User/MPU6050.o
- .debug_line    0x0000000000002866      0x254 ./User/ch32v30x_it.o
- .debug_line    0x0000000000002aba     0x2476 ./User/lcd.o
- .debug_line    0x0000000000004f30      0x834 ./User/main.o
- .debug_line    0x0000000000005764      0x80c ./User/system_ch32v30x.o
- .debug_line    0x0000000000005f70      0x352 ./Startup/startup_ch32v30x.o
- .debug_line    0x00000000000062c2     0x1373 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_line    0x0000000000007635      0xda2 ./Peripheral/src/ch32v30x_gpio.o
- .debug_line    0x00000000000083d7     0x11ba ./Peripheral/src/ch32v30x_i2c.o
- .debug_line    0x0000000000009591     0x17fa ./Peripheral/src/ch32v30x_rcc.o
- .debug_line    0x000000000000ad8b     0x109e ./Peripheral/src/ch32v30x_usart.o
- .debug_line    0x000000000000be29      0x69b ./Debug/debug.o
+.debug_line     0x0000000000000000     0xc48c
+ .debug_line    0x0000000000000000      0xa8d ./User/AHT_10.o
+ .debug_line    0x0000000000000a8d      0x8b2 ./User/AP3216C.o
+ .debug_line    0x000000000000133f      0x494 ./User/IIC.o
+ .debug_line    0x00000000000017d3     0x1040 ./User/MPU6050.o
+ .debug_line    0x0000000000002813      0x254 ./User/ch32v30x_it.o
+ .debug_line    0x0000000000002a67     0x2461 ./User/lcd.o
+ .debug_line    0x0000000000004ec8      0x6f9 ./User/main.o
+ .debug_line    0x00000000000055c1      0x7fe ./User/system_ch32v30x.o
+ .debug_line    0x0000000000005dbf      0x399 ./Startup/startup_ch32v30x.o
+ .debug_line    0x0000000000006158     0x13a6 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_line    0x00000000000074fe      0xdd5 ./Peripheral/src/ch32v30x_gpio.o
+ .debug_line    0x00000000000082d3     0x11ed ./Peripheral/src/ch32v30x_i2c.o
+ .debug_line    0x00000000000094c0     0x182d ./Peripheral/src/ch32v30x_rcc.o
+ .debug_line    0x000000000000aced     0x10d1 ./Peripheral/src/ch32v30x_usart.o
+ .debug_line    0x000000000000bdbe      0x6ce ./Debug/debug.o
 
-.debug_str      0x0000000000000000     0x2662
+.debug_str      0x0000000000000000     0x2825
  .debug_str     0x0000000000000000      0x703 ./User/AHT_10.o
                                         0x79c (size before relaxing)
  .debug_str     0x0000000000000703       0x59 ./User/AP3216C.o
                                         0x75e (size before relaxing)
- .debug_str     0x000000000000075c      0x21b ./User/IIC.o
+ .debug_str     0x000000000000075c      0x225 ./User/IIC.o
                                         0x88a (size before relaxing)
- .debug_str     0x0000000000000977       0xd7 ./User/MPU6050.o
+ .debug_str     0x0000000000000981       0xd7 ./User/MPU6050.o
                                         0x7e7 (size before relaxing)
- .debug_str     0x0000000000000a4e       0x34 ./User/ch32v30x_it.o
+ .debug_str     0x0000000000000a58       0x34 ./User/ch32v30x_it.o
                                         0x5be (size before relaxing)
- .debug_str     0x0000000000000a82      0x76f ./User/lcd.o
+ .debug_str     0x0000000000000a8c      0x76f ./User/lcd.o
                                         0xf35 (size before relaxing)
- .debug_str     0x00000000000011f1       0x9f ./User/main.o
-                                        0x8c2 (size before relaxing)
- .debug_str     0x0000000000001290      0x127 ./User/system_ch32v30x.o
+ .debug_str     0x00000000000011fb       0x71 ./User/main.o
+                                        0x710 (size before relaxing)
+ .debug_str     0x000000000000126c      0x127 ./User/system_ch32v30x.o
                                         0x6f5 (size before relaxing)
- .debug_str     0x00000000000013b7       0x2a ./Startup/startup_ch32v30x.o
-                                         0x79 (size before relaxing)
- .debug_str     0x00000000000013e1      0x3d2 ./Peripheral/src/ch32v30x_fsmc.o
-                                        0xbb0 (size before relaxing)
- .debug_str     0x00000000000017b3      0x213 ./Peripheral/src/ch32v30x_gpio.o
-                                        0x979 (size before relaxing)
- .debug_str     0x00000000000019c6      0x32f ./Peripheral/src/ch32v30x_i2c.o
-                                        0xae8 (size before relaxing)
- .debug_str     0x0000000000001cf5      0x50d ./Peripheral/src/ch32v30x_rcc.o
-                                        0xcc9 (size before relaxing)
- .debug_str     0x0000000000002202      0x410 ./Peripheral/src/ch32v30x_usart.o
-                                        0xb1f (size before relaxing)
- .debug_str     0x0000000000002612       0x50 ./Debug/debug.o
-                                        0x8dc (size before relaxing)
+ .debug_str     0x0000000000001393       0x6b ./Startup/startup_ch32v30x.o
+                                         0xba (size before relaxing)
+ .debug_str     0x00000000000013fe      0x413 ./Peripheral/src/ch32v30x_fsmc.o
+                                        0xbf1 (size before relaxing)
+ .debug_str     0x0000000000001811      0x274 ./Peripheral/src/ch32v30x_gpio.o
+                                        0x9ba (size before relaxing)
+ .debug_str     0x0000000000001a85      0x370 ./Peripheral/src/ch32v30x_i2c.o
+                                        0xb29 (size before relaxing)
+ .debug_str     0x0000000000001df5      0x54e ./Peripheral/src/ch32v30x_rcc.o
+                                        0xd0a (size before relaxing)
+ .debug_str     0x0000000000002343      0x451 ./Peripheral/src/ch32v30x_usart.o
+                                        0xb60 (size before relaxing)
+ .debug_str     0x0000000000002794       0x91 ./Debug/debug.o
+                                        0x91d (size before relaxing)
 
 .comment        0x0000000000000000       0x33
  .comment       0x0000000000000000       0x33 ./User/AHT_10.o
@@ -2623,44 +2618,44 @@ OUTPUT(IIC_Sensor.elf elf32-littleriscv)
  .comment       0x0000000000000033       0x34 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintfloat.a(printfloat.o)
  .comment       0x0000000000000033       0x34 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libprintf.a(wchprintf.o)
 
-.debug_frame    0x0000000000000000     0x19f8
+.debug_frame    0x0000000000000000     0x19d4
  .debug_frame   0x0000000000000000      0x120 ./User/AHT_10.o
  .debug_frame   0x0000000000000120       0xbc ./User/AP3216C.o
  .debug_frame   0x00000000000001dc       0x48 ./User/IIC.o
  .debug_frame   0x0000000000000224      0x1d0 ./User/MPU6050.o
  .debug_frame   0x00000000000003f4       0x30 ./User/ch32v30x_it.o
  .debug_frame   0x0000000000000424      0x3d8 ./User/lcd.o
- .debug_frame   0x00000000000007fc       0x60 ./User/main.o
- .debug_frame   0x000000000000085c       0x3c ./User/system_ch32v30x.o
- .debug_frame   0x0000000000000898      0x140 ./Peripheral/src/ch32v30x_fsmc.o
- .debug_frame   0x00000000000009d8      0x150 ./Peripheral/src/ch32v30x_gpio.o
- .debug_frame   0x0000000000000b28      0x25c ./Peripheral/src/ch32v30x_i2c.o
- .debug_frame   0x0000000000000d84      0x340 ./Peripheral/src/ch32v30x_rcc.o
- .debug_frame   0x00000000000010c4      0x210 ./Peripheral/src/ch32v30x_usart.o
- .debug_frame   0x00000000000012d4       0x94 ./Debug/debug.o
- .debug_frame   0x0000000000001368       0x44 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(adddf3.o)
- .debug_frame   0x00000000000013ac       0x50 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
- .debug_frame   0x00000000000013fc       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
- .debug_frame   0x0000000000001450       0x44 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(subdf3.o)
- .debug_frame   0x0000000000001494       0x38 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatsidf.o)
- .debug_frame   0x00000000000014cc       0x38 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatunsidf.o)
- .debug_frame   0x0000000000001504       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixdfdi.o)
- .debug_frame   0x0000000000001524       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatdidf.o)
- .debug_frame   0x0000000000001564       0x50 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
- .debug_frame   0x00000000000015b4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixsfsi.o)
- .debug_frame   0x00000000000015d4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(truncdfsf2.o)
- .debug_frame   0x00000000000015f4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
- .debug_frame   0x0000000000001614       0x48 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
- .debug_frame   0x000000000000165c       0xe0 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
- .debug_frame   0x000000000000173c       0x8c d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_frame   0x00000000000017c8       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
- .debug_frame   0x00000000000017e8       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
- .debug_frame   0x0000000000001808       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
- .debug_frame   0x0000000000001828       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
- .debug_frame   0x0000000000001868       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
- .debug_frame   0x00000000000018a8       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
- .debug_frame   0x00000000000018e8       0x30 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
- .debug_frame   0x0000000000001918       0x30 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
- .debug_frame   0x0000000000001948       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
- .debug_frame   0x0000000000001968       0x70 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
- .debug_frame   0x00000000000019d8       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a(sbrk.o)
+ .debug_frame   0x00000000000007fc       0x3c ./User/main.o
+ .debug_frame   0x0000000000000838       0x3c ./User/system_ch32v30x.o
+ .debug_frame   0x0000000000000874      0x140 ./Peripheral/src/ch32v30x_fsmc.o
+ .debug_frame   0x00000000000009b4      0x150 ./Peripheral/src/ch32v30x_gpio.o
+ .debug_frame   0x0000000000000b04      0x25c ./Peripheral/src/ch32v30x_i2c.o
+ .debug_frame   0x0000000000000d60      0x340 ./Peripheral/src/ch32v30x_rcc.o
+ .debug_frame   0x00000000000010a0      0x210 ./Peripheral/src/ch32v30x_usart.o
+ .debug_frame   0x00000000000012b0       0x94 ./Debug/debug.o
+ .debug_frame   0x0000000000001344       0x44 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(adddf3.o)
+ .debug_frame   0x0000000000001388       0x50 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_frame   0x00000000000013d8       0x54 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_frame   0x000000000000142c       0x44 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(subdf3.o)
+ .debug_frame   0x0000000000001470       0x38 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatsidf.o)
+ .debug_frame   0x00000000000014a8       0x38 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatunsidf.o)
+ .debug_frame   0x00000000000014e0       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixdfdi.o)
+ .debug_frame   0x0000000000001500       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(floatdidf.o)
+ .debug_frame   0x0000000000001540       0x50 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(mulsf3.o)
+ .debug_frame   0x0000000000001590       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(fixsfsi.o)
+ .debug_frame   0x00000000000015b0       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(truncdfsf2.o)
+ .debug_frame   0x00000000000015d0       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_frame   0x00000000000015f0       0x48 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-vsnprintf.o)
+ .debug_frame   0x0000000000001638       0xe0 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .debug_frame   0x0000000000001718       0x8c d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_frame   0x00000000000017a4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+ .debug_frame   0x00000000000017c4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .debug_frame   0x00000000000017e4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+ .debug_frame   0x0000000000001804       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+ .debug_frame   0x0000000000001844       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x0000000000001884       0x40 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x00000000000018c4       0x30 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+ .debug_frame   0x00000000000018f4       0x30 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+ .debug_frame   0x0000000000001924       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+ .debug_frame   0x0000000000001944       0x70 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+ .debug_frame   0x00000000000019b4       0x20 d:/tools/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a(sbrk.o)

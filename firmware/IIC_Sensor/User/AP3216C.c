@@ -66,7 +66,6 @@ void AP3216C_ReadData(u16* ir, u16* ps, u16* als)
  */
 u8 AP3216C_WriteOneByte(u8 reg, u8 data)
 {
-    u8 i =0;
     I2C_AcknowledgeConfig( I2C2, ENABLE );
 
     I2C_GenerateSTART( I2C2, ENABLE );

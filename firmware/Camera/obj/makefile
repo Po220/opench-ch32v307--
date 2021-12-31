@@ -52,7 +52,7 @@ all: Camera.elf secondary-outputs
 
 # Tool invocations
 Camera.elf: $(OBJS) $(USER_OBJS)
-	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\vm-wch-ch32-v107-dev-board-opench-rtt\firmware\Camera\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"Camera.map" --specs=nano.specs --specs=nosys.specs -o "Camera.elf" $(OBJS) $(USER_OBJS) $(LIBS)
+	@	@	riscv-none-embed-gcc -march=rv32imac -mabi=ilp32 -msmall-data-limit=8 -mno-save-restore -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -Wunused -Wuninitialized  -g -T "D:\data\ProductLine\RTT-ch32v307\OSDoc\opench-ch32v307\firmware\SRC\Ld\Link.ld" -nostartfiles -Xlinker --gc-sections -Wl,-Map,"Camera.map" --specs=nano.specs --specs=nosys.specs -o "Camera.elf" $(OBJS) $(USER_OBJS) $(LIBS)
 	@	@
 Camera.hex: Camera.elf
 	@	riscv-none-embed-objcopy -O ihex "Camera.elf"  "Camera.hex"

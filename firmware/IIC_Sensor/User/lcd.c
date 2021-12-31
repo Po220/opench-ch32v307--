@@ -10,8 +10,7 @@
 #include "font.h" 
 #include "stdarg.h"
 
-#define  LCD_CMD         ((u32)0x6001FFFF)
-#define  LCD_DATA        ((u32)0x60020000)
+
 
 
 #define LCD_CLEAR_SEND_NUMBER 5760

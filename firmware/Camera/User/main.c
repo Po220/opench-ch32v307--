@@ -1,69 +1,8 @@
-/********************************** (C) COPYRIGHT *******************************
-* File Name          : main.c
-* Author             : WCH
-* Version            : V1.0.0
-* Date               : 2020/04/30
-* Description        : Main program body.
-*******************************************************************************/
+// 使用 DVP 接口接受摄像头图像数据，本例程中分辨率 240*160，支持 OV2640
 #include "debug.h"
 #include "lcd.h"
 #include "ov.h"
 
-/*
- *@Note
-  DVP操作OV2640摄像头视频模式在LCD显示图像例程：
-  DVP——PIN：
-    D10——PD6
-    D11——PD2
-    D8——PC10
-    D9——PC12
-    DPWDN——PC3
-    DPCLK——PA6
-    D7——PB9
-    D6——PB8
-    D5——PB6
-    D4——PC11
-    D3——PC9
-    D2——PC8
-    D1——PA10
-    D0——PA9
-    RESET——PC13
-    SDA——PB11
-    HERF——PA4
-    SDCLK——PB10
-    SYNC——PA5
-  LCD——PIN：
-    PD11——FSMC_A16
-    PD12——FSMC_A17
-    PD5 ——FSMC_NEW
-    PD4 ——FSMC_NOE
-    PA15——LCDRST#
-    PD14——FSMC_D0
-    PD15——FSMC_D1
-    PD0 ——FSMC_D2
-    PD1 ——FSMC_D3
-    PE7 ——FSMC_D4
-    PE8 ——FSMC_D5
-    PE9 ——FSMC_D6
-    PE10——FSMC_D7
-    PE11——FSMC_D8
-    PE12——FSMC_D9
-    PE13——FSMC_D10
-    PE14——FSMC_D11
-    PE15——FSMC_D12
-    PD8 ——FSMC_D13
-    PD9 ——FSMC_D14
-    PD10——FSMC_D15
-    PB14——IO_BLCTR
-    PA8 ——IO_MISO_NC
-    PB3 ——IO_MOSI_SDA
-    PB15——IO_TKINT
-    PC13——IO_BUSY_NC
-    PC0 ——IO_TKRST#
-    PB4 ——IO_CLK
-    注：使用UART2(PA2)串口输出，将debug.h中 #define DEBUG   DEBUG_UART2,
-    UART1(PA9)被DVP占用
- */
 
 /* DVP Work Mode */
 #define RGB565_MODE   0
@@ -292,42 +231,33 @@ int main(void)
 	USART_Printf_Init(115200);
 	printf("SystemClk:%d\r\n",SystemCoreClock);
 
-    /* LCD reset */
-	LCD_Reset_GPIO_Init();
-	GPIO_ResetBits(GPIOD,GPIO_Pin_13);
-    Delay_Ms(100);
-    GPIO_SetBits(GPIOD,GPIO_Pin_13);
     lcd_init();
-
     printf("width:%02d height:%02d \n", LCD_W, LCD_H);
+    Delay_Ms(100);
     lcd_clear(BLACK);
     lcd_show_string(60, 10, 32, "DVP_TEST");
 
+    lcd_set_color(BLACK, RED);
     while(OV2640_Init())
     {
-        lcd_set_color(BLACK, RED);
-        lcd_show_string(10, 50, 16, "Camera Err");
+        lcd_show_string(10, 50, 24, "Camera Err");
         Delay_Ms(500);
-        lcd_show_string(10, 50, 16, "          ");
+        lcd_show_string(10, 50, 24, "          ");
     }
 
     lcd_address_set(0,80,239,239);
-    printf("Camera Suc\r\n");
+    printf("Camera Success\r\n");
 
-
-    Delay_Ms(1000);
-
+    Delay_Ms(100);
     RGB565_Mode_Init();
-    Delay_Ms(1000);
+    Delay_Ms(100);
 
 #if (DVP_Work_Mode == RGB565_MODE)
     printf("RGB565_MODE\r\n");
-
 #endif
 
     DMA_SRAMLCD_Init((u32)RGB565_DVPDMAaddr0);  //DMA2
     DVP_Init();
-
 
     while(1);
 }
