@@ -16,11 +16,17 @@
 # License for the specific language governing permissions and limitations
 # under the License.
 ###########################################################################
-mkfile_patch:=$(abspath $(lastword $(MAKEFILE_LIST)))
-APP?=IIC_Sensor
+mk_patch:=$(abspath $(lastword $(MAKEFILE_LIST)))
+#mk_patch:=$(shell pwd $(CURDIR))
+APP?=Integrated_Test
 export APP
 
 .PHONY : build
+
+download:
+	cmake -E make_directory build.make
+	cmake -E copy project.build build.make
+	make download -C ./build.make -f ./project.build
 
 build_eclipse:
 	@rm -rf build.eclipse
@@ -45,7 +51,11 @@ build_make:
 	cmake -E copy project.build build.make
 	make build_make -C ./build.make -f ./project.build
 
+openocd:
+	openocd.exe -f firmware/SRC/tools/openocd/wch-riscv.cfg
+
 clean:
 	rm -rf output
 	rm -rf build.make
 	rm -rf build.eclipse
+	rm -rf build.ninja

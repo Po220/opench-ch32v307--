@@ -31,8 +31,7 @@ elseif(UNIX OR APPLE)
     set(WHERE_CMD which)
     set(TOOLCHAIN_SUFFIX "")
 endif()
-#set(TOOLCHAIN_PREFIX riscv-none-embed-)
-set(TOOLCHAIN_PREFIX riscv64-unknown-elf-)
+set(TOOLCHAIN_PREFIX riscv-none-embed-)
 execute_process(
   COMMAND ${WHERE_CMD} ${TOOLCHAIN_PREFIX}gcc
   OUTPUT_VARIABLE TOOLCHAIN_PATH
@@ -43,9 +42,10 @@ SET(CMAKE_C_COMPILER ${TOOLCHAIN_PREFIX}gcc${TOOLCHAIN_SUFFIX} CACHE INTERNAL ""
 SET(CMAKE_CXX_COMPILER ${TOOLCHAIN_PREFIX}g++${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
 set(CMAKE_ASM_COMPILER ${TOOLCHAIN_PREFIX}gcc${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
 set(CMAKE_LINKER ${TOOLCHAIN_PREFIX}ld${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
-set(CMAKE_OBJCOPY ${TOOLCHAIN_PREFIX}objcopy CACHE INTERNAL "")
-set(CMAKE_OBJDUMP ${TOOLCHAIN_PREFIX}objdump CACHE INTERNAL "")
-set(SIZE ${TOOLCHAIN_PREFIX}size CACHE INTERNAL "")
+set(CMAKE_OBJCOPY ${TOOLCHAIN_PREFIX}objcopy${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
+set(CMAKE_OBJDUMP ${TOOLCHAIN_PREFIX}objdump${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
+set(CMAKE_SIZE ${TOOLCHAIN_PREFIX}size${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
+set(CMAKE_OPENOCD openocd${TOOLCHAIN_SUFFIX} CACHE INTERNAL "")
 set(CMAKE_C_COMPILER_WORKS 1)  
 set(CMAKE_CXX_COMPILER_WORKS 1)
 set(CMAKE_FIND_ROOT_PATH ${TOOLCHAIN_PATH})
@@ -69,8 +69,8 @@ set(CMAKE_ASM_FLAGS  "${MCU_FLAG} ${COMMON_FLAGS}" CACHE INTERNAL "asm compiler 
 set(CMAKE_ASM_FLAGS_DEBUG "-Og -g" CACHE INTERNAL "asm compiler flags: Debug")
 set(CMAKE_ASM_FLAGS_RELEASE "-Os -flto" CACHE INTERNAL "asm compiler flags: Release")
 SET(LINKER_SCRIPT ${CMAKE_SOURCE_DIR}/firmware/SRC/Ld/Link.ld)
-set(CMAKE_EXE_LINKER_FLAGS "${MCU_FLAG} -nostartfiles -Xlinker --gc-sections -std=c99" CACHE INTERNAL "Linker options")
-# set(CMAKE_EXE_LINKER_FLAGS "${MCU_FLAG} -nostartfiles -Xlinker --gc-sections -std=c99 --specs=nano.specs --specs=nosys.specs" CACHE INTERNAL "Linker options")
+#set(CMAKE_EXE_LINKER_FLAGS "${MCU_FLAG} -nostartfiles -Xlinker --gc-sections -std=c99" CACHE INTERNAL "Linker options")
+set(CMAKE_EXE_LINKER_FLAGS "${MCU_FLAG} -nostartfiles -Xlinker --gc-sections -std=c99 --specs=nano.specs --specs=nosys.specs" CACHE INTERNAL "Linker options")
 
 function(generate_library)
     get_filename_component(library_name ${CMAKE_CURRENT_LIST_DIR} NAME)
@@ -227,11 +227,22 @@ function(generate_bin)
     add_custom_command(TARGET ${target_name}.elf POST_BUILD
         COMMAND ${CMAKE_OBJCOPY} -O binary $<TARGET_FILE:${target_name}.elf> ${BIN_FILE}
         COMMAND ${CMAKE_OBJCOPY} -Oihex $<TARGET_FILE:${target_name}.elf> ${HEX_FILE}
-        COMMAND ${CMAKE_OBJDUMP} -D ${OUTPUT_DIR}/${target_name}.elf> ${DUMP_FILE}
-        COMMAND ${CMAKE_COMMAND} -E copy ${BIN_FILE} ${CMAKE_SOURCE_DIR}/output/${current_relative_dir_name}/${current_relative_dir_name}.bin
+        COMMAND ${CMAKE_OBJDUMP} -D $<TARGET_FILE:${target_name}.elf> > ${DUMP_FILE}
+        COMMAND ${CMAKE_SIZE} -d $<TARGET_FILE:${target_name}.elf>
         COMMENT "Generate ${BIN_FILE}\r\nGenerate ${HEX_FILE}\r\nGenerate ${DUMP_FILE}\r\nCopy ${BIN_FILE} into download path")
     endforeach()
 endfunction(generate_bin)
+
+function(program_flash)
+    set(CFG_FILE ${CMAKE_SOURCE_DIR}/firmware/SRC/tools/openocd/wch-riscv.cfg)
+    add_custom_target(download
+        ALL
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
+        COMMAND ${CMAKE_COMMAND} -E echo Download finish
+    )
+endfunction(program_flash)
 
 function(search_application component_path)
     if(DEFINED APP)
@@ -263,3 +274,7 @@ include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Debug)
 include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Peripheral/inc)
 add_subdirectory(${CMAKE_SOURCE_DIR}/firmware/SRC)
 search_application(${CMAKE_SOURCE_DIR}/examples)
+#program_flash()
+#list(APPEND )
+#set(mains ${CMAKE_SOURCE_DIR}/firmware/${APP}/main.c)
+#generate_bin()

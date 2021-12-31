@@ -1,5 +1,8 @@
 PHONY := build_ninja
 
+download:
+	cmake -DAPP=$(APP) --build . --target download
+
 build_ninja:
 	cmake -DAPP=$(APP) .. -G"Ninja" 
 	ninja -j8

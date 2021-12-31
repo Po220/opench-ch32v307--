@@ -23,7 +23,8 @@
 #define  delay_ms(x)  Delay_Ms(x)
 #define  delay_us(x)  Delay_Us(x)
 
-
+#define  LCD_CMD         ((u32)0x6001FFFF)
+#define  LCD_DATA        ((u32)0x60020000)
 
 #define LCD_W 240
 #define LCD_H 240
