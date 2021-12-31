@@ -236,12 +236,14 @@ endfunction(generate_bin)
 function(program_flash)
     set(CFG_FILE ${CMAKE_SOURCE_DIR}/firmware/SRC/tools/openocd/wch-riscv.cfg)
     add_custom_target(download
-        ALL
-        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
-        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
-        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
+        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
+        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
+        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
         COMMAND ${CMAKE_COMMAND} -E echo Download finish
     )
+    # add_custom_target(download
+    #     COMMAND ${CMAKE_COMMAND} -E echo Download start
+    # )
 endfunction(program_flash)
 
 function(search_application component_path)
@@ -274,7 +276,4 @@ include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Debug)
 include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Peripheral/inc)
 add_subdirectory(${CMAKE_SOURCE_DIR}/firmware/SRC)
 search_application(${CMAKE_SOURCE_DIR}/examples)
-#program_flash()
-#list(APPEND )
-#set(mains ${CMAKE_SOURCE_DIR}/firmware/${APP}/main.c)
-#generate_bin()
+program_flash()
