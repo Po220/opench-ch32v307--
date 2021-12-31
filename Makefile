@@ -38,4 +38,3 @@ build_eclipse:
 clean:
 	rm -rf output
 	rm -rf build.eclipse
-	ninja -C build clean

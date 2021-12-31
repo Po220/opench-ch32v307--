@@ -171,7 +171,7 @@ function(generate_bin)
         set(OUTPUT_DIR ${OUTPUT})
         set(target_name firmware)
     else()
-        if(${above_relative_dir_name} STREQUAL "examples")
+        if(${above_relative_dir_name} STREQUAL "firmware")
             set(OUTPUT_DIR ${CMAKE_SOURCE_DIR}/output/${current_relative_dir_name})
             set(target_name ${current_relative_dir_name})
         else()
@@ -236,14 +236,11 @@ endfunction(generate_bin)
 function(program_flash)
     set(CFG_FILE ${CMAKE_SOURCE_DIR}/firmware/SRC/tools/openocd/wch-riscv.cfg)
     add_custom_target(download
-        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
-        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
-        # COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
+        COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
         COMMAND ${CMAKE_COMMAND} -E echo Download finish
     )
-    # add_custom_target(download
-    #     COMMAND ${CMAKE_COMMAND} -E echo Download start
-    # )
 endfunction(program_flash)
 
 function(search_application component_path)
@@ -253,7 +250,9 @@ function(search_application component_path)
         foreach(cmakelists_file ${cmakelists_files})
         get_filename_component(app_relative_dir ${cmakelists_file} DIRECTORY)
         get_filename_component(app_name ${app_relative_dir} NAME)
-            if(${APP} STREQUAL "all")
+            if(${APP} STREQUAL "SRC")
+                set(app_find_ok 0)
+            elseif(${APP} STREQUAL "all")
                 message("[run app:${app_name}],path:${app_relative_dir}")
                 add_subdirectory(${app_relative_dir})
                 set(app_find_ok 1)
@@ -275,5 +274,5 @@ include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Core)
 include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Debug)
 include_directories(${CMAKE_SOURCE_DIR}/firmware/SRC/Peripheral/inc)
 add_subdirectory(${CMAKE_SOURCE_DIR}/firmware/SRC)
-search_application(${CMAKE_SOURCE_DIR}/examples)
+search_application(${CMAKE_SOURCE_DIR}/firmware)
 program_flash()
