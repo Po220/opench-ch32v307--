@@ -235,11 +235,11 @@ endfunction(generate_bin)
 
 function(program_flash)
     set(CFG_FILE ${CMAKE_SOURCE_DIR}/firmware/SRC/tools/openocd/wch-riscv.cfg)
-    add_custom_target(download
+    set(HEX_FILE ${CMAKE_SOURCE_DIR}/output/${APP}/${APP}.hex)
+    add_custom_target(programtask
         COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
         COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
         COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "verify_image ${HEX_FILE}" -c exit
-        COMMAND ${CMAKE_COMMAND} -E echo Download finish
     )
 endfunction(program_flash)
 
