@@ -333,7 +333,11 @@ void DMA_Tx_Init( DMA_Channel_TypeDef* DMA_CHx, u32 ppadr, u32 memadr, u16 bufsi
 }
 
 void recode(void){
+
+        ES8388_ADDA_Cfg(1,0);
+        ES8388_Write_Reg(0x04, 0x00);
        GPIO_WriteBit(GPIOA,GPIO_Pin_8,1);  // 控制PA8，为1设置数据输入307
+       Delay_Ms(10);
        printf("Set PA8 1\r\n");
        printf("Init I2S\r\n");
        I2S2_Init_RX();  //I2S2 端口初始化，配置I2S2 通信格式飞利浦，16位，8K  初始化结束后开启I2S2
@@ -352,7 +356,11 @@ void recode(void){
 }
 
 void play(void){
+
+    ES8388_ADDA_Cfg(0,1);
+    ES8388_Output_Cfg(1);
     GPIO_WriteBit(GPIOA,GPIO_Pin_8,0);  // 控制PA8，为1设置数据输入307
+
     printf("Set PA8 0\r\n");
     Delay_Ms(10);
     printf("Init I2S\r\n");
@@ -496,15 +504,15 @@ void test_es8388(void) {
 
 void test_lcd(void){
     lcd_fill(0, 0, 239, 239, WHITE);
-    Delay_Ms(1000);
+    Delay_Ms(500);
     lcd_fill(0, 0, 239, 239, BLACK);
-    Delay_Ms(1000);
+    Delay_Ms(500);
     lcd_fill(0, 0, 239, 239, RED);
-    Delay_Ms(1000);
+    Delay_Ms(500);
     lcd_fill(0, 0, 239, 239, GREEN);
-    Delay_Ms(1000);
+    Delay_Ms(500);
     lcd_fill(0, 0, 239, 239, BLUE);
-    Delay_Ms(1000);
+    Delay_Ms(500);
 //    lcd_fill(0, 0, 239, 239, BRED);
 //    Delay_Ms(1000);
 //    lcd_fill(0, 0, 239, 239, GRED);
@@ -582,9 +590,9 @@ int main(void)
       ES8388_Set_Volume(22);      //设置耳机音量
 
       ES8388_I2S_Cfg(0,3);    //配置为飞利浦格式，16bit数据
-      ES8388_ADDA_Cfg(0,0);   //开启AD 开启DA
+      ES8388_ADDA_Cfg(1,1);   //关闭AD 关闭DA
       ES8388_Input_Cfg(0);    //AD选择1通道
-      ES8388_Output_Cfg(1);
+//      ES8388_Output_Cfg(1);
 
     while(1)
     {
