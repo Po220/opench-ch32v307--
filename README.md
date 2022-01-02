@@ -154,7 +154,7 @@
 
 ## 开发环境
 
-openCH 赤菟 可以使用 MounRiver Studio (MRS) 或 RT-Thread Studio 开发
+openCH 赤菟 支持 MounRiver Studio (MRS) ， RT-Thread Studio 亦或是CMake开发
 
 ### MounRiver Studio (MRS)
 
@@ -167,6 +167,14 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 [【视频】RT-Thread Studio 编译 语音识别例程](https://www.bilibili.com/video/BV1bL4y1n797) 【[视频](https://verimake.com/topics/303)】  
 [RT-Thread Studio 下载](https://www.rt-thread.org/page/studio.html)  
 
+### CMake 
+配置好 [`CMake`](https://cmake.org/) 和 [`ninja`](https://ninja-build.org/) , 开启你的赤菟之旅.
+
+- 键入`make build APP=Integrated_Test`编译工程，二进制文件将输出到`./output`路径下.`APP`参数替换成你想操作的工程
+- 键入`make program APP=Integrated_Test`将二进制文件下载至 赤菟。
+- 键入`make build_elipse APP=Intergrated_Test`输出eclipse工程到`./build.eclipse`路径，可直接导入MRS，RTT-studio等eclipse环境开发。
+
+
 ### `firmware` 例程的开发环境
 
 | 例程名                       | 开发环境         |
@@ -176,6 +184,58 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 | IIC_Sensor                   | MRS              |
 | KEY_TEST                     | MRS              |
 | CH32V307_RTT_VC_RC_by_es8388 | RT-Thread Studio |
+
+## 目录结构
+
+```
+.
+|-- CMakeLists.txt    
+|-- Makefile
+|-- README.md
+|-- doc
+|   |-- SCH_openCH_CH32V307_Board.pdf
+|   `-- pic
+|       |-- boardRes.jpg
+|       `-- chipRes.jpg
+`-- firmware
+    |-- CH32V307_RTT_VC_RC_by_es8388
+    |   `-- CH32V307_RTT_VC_RC
+    |-- Camera
+    |   |-- CMakeLists.txt
+    |   |-- Camera.wvproj
+    |   |-- User
+    |   `-- obj
+    |-- IIC_Sensor
+    |   |-- CMakeLists.txt
+    |   |-- IIC_Sensor.wvproj
+    |   |-- User
+    |   `-- obj
+    |-- Integrated_Test
+    |   |-- CMakeLists.txt
+    |   |-- Integrated_Test.wvproj
+    |   |-- User
+    |   `-- obj
+    |-- KEY_TEST
+    |   |-- CMakeLists.txt
+    |   |-- KEY_TEST.wvproj
+    |   |-- User
+    |   `-- obj
+    |-- Record_Play
+    |   |-- CMakeLists.txt
+    |   |-- User
+    |   `-- obj
+    |-- SRC
+    |   |-- CMakeLists.txt
+    |   |-- Core
+    |   |-- Debug
+    |   |-- Ld
+    |   |-- Peripheral
+    |   |-- Startup
+    |   `-- tools
+    `-- USART
+        |-- BLE_Serial
+        `-- Wifi_ESP8266
+```
 
 ## 开发资源
 
