@@ -22,12 +22,12 @@ APP?=Integrated_Test
 .PHONY : build
 
 build:
-	cmake -E make_directory build
-	cd build && cmake .. -G"Ninja" -DAPP=$(APP)
-	ninja -C build -j8
+	cmake -E make_directory build.ninja
+	cd build.ninja && cmake .. -G"Ninja" -DAPP=$(APP)
+	ninja -C build.ninja -j8
 
 program:
-	ninja programtask -C build -j8
+	ninja programtask -C build.ninja -j8
 
 build_eclipse:
 	@rm -rf build.eclipse
@@ -36,5 +36,5 @@ build_eclipse:
 	ninja -C build.eclipse -j8
 
 clean:
-	rm -rf output
+	rm -rf cmake_output
 	rm -rf build.eclipse

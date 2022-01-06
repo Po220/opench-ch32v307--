@@ -170,10 +170,11 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 ### CMake 
 配置好 [`CMake`](https://cmake.org/) 和 [`ninja`](https://ninja-build.org/) , 开启你的赤菟之旅.
 
-- 键入`make build APP=Integrated_Test`编译工程，二进制文件将输出到`./output`路径下.`APP`参数替换成你想操作的工程
+- 键入`make build APP=Integrated_Test`编译工程，二进制文件将输出到`./cmake_output`路径下.`APP`参数替换成你想操作的工程
 - 键入`make program APP=Integrated_Test`将二进制文件下载至 赤菟。
 - 键入`make build_elipse APP=Intergrated_Test`输出eclipse工程到`./build.eclipse`路径，可直接导入MRS，RTT-studio等eclipse环境开发。
 
+_详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](https://verimake.com/d/14-ch32v307-cmake-ch32v307)_
 
 ### `firmware` 例程的开发环境
 
