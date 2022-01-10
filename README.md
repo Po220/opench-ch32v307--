@@ -239,8 +239,8 @@ _详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](ht
 ```
 
 ## 开发资源
-
+* [openCH 赤菟开发板原理图](./doc/SCH_openCH_CH32V307_Board.pdf)
 * [CH32V307 介绍页面 (WCH)](http://www.wch.cn/products/CH32V307.html)
-* [CH32V307 官方例程 (WCH)](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)
+* [CH32V307 沁恒官方例程（用于赤菟开发板时需修改）](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
 * [CH32V307 芯片手册 (WCH)](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
 * [CH32V307 参考手册 (WCH)](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
