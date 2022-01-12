@@ -22,6 +22,7 @@ u8 RxBuffer[RXBUF_SIZE]={0};
 /*******************************************************************************
 * Function Name  : USARTx_CFG
 * Description    : Initializes the USART6 peripheral.
+* 描述	：	串口初始化
 * Input          : None
 * Return         : None
 *******************************************************************************/
@@ -29,7 +30,7 @@ void USARTx_CFG(void)
 {
 	GPIO_InitTypeDef  GPIO_InitStructure;
 	USART_InitTypeDef USART_InitStructure;
-
+	//开启时钟
 	RCC_APB1PeriphClockCmd(RCC_APB1Periph_UART6, ENABLE);
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOC, ENABLE);
 
@@ -39,24 +40,25 @@ void USARTx_CFG(void)
 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
 	GPIO_Init(GPIOC, &GPIO_InitStructure);
 	GPIO_InitStructure.GPIO_Pin = GPIO_Pin_1;
-	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IN_FLOATING;
+	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;           //RX，输入上拉
 	GPIO_Init(GPIOC, &GPIO_InitStructure);
 
-	USART_InitStructure.USART_BaudRate = 115200;
-	USART_InitStructure.USART_WordLength = USART_WordLength_8b;
-	USART_InitStructure.USART_StopBits = USART_StopBits_1;
-	USART_InitStructure.USART_Parity = USART_Parity_No;
-	USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None;
-	USART_InitStructure.USART_Mode = USART_Mode_Tx | USART_Mode_Rx;
+	USART_InitStructure.USART_BaudRate = 115200;                    // 波特率
+	USART_InitStructure.USART_WordLength = USART_WordLength_8b;     // 数据位 8
+	USART_InitStructure.USART_StopBits = USART_StopBits_1;          // 停止位 1
+	USART_InitStructure.USART_Parity = USART_Parity_No;             // 无校验
+	USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None; // 无硬件流控
+	USART_InitStructure.USART_Mode = USART_Mode_Tx | USART_Mode_Rx; //使能 RX 和 TX
 
 	USART_Init(UART6, &USART_InitStructure);
-	DMA_Cmd(DMA2_Channel7, ENABLE);                                    /* UART6 Rx */
-	USART_Cmd(UART6, ENABLE);
+	DMA_Cmd(DMA2_Channel7, ENABLE);                                  //开启接收 DMA
+	USART_Cmd(UART6, ENABLE);                                        //开启UART
 }
 
 /*******************************************************************************
 * Function Name  : DMA_INIT
-* Description    : Configures the DMA for USART2 & USART3.
+* Description    : Configures the DMA.
+* 描述	：	DMA 初始化
 * Input          : None
 * Return         : None
 *******************************************************************************/
@@ -65,26 +67,26 @@ void DMA_INIT(void)
 	DMA_InitTypeDef DMA_InitStructure;
 	RCC_AHBPeriphClockCmd(RCC_AHBPeriph_DMA2, ENABLE);
 
+	// TX DMA 初始化
 	DMA_DeInit(DMA2_Channel6);
-	DMA_InitStructure.DMA_PeripheralBaseAddr = (u32)(&UART6->DATAR);
-	DMA_InitStructure.DMA_MemoryBaseAddr = (u32)TxBuffer;
-	DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralDST;
-	DMA_InitStructure.DMA_BufferSize = 0;
-	DMA_InitStructure.DMA_PeripheralInc = DMA_PeripheralInc_Disable;
-	DMA_InitStructure.DMA_MemoryInc = DMA_MemoryInc_Enable;
-	DMA_InitStructure.DMA_PeripheralDataSize = DMA_PeripheralDataSize_Byte;
-	DMA_InitStructure.DMA_MemoryDataSize = DMA_MemoryDataSize_Byte;
-	DMA_InitStructure.DMA_Mode = DMA_Mode_Normal;
-	DMA_InitStructure.DMA_Priority = DMA_Priority_VeryHigh;
-	DMA_InitStructure.DMA_M2M = DMA_M2M_Disable;
+	DMA_InitStructure.DMA_PeripheralBaseAddr = (u32)(&UART6->DATAR);        // DMA 外设基址，需指向对应的外设
+	DMA_InitStructure.DMA_MemoryBaseAddr = (u32)TxBuffer;                   // DMA 内存基址，指向发送缓冲区的首地址
+	DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralDST;                      // 方向 : 外设 作为 终点，即 内存 ->  外设
+	DMA_InitStructure.DMA_BufferSize = 0;                                   // 缓冲区大小,即要DMA发送的数据长度,目前没有数据可发
+	DMA_InitStructure.DMA_PeripheralInc = DMA_PeripheralInc_Disable;        // 外设地址自增，禁用
+	DMA_InitStructure.DMA_MemoryInc = DMA_MemoryInc_Enable;                 // 内存地址自增，启用
+	DMA_InitStructure.DMA_PeripheralDataSize = DMA_PeripheralDataSize_Byte; // 外设数据位宽，8位(Byte)
+ 	DMA_InitStructure.DMA_MemoryDataSize = DMA_MemoryDataSize_Byte;         // 内存数据位宽，8位(Byte)
+	DMA_InitStructure.DMA_Mode = DMA_Mode_Normal;                           // 普通模式，发完结束，不循环发送
+	DMA_InitStructure.DMA_Priority = DMA_Priority_VeryHigh;                 // 优先级最高
+	DMA_InitStructure.DMA_M2M = DMA_M2M_Disable;                            // M2P,禁用M2M
 	DMA_Init(DMA2_Channel6, &DMA_InitStructure);
 
-	DMA_DeInit(DMA2_Channel7);
-	DMA_InitStructure.DMA_PeripheralBaseAddr = (u32)(&UART6->DATAR);
-	DMA_InitStructure.DMA_MemoryBaseAddr = (u32)RxBuffer;
-	DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralSRC;
-	DMA_InitStructure.DMA_BufferSize = RXBUF_SIZE;
-	DMA_InitStructure.DMA_Mode = DMA_Mode_Circular;
+	// RX DMA 初始化，环形缓冲区自动接收
+	DMA_InitStructure.DMA_MemoryBaseAddr = (u32)RxBuffer;                   // 接收缓冲区
+	DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralSRC;                      // 方向 : 外设 作为 源，即 内存 <- 外设
+	DMA_InitStructure.DMA_BufferSize = RXBUF_SIZE;                          // 缓冲区长度为 RXBUF_SIZE
+	DMA_InitStructure.DMA_Mode = DMA_Mode_Circular;                         // 循环模式，构成环形缓冲区
 	DMA_Init(DMA2_Channel7, &DMA_InitStructure);
 }
 
@@ -93,54 +95,56 @@ void DMA_INIT(void)
 /*******************************************************************************
 * Function Name  :  uartWriteWiFi
 * Description    :  send data to ESP8266 via UART6
-* Input          :  char * data          data to send
-*                   uint16_t num         number of data
-* Return         :  RESET                UART6 busy,failed to send
-*                   SET                  send success
+* 描述	：	向 WiFi 模组发送数据
+* Input          :  char * data          data to send	要发送的数据的首地址
+*                   uint16_t num         number of data	数据长度
+* Return         :  RESET                UART6 busy,failed to send	发送失败
+*                   SET                  send success				发送成功
 *******************************************************************************/
 FlagStatus uartWriteWiFi(char * data , uint16_t num)
 {
+    //如上次发送未完成，返回
 	if(DMA_GetCurrDataCounter(DMA2_Channel6) != 0){
 		return RESET;
 	}
 
     DMA_ClearFlag(DMA2_FLAG_TC8);
-	DMA_Cmd(DMA2_Channel6, DISABLE );
-	DMA2_Channel6->MADDR = (uint32_t)data;
-	DMA_SetCurrDataCounter(DMA2_Channel6,num);
-	DMA_Cmd(DMA2_Channel6, ENABLE); 
+	DMA_Cmd(DMA2_Channel6, DISABLE );           // 关 DMA 后操作
+	DMA2_Channel6->MADDR = (uint32_t)data;      // 发送缓冲区为 data
+	DMA_SetCurrDataCounter(DMA2_Channel6,num);  // 设置缓冲区长度
+	DMA_Cmd(DMA2_Channel6, ENABLE);             // 开 DMA
 	return SET;
 }
 
 /*******************************************************************************
 * Function Name  :  uartWriteWiFiStr
-* Description    :  send string to ESP8266 via UART6
+* Description    :  send string to ESP8266 via UART6	向 WiFi 模组发送字符串
 * Input          :  char * str          string to send
-*                   uint16_t num         number of data
-* Return         :  RESET                UART busy,failed to send
-*                   SET                  send success
+* Return         :  RESET                UART busy,failed to send	发送失败
+*                   SET                  send success				发送成功
 *******************************************************************************/
 FlagStatus uartWriteWiFiStr(char * str)
 {
     uint16_t num = 0;
-    while(str[num])num++;
+    while(str[num])num++;           // 计算字符串长度
     return uartWriteWiFi(str,num);
 }
 
 
 /*******************************************************************************
-* Function Name  :  uartReadWiFi
-* Description    :  read some bytes from UART buffer
-* Input          :  char * buffer        buffer to storage the data
-*                   uint16_t num         number of data to read
-* Return         :  int                  number of bytes read
+* Function Name  :  uartReadWiFireceive
+* Description    :  read some bytes from receive buffer 从接收缓冲区读出一组数据
+* Input          :  char * buffer        buffer to storage the data	用来存放读出数据的地址
+*                   uint16_t num         number of data to read		要读的字节数
+* Return         :  int                  number of bytes read		返回实际读出的字节数
 *******************************************************************************/
-uint16_t rxBufferReadPos = 0;
+uint16_t rxBufferReadPos = 0;       //接收缓冲区读指针
 uint32_t uartReadWiFi(char * buffer , uint16_t num)
 {
-    uint16_t rxBufferEnd = RXBUF_SIZE - DMA_GetCurrDataCounter(DMA2_Channel7);
+    uint16_t rxBufferEnd = RXBUF_SIZE - DMA_GetCurrDataCounter(DMA2_Channel7); //计算 DMA 数据尾的位置
     uint16_t i = 0;
     if (rxBufferReadPos == rxBufferEnd){
+		// 无数据，返回
         return 0;
     }
 
@@ -149,6 +153,7 @@ uint32_t uartReadWiFi(char * buffer , uint16_t num)
         i++;
         rxBufferReadPos++;
         if(rxBufferReadPos >= RXBUF_SIZE){
+            // 超出缓冲区，回零
             rxBufferReadPos = 0;
         }
     }
@@ -157,33 +162,36 @@ uint32_t uartReadWiFi(char * buffer , uint16_t num)
 
 /*******************************************************************************
 * Function Name  :  uartReadByteWiFi
-* Description    :  read one byte from UART buffer
+* Description    :  read one byte from UART buffer	从接收缓冲区读出 1 字节数据
 * Input          :  None
-* Return         :  char    read data
+* Return         :  char    read data				返回读出的数据(无数据也返回0)
 *******************************************************************************/
 char uartReadByteWiFi()
 {
     char ret;
     uint16_t rxBufferEnd = RXBUF_SIZE - DMA_GetCurrDataCounter(DMA2_Channel7);
     if (rxBufferReadPos == rxBufferEnd){
+        // 无数据，返回
         return 0;
     }
     ret = RxBuffer[rxBufferReadPos];
     rxBufferReadPos++;
     if(rxBufferReadPos >= RXBUF_SIZE){
+        // 超出缓冲区，回零
         rxBufferReadPos = 0;
     }
     return ret;
 }
 /*******************************************************************************
 * Function Name  :  uartAvailableWiFi
-* Description    :  get number of bytes Available to read from the UART buffer
+* Description    :  get number of bytes Available to read from the UART buffer	获取缓冲区中可读数据的数量
 * Input          :  None
-* Return         :  uint16_t    number of bytes Available to read
+* Return         :  uint16_t    number of bytes Available to read				返回可读数据数量
 *******************************************************************************/
 uint16_t uartAvailableWiFi()
 {
-    uint16_t rxBufferEnd = RXBUF_SIZE - DMA_GetCurrDataCounter(DMA2_Channel7);
+    uint16_t rxBufferEnd = RXBUF_SIZE - DMA_GetCurrDataCounter(DMA2_Channel7);//计算 DMA 数据尾的位置
+    // 计算可读字节
     if (rxBufferReadPos <= rxBufferEnd){
         return rxBufferEnd - rxBufferReadPos;
     }else{
