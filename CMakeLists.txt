@@ -172,10 +172,10 @@ function(generate_bin)
         set(target_name firmware)
     else()
         if(${above_relative_dir_name} STREQUAL "firmware")
-            set(OUTPUT_DIR ${CMAKE_SOURCE_DIR}/output/${current_relative_dir_name})
+            set(OUTPUT_DIR ${CMAKE_SOURCE_DIR}/cmake_output/${current_relative_dir_name})
             set(target_name ${current_relative_dir_name})
         else()
-            set(OUTPUT_DIR ${CMAKE_SOURCE_DIR}/output/${above_relative_dir_name}/${current_relative_dir_name})
+            set(OUTPUT_DIR ${CMAKE_SOURCE_DIR}/cmake_output/${above_relative_dir_name}/${current_relative_dir_name})
             set(target_name ${current_relative_dir_name}_${mainname})
         endif()
     endif()
@@ -235,7 +235,7 @@ endfunction(generate_bin)
 
 function(program_flash)
     set(CFG_FILE ${CMAKE_SOURCE_DIR}/firmware/SRC/tools/openocd/wch-riscv.cfg)
-    set(HEX_FILE ${CMAKE_SOURCE_DIR}/output/${APP}/${APP}.hex)
+    set(HEX_FILE ${CMAKE_SOURCE_DIR}/cmake_output/${APP}/${APP}.hex)
     add_custom_target(programtask
         COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "flash erase_sector wch_riscv 0 last " -c exit
         COMMAND ${CMAKE_OPENOCD} -f ${CFG_FILE} -c init -c halt -c "program ${HEX_FILE} 0x08000000" -c exit
