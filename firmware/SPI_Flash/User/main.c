@@ -34,6 +34,21 @@
 #define W25Q64  0XEF16
 #define W25Q128 0XEF17
 
+/* GigaDevice SPIFalsh ID */
+#define GD25Q80  0XC813
+#define GD25Q16  0XC814
+#define GD25Q32  0XC815
+#define GD25Q64  0XC816
+#define GD25Q128 0XC817
+
+/* Fudan Micro SPIFalsh ID */
+#define FM25x08  0XA113
+#define FM25x16  0XA114
+#define FM25x32  0XA115
+#define FM25x64  0XA116
+#define FM25x128 0XA117
+
+
 /* Winbond SPIFalsh Instruction List */  //详情见Flash芯片数据手册
 #define W25X_WriteEnable          0x06
 #define W25X_WriteDisable         0x04
@@ -56,7 +71,7 @@
 
 /* Global Variable */
 u8 SPI_FLASH_BUF[4096];
-const u8 TEXT_Buf[]={"CH32V307 SPI FLASH W25Qxx"};
+const u8 TEXT_Buf[]={"CH32V307 SPI FLASH 25Qxx"};
 #define SIZE sizeof(TEXT_Buf)
 
 /*******************************************************************************
@@ -461,7 +476,7 @@ void SPI_Flash_WAKEUP(void)
 *******************************************************************************/
 int main(void)
 {
-    u8 datap[SIZE];
+    u8 datap[SIZE]={0};
     u16 Flash_Model;
 
     Delay_Init();
@@ -471,7 +486,7 @@ int main(void)
     SPI_Flash_Init();
 
     Flash_Model = SPI_Flash_ReadID();           //读取芯片ID
-    printf("Flash ID : 0x%x\r\n",Flash_Model);  //打印芯片ID
+    printf("Flash ID : 0x%X\r\n",Flash_Model);  //打印芯片ID
 
     switch(Flash_Model)                         //按芯片ID显示芯片型号
     {
@@ -500,18 +515,67 @@ int main(void)
 
             break;
 
+		case GD25Q80:
+            printf("GD25Q80 OK!\r\n");
+
+            break;
+
+        case GD25Q16:
+            printf("GD25Q16 OK!\r\n");
+
+            break;
+
+        case GD25Q32:
+            printf("GD25Q32 OK!\r\n");
+
+            break;
+
+        case GD25Q64:
+            printf("GD25Q64 OK!\r\n");
+
+            break;
+
+        case GD25Q128:
+            printf("GD25Q128 OK!\r\n");
+
+            break;
+        case FM25x08:
+            printf("FM25x80 OK!\r\n");
+
+            break;
+
+        case FM25x16:
+            printf("FM25x16 OK!\r\n");
+
+            break;
+
+        case FM25x32:
+            printf("FM25x32 OK!\r\n");
+
+            break;
+
+        case FM25x64:
+            printf("FM25x64 OK!\r\n");
+
+            break;
+
+        case FM25x128:
+            printf("FM25x128 OK!\r\n");
+
+            break;
+
         default:
             printf("Fail!\r\n");
 
           break;
 
     }
-    printf("Start Erase W25Qxx....\r\n");
+    printf("Start Erase 25Qxx....\r\n");
     SPI_Flash_Erase_Sector(0);                  //擦除芯片的第一个扇区。以0xFF填充
-    printf("W25Qxx Erase Finished!\r\n");
+    printf("25Qxx Erase Finished!\r\n");
 
     Delay_Ms(500);
-    printf("Start Read W25Qxx....\r\n");
+    printf("Start Read 25Qxx....\r\n");
     SPI_Flash_Read(datap,0x0,SIZE);             //读取第一个扇区的SIZE个数据，返回0xFF以验证Flash擦除是填充0xFF
     for (int i = 0; i < SIZE; ++i) {
         printf("0x%x ", datap[i] );
@@ -519,12 +583,12 @@ int main(void)
     printf("\r\n");
 
     Delay_Ms(500);
-    printf("Start Write W25Qxx....\r\n");
+    printf("Start Write 25Qxx....\r\n");
     SPI_Flash_Write((u8*)TEXT_Buf,0x0,SIZE);    //在0x0地址开始写入“CH32V307 SPI FLASH W25Qxx”字符串
-    printf("W25Qxx Write Finished!\r\n");
+    printf("25Qxx Write Finished!\r\n");
 
     Delay_Ms(500);
-    printf("Start Read W25Qxx....\r\n");
+    printf("Start Read 25Qxx....\r\n");
     SPI_Flash_Read(datap,0x0,SIZE);             //读取0x0地址开始的数据，即刚刚写入的字符串，并打印出来验证。
     printf("%s\r\n", datap );
 
