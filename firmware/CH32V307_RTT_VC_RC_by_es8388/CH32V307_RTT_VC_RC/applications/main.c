@@ -52,7 +52,7 @@ typedef struct
 
 
 /* Global Variable */
-const char *key_words[]={"上", "下", "左", "右","开启","停止","加速","减速" };
+const char *key_words[]={"上", "下", "左", "右","启动","停止","加速","减速" };
 
 rt_uint16_t         V_Data[VDBUF_LEN*2]={1}; //放到data段,放bss不行，待确认
 rt_atap_arg         atap_arg;
@@ -260,7 +260,7 @@ void lcd_display(void *parameter)
                         lcd_fill(x1,y1,x2,y2,RED);
                         break;
                     case on:
-                        lcd_show_string(90,7+24,24,"On");
+                        lcd_show_string(90,7+24,24,"power on");
                         bledata[0]=0xaa;
                         bledata[1]=0x55;
                         bledata[2]=0x01;
@@ -268,7 +268,7 @@ void lcd_display(void *parameter)
                         ch9141_send(bledata,4);
                         break;
                     case off:
-                        lcd_show_string(90,7+24,24,"Off");
+                        lcd_show_string(90,7+24,24,"power off");
                         bledata[0]=0xaa;
                         bledata[1]=0x55;
                         bledata[2]=0x01;
@@ -279,20 +279,12 @@ void lcd_display(void *parameter)
                         lcd_show_string(90,7+24,24,"speed up");
                         bledata[0]=0xaa;
                         bledata[1]=0x55;
-
-
-
-
-
-
-
-
                         bledata[2]=0x02;
                         bledata[3]=0x01;
                         ch9141_send(bledata,4);
                         break;
                     case speeddown:
-                        lcd_show_string(90,7+24,24,"speed down");
+                        lcd_show_string(90,7+24,24,"speed dwn");
                         bledata[0]=0xaa;
                         bledata[1]=0x55;
                         bledata[2]=0x02;
@@ -313,10 +305,12 @@ void lcd_display(void *parameter)
 int main(void)
 {
     rt_err_t result;
+    rt_uint8_t flash_sta;
 
     rt_kprintf("MCU: CH32V307\n");
 	rt_kprintf("SysClk: %dHz\n",SystemCoreClock);
     rt_kprintf("www.wch.cn\n");
+
     /* at_client 使用uart7 */
 //    at_client_init("uart7",512);
 
