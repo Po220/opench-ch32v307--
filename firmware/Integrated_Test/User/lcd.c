@@ -218,10 +218,10 @@ void lcd_init(void)
     lcd_write_data(0x33);
     /*  Gate Control */
     lcd_write_cmd(0xB7);
-    lcd_write_data(0x35);
+    lcd_write_data(0x00);
     /* VCOM Setting */
     lcd_write_cmd(0xBB);
-    lcd_write_data(0x19);
+    lcd_write_data(0x3F);
     /* LCM Control */
     lcd_write_cmd(0xC0);
     lcd_write_data(0x2C);
@@ -230,7 +230,7 @@ void lcd_init(void)
     lcd_write_data(0x01);
     /* VRH Set */
     lcd_write_cmd(0xC3);
-    lcd_write_data(0x12);
+    lcd_write_data(0x0D);
     /* VDV Set */
     lcd_write_cmd(0xC4);
     lcd_write_data(0x20);
@@ -245,36 +245,37 @@ void lcd_init(void)
     lcd_write_data(0xA1);
     /* Positive Voltage Gamma Control */
     lcd_write_cmd(0xE0);
-    lcd_write_data(0xD0);
-    lcd_write_data(0x04);
-    lcd_write_data(0x0D);
-    lcd_write_data(0x11);
-    lcd_write_data(0x13);
-    lcd_write_data(0x2B);
+    lcd_write_data(0xF0);
+    lcd_write_data(0x03);
+    lcd_write_data(0x09);
+    lcd_write_data(0x03);
+    lcd_write_data(0x03);
+    lcd_write_data(0x10);
+    lcd_write_data(0x2D);
+    lcd_write_data(0x43);
     lcd_write_data(0x3F);
-    lcd_write_data(0x54);
-    lcd_write_data(0x4C);
-    lcd_write_data(0x18);
+    lcd_write_data(0x33);
     lcd_write_data(0x0D);
-    lcd_write_data(0x0B);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x23);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x29);
+    lcd_write_data(0x32);
     /* Negative Voltage Gamma Control */
     lcd_write_cmd(0xE1);
-    lcd_write_data(0xD0);
-    lcd_write_data(0x04);
+    lcd_write_data(0xF0);
     lcd_write_data(0x0C);
-    lcd_write_data(0x11);
-    lcd_write_data(0x13);
-    lcd_write_data(0x2C);
-    lcd_write_data(0x3F);
-    lcd_write_data(0x44);
-    lcd_write_data(0x51);
-    lcd_write_data(0x2F);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x20);
-    lcd_write_data(0x23);
+    lcd_write_data(0x10);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x0A);
+    lcd_write_data(0x2D);
+    lcd_write_data(0x33);
+    lcd_write_data(0x45);
+    lcd_write_data(0x3A);
+    lcd_write_data(0x14);
+    lcd_write_data(0x19);
+    lcd_write_data(0x31);
+    lcd_write_data(0x37);
+
     /* Display Inversion On */
     lcd_write_cmd(0x21);
     /* Sleep Out */
