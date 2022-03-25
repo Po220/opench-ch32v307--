@@ -160,8 +160,8 @@ _详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](ht
 |                     | PA10    | UART1_RX   | 复用：DVP_D1                                                      |
 | 串口2               | PA2     | UART2_TX   | 通过跳线帽选择调试器串口连接UART1或者UART2                        |
 |                     | PA3     | UART2_RX   | 通过跳线帽选择调试器串口连接UART1或者UART2                        |
-| WIFI ESP8266        | PC0     | UART6_TX   | ESP8266_RX                                                        |
-|                     | PC1     | UART6_RX   | ESP8266_TX                                                        |
+| WiFi 接口           | PC0     | UART6_TX   | ESP8266_RX <兼容 ESP-01，ESP-01S WiFi 模块>                        |
+|                     | PC1     | UART6_RX   | ESP8266_TX <使用时注意 WiFi 天线朝向板外>                          |
 | 蓝牙 CH9141         | PC2     | UART7_TX   | CH9141_RX                                                         |
 |                     | PC3     | UART7_RX   | CH9141_TX                                                         |
 |                     | PA7     | BLE_AT     | BLE控制管脚 0为AT模式，1为透传模式                                |
