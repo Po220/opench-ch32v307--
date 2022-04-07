@@ -2,6 +2,12 @@
 
 ## 简介
 
+openCH 赤菟 开发板 是 VeriMake 设计生产的、基于 RISC-V MCU 的嵌入式开发板，搭载 CH32V307 芯片，有丰富的外设。  
+VeriMake 会在 [Bilibili 账号](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
+VeriMake 论坛也有专门的 [赤菟版块](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
+相关硬件可以从 [VeriMake的淘宝店](https://verimake.taobao.com/) 购买。  
+![二维码](./doc/pic/BiliTao-QR-Code-0.15-fillet.jpg)
+
 ### 板载资源
 
 ![板载资源](./doc/pic/boardRes.jpg)
@@ -121,7 +127,7 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 9. 项目已导入，但一些文件夹仍处于未链接状态（带感叹号`!`）。需要将它们从项目中删除  
    ![删除链接文件夹](./doc/pic/MRS_delectUnlinked.png)
 10. 此时编译，项目下会多出一些文件夹，且编译可以通过  
-   ![编译通过](./doc/pic/MRS_exportSuccess.png.png)
+   ![编译通过](./doc/pic/MRS_exportSuccess.png)
 
 ### RT-Thread Studio
 
