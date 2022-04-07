@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <projectDescription>
 	<name>UART_Basic</name>
-	<comment></comment>
+	<comment/>
 	<projects>
 	</projects>
 	<buildSpec>
@@ -27,7 +27,7 @@
 		<link>
 			<name>Core</name>
 			<type>2</type>
-			<location>D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Core</location>
+			<locationURI>PARENT-2-PROJECT_LOC/SRC/Core</locationURI>
 		</link>
 		<link>
 			<name>Debug</name>
@@ -53,7 +53,7 @@
 	<filteredResources>
 		<filter>
 			<id>1595986042669</id>
-			<name></name>
+			<name/>
 			<type>22</type>
 			<matcher>
 				<id>org.eclipse.ui.ide.multiFilter</id>

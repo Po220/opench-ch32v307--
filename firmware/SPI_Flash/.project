@@ -27,7 +27,7 @@
 		<link>
 			<name>Core</name>
 			<type>2</type>
-			<location>D:/data/ProductLine/RTT-ch32v307/OSDoc/opench-ch32v307/firmware/SRC/Core</location>
+			<locationURI>copy_PARENT/SRC/Core</locationURI>
 		</link>
 		<link>
 			<name>Debug</name>
