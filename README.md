@@ -1,6 +1,12 @@
-# openCH 赤菟 开发板 开发资源 v1.0.0
+# openCH 赤菟 开发板 开发资源 v1.0.1
 
 ## 简介
+
+openCH 赤菟 开发板 是 VeriMake 设计生产的、基于 RISC-V MCU 的嵌入式开发板，搭载 CH32V307 芯片，有丰富的外设。  
+VeriMake 会在 [Bilibili 账号](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
+VeriMake 论坛也有专门的 [赤菟版块](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
+相关硬件可以从 [VeriMake的淘宝店](https://verimake.taobao.com/) 购买。  
+![二维码](./doc/pic/BiliTao-QR-Code-0.15-fillet.jpg)
 
 ### 板载资源
 
@@ -55,24 +61,76 @@ openCH 赤菟 支持 MounRiver Studio (MRS) ， RT-Thread Studio 亦或是CMake�
 
 ### `firmware` 例程的开发环境
 
-| 例程名                       | 开发环境         |
-| ---------------------------- | ---------------- |
-| Camera                       | MRS              |
-| Mic_UART                     | MRS              |
-| IIC_Sensor                   | MRS              |
-| Integrated_Test              | MRS              |
-| Record_Play                  | MRS              |
-| USART/BLE_Serial             | MRS              |
-| USART/Wifi_ESP8266           | MRS              |
-| USART/UART_DMA               | MRS              |
-| SPI_Flash                    | MRS              |
-| KEY_TEST                     | MRS              |
-| CH32V307_RTT_VC_RC_by_es8388 | RT-Thread Studio |
+| 例程名                             | 开发环境         |
+| ---------------------------------- | ---------------- |
+| Camera                             | MRS              |
+| Mic_UART                           | MRS              |
+| IIC_Sensor                         | MRS              |
+| Integrated_Test                    | MRS              |
+| Record_Play                        | MRS              |
+| USART/BLE_Serial                   | MRS              |
+| USART/Wifi_ESP8266                 | MRS              |
+| USART/UART_DMA                     | MRS              |
+| SPI_Flash                          | MRS              |
+| KEY_TEST                           | MRS              |
+| GreedySnake_Net\GreedySnake_Client | MRS              |
+| GreedySnake_Net\GreedySnake_Server | MRS              |
+| TcpClient                          | MRS              |
+| CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
 
 ### MounRiver Studio (MRS)
 
 大多数例程使用 MRS 开发：[MRS 上手教程](https://verimake.com/d/12-ch32v307-mrs)  【[视频](https://www.bilibili.com/video/BV1wq4y1m7JD/)】  
 MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)  
+
+#### 基于本仓库的 MRS 例程建立新项目
+
+本仓库中 MRS 例程的部分依赖文件放置于 'firmware/SRC' 文件夹中，单独复制例程到其它位置可能无法使用。  
+可用以下方法基于本仓库例程建立新项目：（本仓库的结构与沁恒官方的 CH32V307 `EVT` 类似，下面的方法也适用于 `EVT` 中的例程）  
+
+##### 方法一 在例程旁边建立项目（推荐）
+
+以此方法建立的项目不可移动或复制到其它位置使用。  
+此处将示范以 `UART_Basic` 为基础，建立新项目：
+
+1. 打开 `UART_Basic` 例程，在 `项目资源管理器` 中 右击 `UART_Basic`，选择 `复制`。（或者使用 `Ctrl C`)  
+   ![复制](./doc/pic/copy.png)
+2. 右击空白处，选择 `粘贴` （或者使用 `Ctrl V`)  
+   ![粘贴](./doc/pic/paste.png)
+3. 在弹出的对话框中修改项目名称，取消勾选 `使用缺省位置` 后，点击 `浏览`  
+   ![改名](./doc/pic/changeName.png)
+4. 到本项目的上一级目录中（此处是 `UART_Basic` 所在的 `USART` 文件夹中），新建文件夹并改名为项目名称  
+   ![新建文件夹](./doc/pic/newFolder.png)
+5. 选择新文件夹，返回对话框，点击 `复制`，就完成了。  
+   ![完成](./doc/pic/complete.png)
+6. 新项目编译通过  
+   ![编译通过](./doc/pic/MRS_buildSuccess.png)
+
+##### 方法二 使用 MRS 的导出功能
+
+以此方法导出的项目与原项目同名，可以移动或复制到其它位置使用。  
+此处示范导出 `UART_Basic`：
+
+1. 打开 `UART_Basic` 例程，在 `项目资源管理器` 中 右击 `UART_Basic`，选择 `导出`。  
+   ![导出](./doc/pic/MRS_export.png)
+2. 在弹出的对话框中选择 `常规` 分组中的 `文件系统`，点击 下一步  
+   ![导出选项](./doc/pic/MRS_exportSelection.png)
+3. 选择 `UART_Basic`，在 `选项` 中勾选 `创建文件的目录结构` 和 `解析并导出已连接资源`；再点击 `浏览` ，选择项目导出位置  
+   ![导出设置](./doc/pic/MRS_exportConfig.png)
+4. 点击 `完成`，即可完成项目导出。导出的项目包含所有的依赖文件。  
+   ![导出的项目](./doc/pic/MRS_exported.png)
+5. 导出的项目没有项目入口，可以通过 MRS 的 `加载` 功能打开（`文件` -> `加载`）。注意，加载的项目会覆盖 `项目资源管理器` 中的同名项目。  
+   ![文件->加载](./doc/pic/MRS_load.png.png)
+6. 在弹出的对话框中选择 `工程`，点击 `浏览`  
+   ![加载对话框](./doc/pic/MRS_loadSelection.png)
+7. 到导出的项目文件夹中，选择根目录下的 `.projuct` 文件，点击 `打开`  
+   ![加载.projuct](./doc/pic/MRS_loadProject.png)
+8. 返回对话框，点击 `确定`。如提示覆盖相同名称的工程，可选 `是`  
+   ![覆盖](./doc/pic/MRS_loadOverlay.png)
+9. 项目已导入，但一些文件夹仍处于未链接状态（带感叹号`!`）。需要将它们从项目中删除  
+   ![删除链接文件夹](./doc/pic/MRS_delectUnlinked.png)
+10. 此时编译，项目下会多出一些文件夹，且编译可以通过  
+   ![编译通过](./doc/pic/MRS_exportSuccess.png)
 
 ### RT-Thread Studio
 
@@ -160,8 +218,8 @@ _详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](ht
 |                     | PA10    | UART1_RX   | 复用：DVP_D1                                                      |
 | 串口2               | PA2     | UART2_TX   | 通过跳线帽选择调试器串口连接UART1或者UART2                        |
 |                     | PA3     | UART2_RX   | 通过跳线帽选择调试器串口连接UART1或者UART2                        |
-| WiFi 接口           | PC0     | UART6_TX   | ESP8266_RX <兼容 ESP-01，ESP-01S WiFi 模块>                        |
-|                     | PC1     | UART6_RX   | ESP8266_TX <使用时注意 WiFi 天线朝向板外>                          |
+| WiFi 接口           | PC0     | UART6_TX   | ESP8266_RX <兼容 ESP-01，ESP-01S WiFi 模块>                       |
+|                     | PC1     | UART6_RX   | ESP8266_TX <使用时注意 WiFi 天线朝向板外>                         |
 | 蓝牙 CH9141         | PC2     | UART7_TX   | CH9141_RX                                                         |
 |                     | PC3     | UART7_RX   | CH9141_TX                                                         |
 |                     | PA7     | BLE_AT     | BLE控制管脚 0为AT模式，1为透传模式                                |

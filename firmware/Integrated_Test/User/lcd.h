@@ -70,6 +70,7 @@ void lcd_show_string(u16 x, u16 y, u32 size, const char *fmt, ...);
 void lcd_show_image(u16 x, u16 y, u16 length, u16 wide, const u8 *p);
 
 void lcd_init(void);
+void LCD_SetBrightness(u8 brightness);
 
 void lcd_enter_sleep(void);
 void lcd_exit_sleep(void);

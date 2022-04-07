@@ -11,8 +11,6 @@
 #include "stdarg.h"
 
 
-
-
 #define LCD_CLEAR_SEND_NUMBER 5760
 
 u16 BACK_COLOR = BLACK, FORE_COLOR = WHITE;
@@ -56,19 +54,14 @@ void lcd_fsmc_init(void)
     FSMC_NORSRAMTimingInitTypeDef  writeTiming={0};
 
     RCC_AHBPeriphClockCmd(RCC_AHBPeriph_FSMC,ENABLE);
-    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB|RCC_APB2Periph_GPIOD|RCC_APB2Periph_GPIOE|RCC_APB2Periph_GPIOG,ENABLE);
-
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_14;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
-    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
-    GPIO_Init(GPIOB, &GPIO_InitStructure);
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB|RCC_APB2Periph_GPIOD|RCC_APB2Periph_GPIOE,ENABLE);
 
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0|GPIO_Pin_1|GPIO_Pin_4|GPIO_Pin_5|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_14|GPIO_Pin_15;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_13|GPIO_Pin_14|GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_11|GPIO_Pin_12|GPIO_Pin_13|GPIO_Pin_14|GPIO_Pin_15;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOE, &GPIO_InitStructure);
@@ -79,11 +72,12 @@ void lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    /* CS: PD7*/
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
+    /* CS: PD11*/
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_11;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
+    GPIO_ResetBits(GPIOD,GPIO_Pin_11);
 
     readWriteTiming.FSMC_AddressSetupTime = 0x01;
     readWriteTiming.FSMC_AddressHoldTime = 0x00;
@@ -132,38 +126,30 @@ void lcd_fsmc_init(void)
 *******************************************************************************/
 void TIM1_PWMOut_Init( u16 arr, u16 psc, u16 ccp )
 {
-    GPIO_InitTypeDef GPIO_InitStructure;
     TIM_OCInitTypeDef TIM_OCInitStructure;
     TIM_TimeBaseInitTypeDef TIM_TimeBaseInitStructure;
-
-    RCC_APB2PeriphClockCmd( RCC_APB2Periph_GPIOB | RCC_APB2Periph_TIM1, ENABLE );
-
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_14;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
-    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
-    GPIO_Init( GPIOB, &GPIO_InitStructure );
 
     TIM_TimeBaseInitStructure.TIM_Period = arr;
     TIM_TimeBaseInitStructure.TIM_Prescaler = psc;
     TIM_TimeBaseInitStructure.TIM_ClockDivision = TIM_CKD_DIV1;
     TIM_TimeBaseInitStructure.TIM_CounterMode = TIM_CounterMode_Up;
-    TIM_TimeBaseInit( TIM1, &TIM_TimeBaseInitStructure);
+    TIM_TimeBaseInit( TIM1, &TIM_TimeBaseInitStructure );
 
 #if (PWM_MODE == PWM_MODE1)
-  TIM_OCInitStructure.TIM_OCMode = TIM_OCMode_PWM1;
+    TIM_OCInitStructure.TIM_OCMode = TIM_OCMode_PWM1;
 
 #elif (PWM_MODE == PWM_MODE2)
     TIM_OCInitStructure.TIM_OCMode = TIM_OCMode_PWM2;
-
 #endif
 
-    TIM_OCInitStructure.TIM_OutputState = TIM_OutputState_Enable;
+    TIM_OCInitStructure.TIM_OutputState = TIM_OutputState_Disable;
+    TIM_OCInitStructure.TIM_OutputNState = TIM_OutputNState_Enable;
     TIM_OCInitStructure.TIM_Pulse = ccp;
-    TIM_OCInitStructure.TIM_OCPolarity = TIM_OCPolarity_High;
-    TIM_OC1Init( TIM1, &TIM_OCInitStructure );
+    TIM_OCInitStructure.TIM_OCNPolarity = TIM_OCNPolarity_High;
+    TIM_OC2Init( TIM1, &TIM_OCInitStructure );
 
-    TIM_CtrlPWMOutputs(TIM1, ENABLE );
-    TIM_OC1PreloadConfig( TIM1, TIM_OCPreload_Disable );
+    TIM_CtrlPWMOutputs( TIM1, ENABLE );
+    TIM_OC2PreloadConfig( TIM1, TIM_OCPreload_Disable );
     TIM_ARRPreloadConfig( TIM1, ENABLE );
     TIM_Cmd( TIM1, ENABLE );
 }
@@ -173,7 +159,12 @@ void lcd_gpio_init(void)
 
     GPIO_InitTypeDef  GPIO_InitStructure;
 
-    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOD, ENABLE);
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOD | RCC_APB2Periph_GPIOB | RCC_APB2Periph_TIM1, ENABLE);
+
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_14;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_Init(GPIOB, &GPIO_InitStructure);
 
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_13;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
@@ -185,6 +176,13 @@ void lcd_gpio_init(void)
     //wait at least 100ms for reset
     delay_ms(100);
     GPIO_SetBits(GPIOD,GPIO_Pin_13);
+    TIM1_PWMOut_Init( 100, 144-1, 50 );
+}
+
+void LCD_SetBrightness(u8 brightness)
+{
+    if (brightness > 100) brightness = 100;
+    TIM_SetCompare2( TIM1, brightness );
 }
 
 void lcd_init(void)
@@ -195,10 +193,10 @@ void lcd_init(void)
 
     lcd_write_cmd(0X04);
     id = lcd_read_data();      //dummy read
-    id = lcd_read_data();      //读到0X85
-    id = lcd_read_data();      //读取0X85
+    id = lcd_read_data();      //����0X85
+    id = lcd_read_data();      //��ȡ0X85
     id <<= 8;
-    id |= lcd_read_data();     //读取0X52
+    id |= lcd_read_data();     //��ȡ0X52
 
     printf("id = %x\r\n",id);
     delay_ms(50);
@@ -275,7 +273,6 @@ void lcd_init(void)
     lcd_write_data(0x19);
     lcd_write_data(0x31);
     lcd_write_data(0x37);
-
     /* Display Inversion On */
     lcd_write_cmd(0x21);
     /* Sleep Out */
@@ -753,13 +750,14 @@ void lcd_show_string(u16 x, u16 y, u32 size, const char *fmt, ...)
 void lcd_show_image(u16 x, u16 y, u16 length, u16 wide, const u8 *p)
 {
     u16 i=0;
+//    RT_ASSERT(p);
+
     if (x + length > LCD_W || y + wide > LCD_H)
     {
         printf("Error");
     }
 
     lcd_address_set(x, y, x + length - 1, y + wide - 1);
-
 
     for(i=0;i<length * wide * 2;i++)
     {
