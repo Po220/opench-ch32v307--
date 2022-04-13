@@ -13,4 +13,5 @@
 | GreedySnake_Net\GreedySnake_Client | MRS              |
 | GreedySnake_Net\GreedySnake_Server | MRS              |
 | TcpClient                          | MRS              |
+| LCD_LVGL                           | MRS              |
 | CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
