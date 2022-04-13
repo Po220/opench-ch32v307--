@@ -22,6 +22,8 @@ extern "C" {
 /*********************
  *      DEFINES
  *********************/
+#define MY_DISP_HOR_RES LCD_W
+#define MY_DISP_VER_RES LCD_H
 
 /**********************
  *      TYPEDEFS
