@@ -1,8 +1,26 @@
-# openCH 赤菟 开发板 开发资源 v1.0.1
+# openCH 赤菟 开发板 开发资源 v1.0.2
+
+- [openCH 赤菟 开发板 开发资源 v1.0.2](#opench-赤菟-开发板-开发资源-v102)
+	- [简介](#简介)
+		- [板载资源](#板载资源)
+		- [CH32V307VCT6](#ch32v307vct6)
+	- [开发环境](#开发环境)
+		- [`firmware` 例程的开发环境](#firmware-例程的开发环境)
+		- [MounRiver Studio (MRS)](#mounriver-studio-mrs)
+			- [基于本仓库的 MRS 例程建立新项目](#基于本仓库的-mrs-例程建立新项目)
+				- [方法一 在例程旁边建立项目（推荐）](#方法一-在例程旁边建立项目推荐)
+				- [方法二 使用 MRS 的导出功能](#方法二-使用-mrs-的导出功能)
+		- [RT-Thread Studio](#rt-thread-studio)
+		- [CMake](#cmake)
+	- [目录结构](#目录结构)
+	- [引脚分配](#引脚分配)
+	- [开发资源](#开发资源)
 
 ## 简介
 
 openCH 赤菟 开发板 是 VeriMake 设计生产的、基于 RISC-V MCU 的嵌入式开发板，搭载 CH32V307 芯片，有丰富的外设。  
+**原理图** 和其它开发资料见 [开发资源章节](#开发资源)  
+**引脚定义** 见 [引脚分配章节](#引脚分配)  
 VeriMake 会在 [Bilibili 账号](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
 VeriMake 论坛也有专门的 [赤菟版块](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
 相关硬件可以从 [VeriMake的淘宝店](https://verimake.taobao.com/) 购买。  
