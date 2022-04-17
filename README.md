@@ -1,16 +1,34 @@
-# openCH 赤菟 开发板 开发资源 v1.0.1
+# openCH 赤菟 开发板 开发资源 v1.0.2
+
+- [openCH 赤菟 开发板 开发资源 v1.0.2](#opench-赤菟-开发板-开发资源-v102)
+	- [简介](#简介)
+		- [板载资源](#板载资源)
+		- [CH32V307VCT6](#ch32v307vct6)
+	- [开发环境](#开发环境)
+		- [`firmware` 例程的开发环境](#firmware-例程的开发环境)
+		- [MounRiver Studio (MRS)](#mounriver-studio-mrs)
+			- [基于本仓库的 MRS 例程建立新项目](#基于本仓库的-mrs-例程建立新项目)
+				- [方法一 在例程旁边建立项目（推荐）](#方法一-在例程旁边建立项目推荐)
+				- [方法二 使用 MRS 的导出功能](#方法二-使用-mrs-的导出功能)
+		- [RT-Thread Studio](#rt-thread-studio)
+		- [CMake](#cmake)
+	- [目录结构](#目录结构)
+	- [引脚分配](#引脚分配)
+	- [开发资源](#开发资源)
 
 ## 简介
 
 openCH 赤菟 开发板 是 VeriMake 设计生产的、基于 RISC-V MCU 的嵌入式开发板，搭载 CH32V307 芯片，有丰富的外设。  
-VeriMake 会在 [Bilibili 账号](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
-VeriMake 论坛也有专门的 [赤菟版块](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
-相关硬件可以从 [VeriMake的淘宝店](https://verimake.taobao.com/) 购买。  
-![二维码](./doc/pic/BiliTao-QR-Code-0.15-fillet.jpg)
+**原理图** 和其它开发资料见 [***开发资源章节***](#开发资源)  
+**引脚定义** 见 [***引脚分配章节***](#引脚分配)  
+VeriMake 会在 [***Bilibili 账号***](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
+VeriMake 论坛也有专门的 [***赤菟版块***](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
+相关硬件可以从 [***VeriMake的淘宝店***](https://verimake.taobao.com/) 购买。  
+![***二维码***](./doc/pic/BiliTao-QR-Code-0.15-fillet.jpg)
 
 ### 板载资源
 
-![板载资源](./doc/pic/boardRes.jpg)
+![***板载资源***](./doc/pic/boardRes.jpg)
 
 * CH32V307VCT6
 * ES8388 音频采集与播放
@@ -29,7 +47,7 @@ VeriMake 论坛也有专门的 [赤菟版块](https://verimake.com/t/Chitu) 供�
   
 ### CH32V307VCT6
 
-![芯片资源](./doc/pic/chipRes.jpg)
+![***芯片资源***](./doc/pic/chipRes.jpg)
 
 * RISC-V4F 处理器，最高 144MHz 系统主频
 * 支持单周期乘法和硬件除法，支持硬件浮点运算 ( FPU )
@@ -76,12 +94,14 @@ openCH 赤菟 支持 MounRiver Studio (MRS) ， RT-Thread Studio 亦或是CMake�
 | GreedySnake_Net\GreedySnake_Client | MRS              |
 | GreedySnake_Net\GreedySnake_Server | MRS              |
 | TcpClient                          | MRS              |
+| LCD_LVGL                           | MRS              |
+| OV2640_to_LCD                      | MRS              |
 | CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
 
 ### MounRiver Studio (MRS)
 
-大多数例程使用 MRS 开发：[MRS 上手教程](https://verimake.com/d/12-ch32v307-mrs)  【[视频](https://www.bilibili.com/video/BV1wq4y1m7JD/)】  
-MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)  
+大多数例程使用 MRS 开发：[***MRS 上手教程***](https://verimake.com/d/12-ch32v307-mrs)  【[***视频***](https://www.bilibili.com/video/BV1wq4y1m7JD/)】  
+MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)  
 
 #### 基于本仓库的 MRS 例程建立新项目
 
@@ -94,17 +114,17 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 此处将示范以 `UART_Basic` 为基础，建立新项目：
 
 1. 打开 `UART_Basic` 例程，在 `项目资源管理器` 中 右击 `UART_Basic`，选择 `复制`。（或者使用 `Ctrl C`)  
-   ![复制](./doc/pic/copy.png)
+   ![***复制***](./doc/pic/copy.png)
 2. 右击空白处，选择 `粘贴` （或者使用 `Ctrl V`)  
-   ![粘贴](./doc/pic/paste.png)
+   ![***粘贴***](./doc/pic/paste.png)
 3. 在弹出的对话框中修改项目名称，取消勾选 `使用缺省位置` 后，点击 `浏览`  
-   ![改名](./doc/pic/changeName.png)
+   ![***改名***](./doc/pic/changeName.png)
 4. 到本项目的上一级目录中（此处是 `UART_Basic` 所在的 `USART` 文件夹中），新建文件夹并改名为项目名称  
-   ![新建文件夹](./doc/pic/newFolder.png)
+   ![***新建文件夹***](./doc/pic/newFolder.png)
 5. 选择新文件夹，返回对话框，点击 `复制`，就完成了。  
-   ![完成](./doc/pic/complete.png)
+   ![***完成***](./doc/pic/complete.png)
 6. 新项目编译通过  
-   ![编译通过](./doc/pic/MRS_buildSuccess.png)
+   ![***编译通过***](./doc/pic/MRS_buildSuccess.png)
 
 ##### 方法二 使用 MRS 的导出功能
 
@@ -112,41 +132,41 @@ MRS 的介绍和软件资源在：[MRS 官网](http://www.mounriver.com/)
 此处示范导出 `UART_Basic`：
 
 1. 打开 `UART_Basic` 例程，在 `项目资源管理器` 中 右击 `UART_Basic`，选择 `导出`。  
-   ![导出](./doc/pic/MRS_export.png)
+   ![***导出***](./doc/pic/MRS_export.png)
 2. 在弹出的对话框中选择 `常规` 分组中的 `文件系统`，点击 下一步  
-   ![导出选项](./doc/pic/MRS_exportSelection.png)
+   ![***导出选项***](./doc/pic/MRS_exportSelection.png)
 3. 选择 `UART_Basic`，在 `选项` 中勾选 `创建文件的目录结构` 和 `解析并导出已连接资源`；再点击 `浏览` ，选择项目导出位置  
-   ![导出设置](./doc/pic/MRS_exportConfig.png)
+   ![***导出设置***](./doc/pic/MRS_exportConfig.png)
 4. 点击 `完成`，即可完成项目导出。导出的项目包含所有的依赖文件。  
-   ![导出的项目](./doc/pic/MRS_exported.png)
+   ![***导出的项目***](./doc/pic/MRS_exported.png)
 5. 导出的项目没有项目入口，可以通过 MRS 的 `加载` 功能打开（`文件` -> `加载`）。注意，加载的项目会覆盖 `项目资源管理器` 中的同名项目。  
-   ![文件->加载](./doc/pic/MRS_load.png.png)
+   ![***文件->加载***](./doc/pic/MRS_load.png.png)
 6. 在弹出的对话框中选择 `工程`，点击 `浏览`  
-   ![加载对话框](./doc/pic/MRS_loadSelection.png)
+   ![***加载对话框***](./doc/pic/MRS_loadSelection.png)
 7. 到导出的项目文件夹中，选择根目录下的 `.projuct` 文件，点击 `打开`  
-   ![加载.projuct](./doc/pic/MRS_loadProject.png)
+   ![***加载.projuct***](./doc/pic/MRS_loadProject.png)
 8. 返回对话框，点击 `确定`。如提示覆盖相同名称的工程，可选 `是`  
-   ![覆盖](./doc/pic/MRS_loadOverlay.png)
+   ![***覆盖***](./doc/pic/MRS_loadOverlay.png)
 9. 项目已导入，但一些文件夹仍处于未链接状态（带感叹号`!`）。需要将它们从项目中删除  
-   ![删除链接文件夹](./doc/pic/MRS_delectUnlinked.png)
+   ![***删除链接文件夹***](./doc/pic/MRS_delectUnlinked.png)
 10. 此时编译，项目下会多出一些文件夹，且编译可以通过  
-   ![编译通过](./doc/pic/MRS_exportSuccess.png)
+   ![***编译通过***](./doc/pic/MRS_exportSuccess.png)
 
 ### RT-Thread Studio
 
 基于 RT-Thread 操作系统的工程可以使用 RT-Thread Studio 开发  
-[RT-Thread Studio 编译 语音识别例程](https://verimake.com/d/13-ch32v307-2021rtt-demo) 【[视频](https://www.bilibili.com/video/BV1bL4y1n797)】  
-[RT-Thread Studio 下载](https://www.rt-thread.org/page/studio.html)  
+[***RT-Thread Studio 编译 语音识别例程***](https://verimake.com/d/13-ch32v307-2021rtt-demo) 【[***视频***](https://www.bilibili.com/video/BV1bL4y1n797)】  
+[***RT-Thread Studio 下载***](https://www.rt-thread.org/page/studio.html)  
 
 ### CMake
 
-配置好 [`CMake`](https://cmake.org/) 和 [`ninja`](https://ninja-build.org/) , 开启你的赤菟之旅.
+配置好 [***`CMake`***](https://cmake.org/) 和 [***`ninja`***](https://ninja-build.org/) , 开启你的赤菟之旅.
 
-* 键入`make build APP=Integrated_Test`编译工程，二进制文件将输出到`./cmake_output`路径下.`APP`参数替换成你想操作的工程
-* 键入`make program APP=Integrated_Test`将二进制文件下载至 赤菟。
-* 键入`make build_elipse APP=Intergrated_Test`输出eclipse工程到`./build.eclipse`路径，可直接导入MRS，RTT-studio等eclipse环境开发。
+- 键入`make build APP=Integrated_Test`编译工程，二进制文件将输出到`./cmake_output`路径下.`APP`参数替换成你想操作的工程
+- 键入`make program APP=Integrated_Test`将二进制文件下载至 赤菟。
+- 键入`make build_elipse APP=Intergrated_Test`输出eclipse工程到`./build.eclipse`路径，可直接导入MRS，RTT-studio等eclipse环境开发。
 
-_详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](https://verimake.com/d/14-ch32v307-cmake-ch32v307)_
+*详细参考 : [**CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307**](https://verimake.com/d/14-ch32v307-cmake-ch32v307)*
 
 ## 目录结构
 
@@ -305,8 +325,8 @@ _详细参考 : [CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307](ht
 
 ## 开发资源
 
-* [openCH 赤菟开发板原理图](./doc/SCH_openCH_CH32V307_Board.pdf)
-* [CH32V307 介绍页面 (WCH)](http://www.wch.cn/products/CH32V307.html)
-* [CH32V307 沁恒官方例程（用于赤菟开发板时需修改）](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
-* [CH32V307 芯片手册 (WCH)](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
-* [CH32V307 参考手册 (WCH)](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
+* [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_CH32V307_Board.pdf)
+* [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
+* [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
+* [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
+* [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
