@@ -95,6 +95,7 @@ openCH 赤菟 支持 MounRiver Studio (MRS) ， RT-Thread Studio 亦或是CMake�
 | GreedySnake_Net\GreedySnake_Server | MRS              |
 | TcpClient                          | MRS              |
 | LCD_LVGL                           | MRS              |
+| OV2640_to_LCD                      | MRS              |
 | CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
 
 ### MounRiver Studio (MRS)
