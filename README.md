@@ -19,7 +19,7 @@
 ## 简介
 
 openCH 赤菟 开发板 是 VeriMake 设计生产的、基于 RISC-V MCU 的嵌入式开发板，搭载 CH32V307 芯片，有丰富的外设。  
-**原理图** 和其它开发资料见 [***开发资源章节***](#开发资源)  
+**原理图**、**尺寸与元件位号图**等其它开发资料见 [***开发资源章节***](#开发资源)  
 **引脚定义** 见 [***引脚分配章节***](#引脚分配)  
 VeriMake 会在 [***Bilibili 账号***](https://space.bilibili.com/356383684) 上发布相关的教程、应用案例视频。  
 VeriMake 论坛也有专门的 [***赤菟版块***](https://verimake.com/t/Chitu) 供开发者发帖展示相关项目、分享开发经验、提出开发过程中遇到问题等。  
@@ -326,6 +326,7 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 ## 开发资源
 
 * [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_CH32V307_Board.pdf)
+* [***openCH 赤菟开发板尺寸及元件位号图***](./doc/Dimension_openCH_CH32V307_Board.pdf)
 * [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
 * [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
 * [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
