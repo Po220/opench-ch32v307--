@@ -27,7 +27,7 @@
 //#define  LCD_RD_DATA()   *(__IO rt_uint8_t*)LCD_DATA
 
 #define  LCD_BL          30   //PB14
-#define  LCD_RESET       61   //PD13
+// #define  LCD_RESET       61   //PD13
 #define LCD_CLEAR_SEND_NUMBER 5760
 
 
@@ -68,12 +68,12 @@ static rt_err_t lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOB, &GPIO_InitStructure);
 
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0|GPIO_Pin_1|GPIO_Pin_4|GPIO_Pin_5|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_14|GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0|GPIO_Pin_1|GPIO_Pin_4|GPIO_Pin_5|GPIO_Pin_14|GPIO_Pin_15;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_11|GPIO_Pin_12|GPIO_Pin_13|GPIO_Pin_14|GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOE, &GPIO_InitStructure);
@@ -84,12 +84,12 @@ static rt_err_t lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    /* CS: PG12——PD11*/
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_11;
+    /* CS: PG12——PD7*/
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
-    GPIO_ResetBits(GPIOD,GPIO_Pin_11);
+    GPIO_ResetBits(GPIOD,GPIO_Pin_7);
 
     readWriteTiming.FSMC_AddressSetupTime = 0x01;
     readWriteTiming.FSMC_AddressHoldTime = 0x00;
@@ -136,11 +136,11 @@ static void lcd_gpio_init(void)
     rt_pin_mode(LCD_BL, PIN_MODE_OUTPUT);
     rt_pin_write(LCD_BL, PIN_HIGH);        //back light
 
-    rt_pin_mode(LCD_RESET, PIN_MODE_OUTPUT);
-    rt_pin_write(LCD_RESET, PIN_LOW);
+//    rt_pin_mode(LCD_RESET, PIN_MODE_OUTPUT);
+    // rt_pin_write(LCD_RESET, PIN_LOW);
     //wait at least 100ms for reset
     rt_thread_delay(100);
-    rt_pin_write(LCD_RESET, PIN_HIGH);
+    // rt_pin_write(LCD_RESET, PIN_HIGH);
 }
 
 static int rt_hw_lcd_init(void)

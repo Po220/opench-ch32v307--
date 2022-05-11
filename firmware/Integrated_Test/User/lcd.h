@@ -11,6 +11,9 @@
 #include"debug.h"
 #include"stdlib.h"
 
+#define  LCD_CMD         ((u32)0x6001FFFF)
+#define  LCD_DATA        ((u32)0x60020000)
+
 /* PWM Output Mode Definition */
 #define PWM_MODE1   0
 #define PWM_MODE2   1
@@ -23,8 +26,7 @@
 #define  delay_ms(x)  Delay_Ms(x)
 #define  delay_us(x)  Delay_Us(x)
 
-#define  LCD_CMD         ((u32)0x6001FFFF)
-#define  LCD_DATA        ((u32)0x60020000)
+
 
 #define LCD_W 240
 #define LCD_H 240
@@ -41,8 +43,6 @@
 #define GREEN            0x07E0
 #define CYAN             0x7FFF
 #define YELLOW           0xFFE0
-#define ORANGE           0xFD20
-#define PURPLE           0x8010
 #define BROWN            0XBC40
 #define BRRED            0XFC07
 #define GRAY             0X8430
@@ -51,8 +51,7 @@
 #define GRAY187          0XBDD7
 #define GRAY240          0XF79E
 #define LGRAY            0XC618
-#define GOLD             0xFEA0
-#define SILVER           0xC618
+
 
 void lcd_clear(u16 color);
 void lcd_address_set(u16 x1, u16 y1, u16 x2, u16 y2);

@@ -126,25 +126,6 @@ uint8_t Basic_Key_Handle( void )
     return keyval;
 }
 
-/*******************************************************************************
-* Function Name  : LCD_Reset_GPIO_Init
-* Description    : Init LCD reset GPIO.
-* Input          : None
-* Return         : None
-*******************************************************************************/
-void LCD_Reset_GPIO_Init(void)
-{
-    GPIO_InitTypeDef  GPIO_InitStructure;
-
-    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOD, ENABLE);
-
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_13;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
-    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
-    GPIO_Init(GPIOD, &GPIO_InitStructure);
-    GPIO_SetBits(GPIOD,GPIO_Pin_13);
-}
-
 void LED_GPIO_Init(void)
 {
     GPIO_InitTypeDef  GPIO_InitStructure;
@@ -557,9 +538,9 @@ int main(void)
 
   GPIO_INIT();
   LED_GPIO_Init();
-  LCD_Reset_GPIO_Init();
 
     lcd_init();
+    LCD_SetBrightness(40);
 
     Delay_Ms(100);
 
