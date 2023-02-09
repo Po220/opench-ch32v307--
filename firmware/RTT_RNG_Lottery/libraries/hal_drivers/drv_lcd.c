@@ -27,7 +27,7 @@
 //#define  LCD_RD_DATA()   *(__IO rt_uint8_t*)LCD_DATA
 
 #define  LCD_BL          30   //PB14
-#define  LCD_RESET       61   //PD13
+// #define  LCD_RESET       61   //PD13
 #define LCD_CLEAR_SEND_NUMBER 5760
 
 
@@ -68,12 +68,12 @@ static rt_err_t lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOB, &GPIO_InitStructure);
 
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0|GPIO_Pin_1|GPIO_Pin_4|GPIO_Pin_5|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_14|GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0|GPIO_Pin_1|GPIO_Pin_4|GPIO_Pin_5|GPIO_Pin_14|GPIO_Pin_15;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10|GPIO_Pin_11|GPIO_Pin_12|GPIO_Pin_13|GPIO_Pin_14|GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_10;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOE, &GPIO_InitStructure);
@@ -84,12 +84,11 @@ static rt_err_t lcd_fsmc_init(void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
 
-    /* CS: PG12——PD11*/
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_11;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
+    /* CS: PG12——PD7*/
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_Init(GPIOD, &GPIO_InitStructure);
-    GPIO_ResetBits(GPIOD,GPIO_Pin_11);
 
     readWriteTiming.FSMC_AddressSetupTime = 0x01;
     readWriteTiming.FSMC_AddressHoldTime = 0x00;
@@ -136,11 +135,11 @@ static void lcd_gpio_init(void)
     rt_pin_mode(LCD_BL, PIN_MODE_OUTPUT);
     rt_pin_write(LCD_BL, PIN_HIGH);        //back light
 
-    rt_pin_mode(LCD_RESET, PIN_MODE_OUTPUT);
-    rt_pin_write(LCD_RESET, PIN_LOW);
+//    rt_pin_mode(LCD_RESET, PIN_MODE_OUTPUT);
+    // rt_pin_write(LCD_RESET, PIN_LOW);
     //wait at least 100ms for reset
     rt_thread_delay(100);
-    rt_pin_write(LCD_RESET, PIN_HIGH);
+    // rt_pin_write(LCD_RESET, PIN_HIGH);
 }
 
 static int rt_hw_lcd_init(void)
@@ -164,10 +163,10 @@ static int rt_hw_lcd_init(void)
     lcd_write_data(0x33);
     /*  Gate Control */
     lcd_write_cmd(0xB7);
-    lcd_write_data(0x35);
+    lcd_write_data(0x00);
     /* VCOM Setting */
     lcd_write_cmd(0xBB);
-    lcd_write_data(0x19);
+    lcd_write_data(0x3F);
     /* LCM Control */
     lcd_write_cmd(0xC0);
     lcd_write_data(0x2C);
@@ -176,49 +175,50 @@ static int rt_hw_lcd_init(void)
     lcd_write_data(0x01);
     /* VRH Set */
     lcd_write_cmd(0xC3);
-    lcd_write_data(0x12);
+    lcd_write_data(0x0D);
     /* VDV Set */
     lcd_write_cmd(0xC4);
     lcd_write_data(0x20);
     /* Frame Rate Control in Normal Mode */
     lcd_write_cmd(0xC6);
-    lcd_write_data(0x0F);
+    lcd_write_data(0x03);    //60Hz-0x0F   82Hz-0x07  99Hz-0x03
     /* Power Control 1 */
     lcd_write_cmd(0xD0);
     lcd_write_data(0xA4);
     lcd_write_data(0xA1);
     /* Positive Voltage Gamma Control */
     lcd_write_cmd(0xE0);
-    lcd_write_data(0xD0);
-    lcd_write_data(0x04);
-    lcd_write_data(0x0D);
-    lcd_write_data(0x11);
-    lcd_write_data(0x13);
-    lcd_write_data(0x2B);
+    lcd_write_data(0xF0);
+    lcd_write_data(0x03);
+    lcd_write_data(0x09);
+    lcd_write_data(0x03);
+    lcd_write_data(0x03);
+    lcd_write_data(0x10);
+    lcd_write_data(0x2D);
+    lcd_write_data(0x43);
     lcd_write_data(0x3F);
-    lcd_write_data(0x54);
-    lcd_write_data(0x4C);
-    lcd_write_data(0x18);
+    lcd_write_data(0x33);
     lcd_write_data(0x0D);
-    lcd_write_data(0x0B);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x23);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x29);
+    lcd_write_data(0x32);
     /* Negative Voltage Gamma Control */
     lcd_write_cmd(0xE1);
-    lcd_write_data(0xD0);
-    lcd_write_data(0x04);
+    lcd_write_data(0xF0);
     lcd_write_data(0x0C);
-    lcd_write_data(0x11);
-    lcd_write_data(0x13);
-    lcd_write_data(0x2C);
-    lcd_write_data(0x3F);
-    lcd_write_data(0x44);
-    lcd_write_data(0x51);
-    lcd_write_data(0x2F);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x1F);
-    lcd_write_data(0x20);
-    lcd_write_data(0x23);
+    lcd_write_data(0x10);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x0E);
+    lcd_write_data(0x0A);
+    lcd_write_data(0x2D);
+    lcd_write_data(0x33);
+    lcd_write_data(0x45);
+    lcd_write_data(0x3A);
+    lcd_write_data(0x14);
+    lcd_write_data(0x19);
+    lcd_write_data(0x31);
+    lcd_write_data(0x37);
+
     /* Display Inversion On */
     lcd_write_cmd(0x21);
     /* Sleep Out */
