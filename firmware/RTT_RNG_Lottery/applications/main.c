@@ -54,7 +54,16 @@ typedef struct
 
 /* Global Variable */
 const char *key_words[]={"开始", "停", "左", "右","启动","停止","加速","减速" };
+#define NUM_NAMES 6 // 抽奖数量
 
+const char* names[NUM_NAMES] ={  // 抽奖名字
+        "(^_^)",
+        "(X_X)",
+        "(-_-)?",
+       "(TAT)",
+       "(@-@)",
+       "(/_ _)/"
+};
 rt_uint16_t         V_Data[VDBUF_LEN*2]={1}; //放到data段,放bss不行，待确认
 rt_atap_arg         atap_arg;
 rt_active_voice     active_voice[max_vc_con];
@@ -201,15 +210,16 @@ void rng()
     while(1)
     {
         if (status == 1) {
-            lcd_fill(115,120,115+80,120+32,WHITE);
+            lcd_fill(0, 90, LCD_W, LCD_H,WHITE);
         }
         while(RNG_GetFlagStatus(RNG_FLAG_DRDY)==RESET)
         {
         }
         random=RNG_GetRandomNumber();
-    //    printf("random:0x%08x\r\n",random);
-        lcd_show_num(120,120,random%32,3,32);   //%32表示在0~31之间的随机数。修改该值就可以得到0~N-1随机数，如果需要1~N随机数只需要%N+1即可。
-        Hal_Delay_Ms(80);     //修改跳动时间。单位
+        //printf("random:0x%08x\r\n",random);
+        lcd_set_color(WHITE, BLUE);
+        lcd_show_string(80,96,32,names[random%NUM_NAMES]);
+        Hal_Delay_Ms(100);     //修改跳动时间。单位
     }
 }
 
@@ -225,14 +235,9 @@ void lcd_display(void *parameter)
     /* 显示logo,log可自己导入 */
     lcd_show_image(0, 0, 80, 60, gImage_1);
 
-    /* 显示红色小块活动范围框 */
-    lcd_set_color(WHITE, BLUE);
-    lcd_draw_rectangle(3,63,233,233);
-    lcd_draw_rectangle(4,64,234,234);
-    lcd_draw_rectangle(5,65,235,235);
+    /* 黑线 */
+    lcd_fill(0,63,LCD_W,65,BLACK);
 
-    /* 显示红色小块初始位置  */
-//    lcd_fill(x1,y1,x2,y2,RED);
     lcd_show_string(115,120,24,"READY");
 
     while(1)

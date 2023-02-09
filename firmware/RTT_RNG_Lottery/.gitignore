@@ -11,4 +11,7 @@
 build
 dist
 packages
-/Debug/
+Debug
+
+# there is some .o without source code in applications/ , so we have to track them
+!applications/*

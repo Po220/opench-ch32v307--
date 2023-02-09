@@ -6,7 +6,7 @@
 
 
 #define FLASH_PAGE_SIZE     256
-#define PRG_FAIL            3
+#define PRG_FAIL            5
 #define PRG_SUCCESS         0
 
 #define SAVE_FLAG           54321
