@@ -4,6 +4,7 @@
 	- [简介](#简介)
 		- [板载资源](#板载资源)
 		- [CH32V307VCT6](#ch32v307vct6)
+	- [目录结构](#目录结构)
 	- [开发环境](#开发环境)
 		- [`firmware` 例程的开发环境](#firmware-例程的开发环境)
 		- [MounRiver Studio (MRS)](#mounriver-studio-mrs)
@@ -12,7 +13,6 @@
 				- [方法二 使用 MRS 的导出功能](#方法二-使用-mrs-的导出功能)
 		- [RT-Thread Studio](#rt-thread-studio)
 		- [CMake](#cmake)
-	- [目录结构](#目录结构)
 	- [引脚分配](#引脚分配)
 	- [开发资源](#开发资源)
 
@@ -30,48 +30,59 @@ VeriMake 论坛也有专门的 [***赤菟版块***](https://verimake.com/t/Chitu
 
 ![***板载资源***](./doc/pic/boardRes.jpg)
 
-* CH32V307VCT6
-* ES8388 音频采集与播放
-* AP3216C 距离与环境光传感器 (ALS&PS)
-* 128 Mbit 板载 Flash
-* Type-C USB 接口
-* 板载 WCH-Link 调试器
-* 两个用户 LED，一个五向开关 和 三个用户按键，支持睡眠唤醒
-* 温湿度传感器
-* 六轴重力与加速度传感器
-* 硬件 TF 卡 (micro-SD) 接口
-* 硬件 DVP 摄像头接口，支持 OV2640 模组
-* 1.33 寸 240x240 分辨率 LCD 屏，主控 ST7789，FSMC 控制
-* 11 个拓展 GPIO 端口
-* CH9141 BLE 透传模组，主从一体
+- CH32V307VCT6
+- ES8388 音频采集与播放
+- AP3216C 距离与环境光传感器 (ALS&PS)
+- 128 Mbit 板载 Flash
+- Type-C USB 接口
+- 板载 WCH-Link 调试器
+- 两个用户 LED，一个五向开关 和 三个用户按键，支持睡眠唤醒
+- 温湿度传感器
+- 六轴重力与加速度传感器
+- 硬件 TF 卡 (micro-SD) 接口
+- 硬件 DVP 摄像头接口，支持 OV2640 模组
+- 1.33 寸 240x240 分辨率 LCD 屏，主控 ST7789，FSMC 控制
+- 11 个拓展 GPIO 端口
+- CH9141 BLE 透传模组，主从一体
   
 ### CH32V307VCT6
 
 ![***芯片资源***](./doc/pic/chipRes.jpg)
 
-* RISC-V4F 处理器，最高 144MHz 系统主频
-* 支持单周期乘法和硬件除法，支持硬件浮点运算 ( FPU )
-* 64 KB SRAM，256 KB Flash
-* 供电电压：2.5/3.3 V，GPIO 单元独立供电
-* 多种低功耗模式：睡眠、停止、待机
-* 上/下电复位、可编程电压检测器
-* 2 组 18 路通用 DMA
-* 4 组运放比较器
-* 1 个随机数发生器 TRNG
-* 2 组 12 位 DAC 转换
-* 2 单元 16 通道 12 位 ADC 转换，16 路触摸按键 TouchKey
-* 10 组定时器
-* USB2.0 全速 OTG 接口
-* USB2.0 高速主机/设备接口（ 480 Mbps 内置 PHY ）
-* 3 个 USART 接口和 5 个 UART 接口
-* 2 个 CAN 接口（ 2.0B 主动）
-* SDIO 接口、FSM C接口、DVP 数字图像接口
-* 2 组 IIC 接口、3 组 SPI 接口、2 组 IIS 接口
-* 千兆以太网控制器 ETH（内置 10M PHY ）
-* 80 个 I/O 口，可以映射到16外部中断
-* CRC 计算单元，96 位芯片唯一 ID
-* 串行 2 线调试接口
-* 封装形式：LQFP64M、LQFP100
+- RISC-V4F 处理器，最高 144MHz 系统主频
+- 支持单周期乘法和硬件除法，支持硬件浮点运算 ( FPU )
+- 64 KB SRAM，256 KB Flash
+- 供电电压：2.5/3.3 V，GPIO 单元独立供电
+- 多种低功耗模式：睡眠、停止、待机
+- 上/下电复位、可编程电压检测器
+- 2 组 18 路通用 DMA
+- 4 组运放比较器
+- 1 个随机数发生器 TRNG
+- 2 组 12 位 DAC 转换
+- 2 单元 16 通道 12 位 ADC 转换，16 路触摸按键 TouchKey
+- 10 组定时器
+- USB2.0 全速 OTG 接口
+- USB2.0 高速主机/设备接口（ 480 Mbps 内置 PHY ）
+- 3 个 USART 接口和 5 个 UART 接口
+- 2 个 CAN 接口（ 2.0B 主动）
+- SDIO 接口、FSM C接口、DVP 数字图像接口
+- 2 组 IIC 接口、3 组 SPI 接口、2 组 IIS 接口
+- 千兆以太网控制器 ETH（内置 10M PHY ）
+- 80 个 I/O 口，可以映射到16外部中断
+- CRC 计算单元，96 位芯片唯一 ID
+- 串行 2 线调试接口
+- 封装形式：LQFP64M、LQFP100
+
+## 目录结构
+
+```shell
+.
+|-- doc (存放原理图、尺寸与元件位号图、文档图片等资料)
+`-- firmware (例程与库)
+    |-- Camera
+    |-- ...(其它例程)
+    `-- SRC ( CH32V307 库文件)
+```
 
 ## 开发环境
 
@@ -82,21 +93,21 @@ openCH 赤菟 支持 MounRiver Studio (MRS) ， RT-Thread Studio 亦或是CMake�
 | 例程名                             | 开发环境         |
 | ---------------------------------- | ---------------- |
 | Camera                             | MRS              |
-| Mic_UART                           | MRS              |
-| IIC_Sensor                         | MRS              |
-| Integrated_Test                    | MRS              |
-| Record_Play                        | MRS              |
-| USART/BLE_Serial                   | MRS              |
-| USART/Wifi_ESP8266                 | MRS              |
-| USART/UART_DMA                     | MRS              |
-| SPI_Flash                          | MRS              |
-| KEY_TEST                           | MRS              |
+| CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
 | GreedySnake_Net\GreedySnake_Client | MRS              |
 | GreedySnake_Net\GreedySnake_Server | MRS              |
-| TcpClient                          | MRS              |
+| IIC_Sensor                         | MRS              |
+| Integrated_Test                    | MRS              |
+| KEY_TEST                           | MRS              |
 | LCD_LVGL                           | MRS              |
-| OV2640_to_LCD                      | MRS              |
-| CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio |
+| Record_Play                        | MRS              |
+| RTT_RNG_Lottery                    | RT-Thread Studio |
+| SPI_Flash                          | MRS              |
+| TcpClient                          | MRS              |
+| USART/BLE_Serial                   | MRS              |
+| USART/Basic                        | MRS              |
+| USART/UART_DMA                     | MRS              |
+| USART/Wifi_ESP8266                 | MRS              |
 
 ### MounRiver Studio (MRS)
 
@@ -105,7 +116,7 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 
 #### 基于本仓库的 MRS 例程建立新项目
 
-本仓库中 MRS 例程的部分依赖文件放置于 'firmware/SRC' 文件夹中，单独复制例程到其它位置可能无法使用。  
+本仓库中 MRS 例程的部分依赖文件放置于 `firmware/SRC` 文件夹中，单独复制例程到其它位置可能无法使用。  
 可用以下方法基于本仓库例程建立新项目：（本仓库的结构与沁恒官方的 CH32V307 `EVT` 类似，下面的方法也适用于 `EVT` 中的例程）  
 
 ##### 方法一 在例程旁边建立项目（推荐）
@@ -167,58 +178,6 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 - 键入`make build_elipse APP=Intergrated_Test`输出eclipse工程到`./build.eclipse`路径，可直接导入MRS，RTT-studio等eclipse环境开发。
 
 *详细参考 : [**CH32V307教程 [番外] [开发环境-CMake] 赤菟CH32V307**](https://verimake.com/d/14-ch32v307-cmake-ch32v307)*
-
-## 目录结构
-
-```shell
-.
-|-- CMakeLists.txt    
-|-- Makefile
-|-- README.md
-|-- doc
-|   |-- SCH_openCH_CH32V307_Board.pdf
-|   `-- pic
-|       |-- boardRes.jpg
-|       `-- chipRes.jpg
-`-- firmware
-    |-- CH32V307_RTT_VC_RC_by_es8388
-    |   `-- CH32V307_RTT_VC_RC
-    |-- Camera
-    |   |-- CMakeLists.txt
-    |   |-- Camera.wvproj
-    |   |-- User
-    |   `-- obj
-    |-- IIC_Sensor
-    |   |-- CMakeLists.txt
-    |   |-- IIC_Sensor.wvproj
-    |   |-- User
-    |   `-- obj
-    |-- Integrated_Test
-    |   |-- CMakeLists.txt
-    |   |-- Integrated_Test.wvproj
-    |   |-- User
-    |   `-- obj
-    |-- KEY_TEST
-    |   |-- CMakeLists.txt
-    |   |-- KEY_TEST.wvproj
-    |   |-- User
-    |   `-- obj
-    |-- Record_Play
-    |   |-- CMakeLists.txt
-    |   |-- User
-    |   `-- obj
-    |-- SRC
-    |   |-- CMakeLists.txt
-    |   |-- Core
-    |   |-- Debug
-    |   |-- Ld
-    |   |-- Peripheral
-    |   |-- Startup
-    |   `-- tools
-    `-- USART
-        |-- BLE_Serial
-        `-- Wifi_ESP8266
-```
 
 ## 引脚分配
 
@@ -325,9 +284,9 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 
 ## 开发资源
 
-* [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_CH32V307_Board.pdf)
-* [***openCH 赤菟开发板尺寸及元件位号图***](./doc/Dimension_openCH_CH32V307_Board.pdf)
-* [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
-* [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
-* [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
-* [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
+- [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_CH32V307_Board.pdf)
+- [***openCH 赤菟开发板尺寸及元件位号图***](./doc/Dimension_openCH_CH32V307_Board.pdf)
+- [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
+- [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
+- [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
+- [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
