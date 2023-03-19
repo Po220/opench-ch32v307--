@@ -62,30 +62,42 @@ void AP3216C_ReadData(u16* ir, u16* ps, u16* als)
  * @param   reg		寄存器地址
  * @param   data	要写入的数据
  *
- * @return  u8		0,正常,其他,错误代码
+ * @return  u8		0,正常
+ *                  1 - 超时
+ *                  其他,错误代码
  */
 u8 AP3216C_WriteOneByte(u8 reg, u8 data)
 {
+    u8 res = 0;
     I2C_AcknowledgeConfig( I2C2, ENABLE );
 
     I2C_GenerateSTART( I2C2, ENABLE );
+    while(1){
+        if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) ){
+            res = 1;
+            break;
+        }
+        I2C_Send7bitAddress(I2C2,((AP3216C_ADDR << 1) | 0),I2C_Direction_Transmitter);//发送器件地址+写命令
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) );
-    I2C_Send7bitAddress(I2C2,((AP3216C_ADDR << 1) | 0),I2C_Direction_Transmitter);//发送器件地址+写命令
+        if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) ){  //等待应答
+            res = 1;
+            break;
+        }
+        I2C_SendData(I2C2,reg);     //写寄存器地址
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) );  //等待应答
+        if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_BYTE_TRANSMITTED ) ){  //等待应答
+            res = 1;
+            break;
+        }
 
-    I2C_SendData(I2C2,reg);     //写寄存器地址
+        while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
+        I2C_SendData(I2C2,data);      //发送数据
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_BYTE_TRANSMITTED ) ); //等待应答
-
-    while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
-    I2C_SendData(I2C2,data);      //发送数据
-
-    while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
-
+        while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
+        break;
+    }
     I2C_GenerateSTOP( I2C2, ENABLE );
-    return 0;
+    return res;
 }
 
 /**
@@ -103,10 +115,10 @@ u8 AP3216C_ReadOneByte(u8 reg)
 
     I2C_GenerateSTART( I2C2, ENABLE );
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) );
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) )return 1;
     I2C_Send7bitAddress(I2C2,(AP3216C_ADDR << 1) | 0X00,I2C_Direction_Transmitter); //发送器件地址+写命令
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) ); //等待应答
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) )return 1;  //等待应答
     I2C_SendData(I2C2,reg);         //写寄存器地址
 
     I2C_GenerateSTART( I2C2, ENABLE );

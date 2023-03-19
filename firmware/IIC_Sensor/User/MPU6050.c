@@ -10,7 +10,7 @@ u8 MPU_Init(void)
 	u8 res;
 
 	IIC_Init(100000,0x02);//初始化IIC总线
-	MPU_Write_Byte(MPU_PWR_MGMT1_REG,0X80);	//复位MPU6050
+	if(MPU_Write_Byte(MPU_PWR_MGMT1_REG,0X80)!=0)return 1;	//复位MPU6050
 	Delay_Ms(200);
 	MPU_Write_Byte(MPU_PWR_MGMT1_REG,0X00);	//唤醒MPU6050 
 //	MPU_Set_Gyro_Fsr(3);					//陀螺仪传感器,±2000dps
@@ -215,11 +215,17 @@ u8 MPU_Read_Len(u8 addr,u8 reg,u8 len,u8 *buf)
 
 	return 0;	
 }
-//IIC写一个字节 
-//reg:寄存器地址
-//data:数据
-//返回值:0,正常
-//    其他,错误代码
+
+/**
+ * @brief IIC写一个字节 
+ * 
+ * @param reg	: 寄存器地址
+ * @param data	: 数据
+ * 
+ * @return  u8		0 - 正常
+ *                  1 - 超时
+ *                  其他,错误代码
+ */
 u8 MPU_Write_Byte(u8 reg,u8 data) 				 
 { 
 
@@ -227,15 +233,15 @@ u8 MPU_Write_Byte(u8 reg,u8 data)
 
     I2C_GenerateSTART( I2C2, ENABLE );
  
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) );
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) )return 1;
     I2C_Send7bitAddress(I2C2,((MPU_ADDR << 1) | 0),I2C_Direction_Transmitter);//发送器件地址+写命令
 
-	while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) );  //等待应答
+	if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) )return 1;  //等待应答
     
     while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
     I2C_SendData(I2C2,reg);     //写寄存器地址
     
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_BYTE_TRANSMITTED ) ); //等待应答
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_BYTE_TRANSMITTED ) )return 1; //等待应答
   
 	while( I2C_GetFlagStatus( I2C2, I2C_FLAG_TXE ) ==  RESET );
     I2C_SendData(I2C2,data);      //发送数据
