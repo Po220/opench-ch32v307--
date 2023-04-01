@@ -11,7 +11,9 @@
  * @param   data	要写入的数据
  * @param   len		写入数据大小
  *
- * @return  u8		0,正常,其他,错误代码
+ * @return  u8		0 - 正常
+ *                  1 - 超时
+ *                  其他,错误代码
  */
 u8 AHT10_Write_Data(u8 cmd, u8 *data, u8 len)
 {
@@ -21,10 +23,10 @@ u8 AHT10_Write_Data(u8 cmd, u8 *data, u8 len)
 
 //    while( I2C_GetFlagStatus( I2C2, I2C_FLAG_BUSY ) != RESET );
     I2C_GenerateSTART( I2C2, ENABLE );
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ) );
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_MODE_SELECT ))return 1;
     I2C_Send7bitAddress(I2C2,((AHT10_IIC_ADDR << 1) | 0),I2C_Direction_Transmitter); //发送器件地址+写命令
 
-    while( !I2C_CheckEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED ) );
+    if(IIC_WaitEvent( I2C2, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED))return 1;;
 
     I2C_SendData(I2C2,cmd);         //写寄存器地址
 

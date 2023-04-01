@@ -185,10 +185,10 @@ void lcd_init(void)
 
     lcd_write_cmd(0X04);
     id = lcd_read_data();      //dummy read
-    id = lcd_read_data();      //读到0X85
-    id = lcd_read_data();      //读取0X85
+    id = lcd_read_data();      //璇诲埌0X85
+    id = lcd_read_data();      //璇诲彇0X85
     id <<= 8;
-    id |= lcd_read_data();     //读取0X52
+    id |= lcd_read_data();     //璇诲彇0X52
 
     printf("id = %x\r\n",id);
     delay_ms(50);
@@ -421,14 +421,13 @@ void lcd_draw_point_color(u16 x, u16 y, u16 color)
 void lcd_fill(u16 x_start, u16 y_start, u16 x_end, u16 y_end, u16 color)
 {
     u16 i = 0, j = 0;
-    u32 size = 0, size_remain = 0;
+    u32 size = 0;
 
     size = (x_end - x_start) * (y_end - y_start) * 2;
 
     if (size > LCD_CLEAR_SEND_NUMBER)
     {
         /* the number of remaining to be filled */
-        size_remain = size - LCD_CLEAR_SEND_NUMBER;
         size = LCD_CLEAR_SEND_NUMBER;
     }
 

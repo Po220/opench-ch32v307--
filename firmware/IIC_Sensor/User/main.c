@@ -1,7 +1,10 @@
-/*
- *@Note
-
-*/
+/**
+ * 
+ * 赤菟 v1.1.1 I2C 设备例程。
+ * 仅支持 赤菟 v1.1 硬件
+ * 磁力计 代码有待继续更新。
+ * 
+ */
 #include "QMI8658.h"
 #include "debug.h"
 #include "AHT_10.h"
@@ -41,21 +44,15 @@ int main(void)
 	lcd_show_string(180, 48, 16, "OK");
 
 	// QMI8658
-	// 测试 QMI8658 是否存在
-	u8 i2c_addr = 0X6B;
-	u8 res = IIC_ReadByte(i2c_addr, 0x00);
-	printf("I2C data @ address 0x%2X : 0x%2X\r\n", i2c_addr, res);
-
-	// 初始化
-	qmi8658_init();
+	qmi8658_init(); // 初始化 QMI8658，并校准，耗时 2~3 秒
 	qmi8658_enable_no_motion(ENABLE,qmi8658_Int_none);
 
 	//  end QMI8658
 
 	// QMC7983
 	// 测试 QMC7983 是否存在
-	i2c_addr = 0X2C;
-	res = 0x80;
+	uint8_t i2c_addr = 0X2C;
+	uint8_t res = 0x80;
 	res = IIC_WriteLen(i2c_addr, 0x0A, 1, &res);
 	if (res == 0)
 	{
@@ -97,8 +94,9 @@ int main(void)
 		i2c_addr = 0x2C;
 		u8 display_y = 176;
 		u8 emm_status = IIC_ReadByte(i2c_addr, 0x06);
+		// Check DRDY
 		if (emm_status & 0x01)
-		{ // Check DRDY
+		{ 
 			IIC_ReadLen(i2c_addr, 0x00, 6, (u8 *)emm_lsb);
 			lcd_set_color(BLACK, WHITE);
 			lcd_show_string(0, display_y, 16, "QMC7983");
@@ -108,7 +106,6 @@ int main(void)
 			lcd_show_string(30, display_y + 48, 16, "Z : %6d", emm_lsb[2]);
 		}
 		// END QMC7983
-		if (1)
 		{ // AP3216C
 			// printf("read AP3216\r\n");
 			AP3216C_ReadData(&ir, &ps, &als); // 读取数据
