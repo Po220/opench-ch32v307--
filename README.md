@@ -44,8 +44,8 @@ VeriMake 论坛也有专门的 [***赤菟版块***](https://verimake.com/t/Chitu
 - Type-C USB 接口
 - 板载 WCH-Link 调试器
 - 两个用户 LED，一个五向开关 和 三个用户按键，支持睡眠唤醒
-- 温湿度传感器
 - 六轴重力与加速度传感器
+- 磁力计
 - 硬件 TF 卡 (micro-SD) 接口
 - 硬件 DVP 摄像头接口，支持 OV2640 模组
 - 1.33 寸 240x240 分辨率 LCD 屏，主控 ST7789，FSMC 控制
@@ -325,3 +325,6 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 - [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
 - [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
 - [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
+- [***QMI8658 芯片手册***](./doc/QMI8658A_Datasheet_Rev_A.pdf)
+- [***QMC7983 芯片手册***](./doc/QMC7983%20Datasheet%20-NCP-Rev1.0.pdf)
+  
