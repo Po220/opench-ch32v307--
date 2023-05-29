@@ -8,24 +8,25 @@
 
 ## 例程简介
 
-| 例程名                             | 开发环境         | 简介                 |
-| ---------------------------------- | ---------------- | -------------------- |
-| Camera                             | MRS              | OV2640摄像头例程     |
-| CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio | 语音识别例程         |
-| GreedySnake_Net\GreedySnake_Client | MRS              | 贪吃蛇例程，客户端   |
-| GreedySnake_Net\GreedySnake_Server | MRS              | 贪吃蛇例程，服务器端 |
-| IIC_Sensor                         | MRS              | I2C 传感器例程       |
-| Integrated_Test                    | MRS              | 出厂程序             |
-| KEY_TEST                           | MRS              | 按键例程             |
-| LCD_LVGL                           | MRS              | LVGL图形库例程       |
-| Record_Play                        | MRS              | ES8388录放音例程     |
-| RTT_RNG_Lottery                    | RT-Thread Studio | 随机抽奖例程         |
-| SPI_Flash                          | MRS              | 片外FLASH例程        |
-| TcpClient                          | MRS              | TCP 客户端例程       |
-| USART/BLE_Serial                   | MRS              | CH9141蓝牙串口例程   |
-| USART/Basic                        | MRS              | 串口轮询例程         |
-| USART/UART_DMA                     | MRS              | 串口DMA例程          |
-| USART/Wifi_ESP8266                 | MRS              | Wi-Fi 模组例程       |
+| 例程名                             | 开发环境         | 简介                   |
+| ---------------------------------- | ---------------- | ---------------------- |
+| Camera                             | MRS              | OV2640摄像头例程       |
+| CH32V307_RTT_VC_RC_by_es8388       | RT-Thread Studio | RT-Thread 语音识别例程 |
+| GreedySnake_Net\GreedySnake_Client | MRS              | 贪吃蛇例程，客户端     |
+| GreedySnake_Net\GreedySnake_Server | MRS              | 贪吃蛇例程，服务器端   |
+| IIC_Sensor                         | MRS              | I2C 传感器例程         |
+| Integrated_Test                    | MRS              | 出厂程序               |
+| KEY_TEST                           | MRS              | 按键例程               |
+| LCD_LVGL                           | MRS              | LVGL图形库例程         |
+| Record_Play                        | MRS              | ES8388录放音例程       |
+| RTT_RNG_Lottery                    | RT-Thread Studio | 随机抽奖例程           |
+| SPI_Flash                          | MRS              | 片外FLASH例程          |
+| TcpClient                          | MRS              | TCP 客户端例程         |
+| USART/BLE_Serial                   | MRS              | CH9141蓝牙串口例程     |
+| USART/Basic                        | MRS              | 串口轮询例程           |
+| USART/UART_DMA                     | MRS              | 串口DMA例程            |
+| USART/Wifi_ESP8266                 | MRS              | Wi-Fi 模组例程         |
+| VoiceRcgExam                       | MRS              | 裸机语音识别例程       |
 
 ## 基于本仓库的 MRS 例程建立新项目
 
