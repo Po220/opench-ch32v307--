@@ -52,6 +52,10 @@ VeriMake 论坛也有专门的 [***赤菟版块***](https://verimake.com/t/Chitu
 - 11 个拓展 GPIO 端口
 - CH9141 BLE 透传模组，主从一体
   
+>注：由于引脚冲突，部分功能不能同时使用：  
+>- 使用DVP 摄像头时，UART1、TF 卡、以太网 不能使用
+>- 使用以太网模块时， DVP 摄像头、ES8388（I2S 音频芯片）、TF 卡 不能使用
+  
 ### CH32V307VCT6
 
 ![***芯片资源***](./doc/pic/chipRes.jpg)
@@ -217,6 +221,11 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 
 ## 引脚分配
 
+注：由于引脚冲突，部分功能不能同时使用：
+
+- 使用DVP 摄像头时，UART1、TF 卡、以太网 不能使用
+- 使用以太网模块时， DVP 摄像头、ES8388（I2S 音频芯片）、TF 卡 不能使用
+
 | 端口功能             | 引脚名  | 功能       | 备注                                                              |
 | -------------------- | ------- | ---------- | ----------------------------------------------------------------- |
 | 按键                 | PA0     | Wake_Up    | 按下输入1                                                         |
@@ -256,30 +265,30 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 |                      | PC4     | LCD_TE     | 液晶 Tearing Effect 输出（帧同步）                                |
 | 摄像头 DVP           | PA9     | DVP_D0     | 复用：UART1_TX                                                    |
 |                      | PA10    | DVP_D1     | 复用：UART1_RX                                                    |
-|                      | PC8     | DVP_D2     | 复用：TF卡  D0                                                    |
-|                      | PC9     | DVP_D3     | 复用：TF卡  D1                                                    |
+|                      | PC8     | DVP_D2     | 复用：TF卡  D0 , 以太网模块 TX+                                   |
+|                      | PC9     | DVP_D3     | 复用：TF卡  D1 , 以太网模块 TX-                                   |
 |                      | PC11    | DVP_D4     | 复用：TF卡  D3                                                    |
 |                      | PB6     | DVP_D5     |                                                                   |
-|                      | PB8     | DVP_D6     |                                                                   |
-|                      | PB9     | DVP_D7     |                                                                   |
+|                      | PB8     | DVP_D6     | 复用：以太网模块 绿灯                                             |
+|                      | PB9     | DVP_D7     | 复用：以太网模块 黄灯                                             |
 |                      | PC10    | DVP_D8     | 复用：TF卡  D2                                                    |
 |                      | PC12    | DVP_D9     | 复用：TF卡  CLK                                                   |
 |                      | PB7     | DVP_RESSET |                                                                   |
 |                      | PA4     | DVP_HSYN   |                                                                   |
 |                      | PA5     | DVP_VSYNC  |                                                                   |
 |                      | PA6     | DVP_PCLK   |                                                                   |
-|                      | PC7     | DVP_PWDN   |                                                                   |
+|                      | PC7     | DVP_PWDN   | 复用：以太网模块 RX-                                              |
 |                      | PB10    | SCCB_SCL   | 复用： DVP QMI8658A ES8388 QMC7983 AP3216C                        |
 |                      | PB11    | SCCB_SDA   | 复用： DVP QMI8658A ES8388 QMC7983 AP3216C                        |
 | MP3 ES8388           | PB12    | I2S2_LRCK  |                                                                   |
 |                      | PB13    | I2S2_SCLK  |                                                                   |
 |                      | PB15    | I2S2_SD    |                                                                   |
-|                      | PC6     | I2S2_MCLK  |                                                                   |
+|                      | PC6     | I2S2_MCLK  | 复用：以太网模块 RX+                                              |
 |                      | PA8     | AUDIO_CTL  | I2S数据方向控制；1 : ES8388 -> MCU，录音；0 : MCU -> ES8388，播放 |
 |                      | PB10    | I2C2_SCL   | 复用：DVP QMI8658A ES8388 QMC7983 AP3216C                         |
 |                      | PB11    | I2C2_SDA   | 复用：DVP QMI8658A ES8388 QMC7983 AP3216C                         |
-| TF卡                 | PC8     | SD_D0      | 复用：DVP                                                         |
-|                      | PC9     | SD_D1      | 复用：DVP                                                         |
+| TF卡                 | PC8     | SD_D0      | 复用：DVP , 以太网模块 TX+                                        |
+|                      | PC9     | SD_D1      | 复用：DVP , 以太网模块 TX-                                        |
 |                      | PC10    | SD_D2      | 复用：DVP                                                         |
 |                      | PC11    | SD_D3      | 复用：DVP                                                         |
 |                      | PC12    | SD_CLK     | 复用：DVP                                                         |
