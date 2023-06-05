@@ -116,7 +116,7 @@ FlagStatus uartWriteWiFi(char *data, uint16_t num)
 		return RESET;
 	}
 
-	DMA_ClearFlag(DMA2_FLAG_TC8);
+	DMA_ClearFlag(DMA2_FLAG_TC6);
 	DMA_Cmd(DMA2_Channel6, DISABLE);			// 关 DMA 后操作
 	DMA2_Channel6->MADDR = (uint32_t)data;		// 发送缓冲区为 data
 	DMA_SetCurrDataCounter(DMA2_Channel6, num); // 设置缓冲区长度
