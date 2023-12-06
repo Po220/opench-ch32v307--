@@ -1,5 +1,4 @@
-// !!´ËÎª¾ÉÀý³Ì!! ÐÂÀý³ÌÎª OV2640_to_LCD£¬ÐÂÀý³ÌÊ¹ÓÃ²»Í¬µÄ LC ¿âºÍÉãÏñÍ·¿â
-// Ê¹ÓÃ DVP ½Ó¿Ú½ÓÊÕÉãÏñÍ·Í¼ÏñÊý¾Ý£¬±¾Àý³ÌÖÐ·Ö±æÂÊ 240*160£¬Ö§³Ö OV2640
+// ä½¿ç”¨ DVP æŽ¥å£æŽ¥æ”¶æ‘„åƒå¤´å›¾åƒæ•°æ®ï¼Œæœ¬ä¾‹ç¨‹ä¸­åˆ†è¾¨çŽ‡ 240*160ï¼Œæ”¯æŒ OV2640
 #include "debug.h"
 #include "lcd.h"
 #include "ov.h"
@@ -98,7 +97,7 @@ void DVP_Init(void)
     DVP->CR0 &= ~RB_DVP_MSK_DAT_MOD;
 
 #if (DVP_Work_Mode == RGB565_MODE)
-    /* VSYNC¡¢HSYNC:High level active */
+    /* VSYNCã€HSYNC:High level active */
     DVP->CR0 |= RB_DVP_D10_MOD | RB_DVP_V_POLAR;
     DVP->CR1 &= ~((RB_DVP_ALL_CLR)| RB_DVP_RCV_CLR);
     DVP->ROW_NUM = RGB565_ROW_NUM;               // rows
