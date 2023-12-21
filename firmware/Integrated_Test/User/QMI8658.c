@@ -1333,6 +1333,7 @@ void qmi8658_do_hw_selftest(int enSensor)
 
 unsigned char qmi8658_init(void)
 {
+	IIC_Init(200000,0x02); 
 	if(qmi8658_get_id() == 0x05)
 	{
 #if defined(QMI8658_USE_AMD)||defined(QMI8658_USE_NO_MOTION)||defined(QMI8658_USE_SIG_MOTION)

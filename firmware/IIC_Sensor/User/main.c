@@ -51,6 +51,7 @@ int main(void)
 
 	// QMC7983
 	// ²âÊÔ QMC7983 ÊÇ·ñ´æÔÚ
+	IIC_Init(200000,0x02); 
 	uint8_t i2c_addr = 0X2C;
 	uint8_t res = 0x80;
 	res = IIC_WriteLen(i2c_addr, 0x0A, 1, &res);
