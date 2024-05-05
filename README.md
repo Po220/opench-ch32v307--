@@ -1,6 +1,19 @@
 # openCH 赤菟 开发板 开发资源 v1.1.0
 
+## 开发资源
+
+- [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_ChiTu_v1.1.1.pdf)
+- [***openCH 赤菟开发板尺寸及元件位号图***](./doc/Dimension_openCH_ChiTu_v1.1.1.pdf)
+- [***openCH 赤菟开发板 3D 模型***](./doc/3d_openCH_ChiTu_v1.1.1_%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83.step)
+- [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
+- [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
+- [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
+- [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
+- [***QMI8658 芯片手册***](./doc/QMI8658A_Datasheet_Rev_A.pdf)
+- [***QMC7983 芯片手册***](./doc/QMC7983%20Datasheet%20-NCP-Rev1.0.pdf)
+
 - [openCH 赤菟 开发板 开发资源 v1.1.0](#opench-赤菟-开发板-开发资源-v110)
+	- [开发资源](#开发资源)
 	- [简介](#简介)
 		- [板载资源](#板载资源)
 		- [CH32V307VCT6](#ch32v307vct6)
@@ -17,7 +30,6 @@
 		- [RT-Thread Studio](#rt-thread-studio)
 		- [CMake](#cmake)
 	- [引脚分配](#引脚分配)
-	- [开发资源](#开发资源)
 
 ## 简介
 
@@ -328,15 +340,4 @@ MRS 的介绍和软件资源在：[***MRS 官网***](http://www.mounriver.com/)
 |                      | PD10    | FSMC_D15   | 重映射功能：USART3_CK/TIM9_CH2N                                   |
 |                      | PD11    | FSMC_A16   | 重映射功能：USART3_CTS/TIM9_CH2                                   |
 
-## 开发资源
-
-- [***openCH 赤菟开发板原理图***](./doc/SCH_openCH_ChiTu_v1.1.1.pdf)
-- [***openCH 赤菟开发板尺寸及元件位号图***](./doc/Dimension_openCH_ChiTu_v1.1.1.pdf)
-- [***openCH 赤菟开发板 3D 模型***](./doc/3d_openCH_ChiTu_v1.1.1_%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83.step)
-- [***CH32V307 介绍页面 (WCH)***](http://www.wch.cn/products/CH32V307.html)
-- [***CH32V307 沁恒官方例程（用于赤菟开发板时需修改）***](http://www.wch.cn/downloads/CH32V307EVT_ZIP.html)  
-- [***CH32V307 芯片手册 (WCH)***](http://www.wch.cn/downloads/CH32V20x_30xDS0_PDF.html)
-- [***CH32V307 参考手册 (WCH)***](http://www.wch.cn/downloads/CH32FV2x_V3xRM_PDF.html)
-- [***QMI8658 芯片手册***](./doc/QMI8658A_Datasheet_Rev_A.pdf)
-- [***QMC7983 芯片手册***](./doc/QMC7983%20Datasheet%20-NCP-Rev1.0.pdf)
   
