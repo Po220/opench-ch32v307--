@@ -27,27 +27,27 @@
 		<link>
 			<name>Core</name>
 			<type>2</type>
-			<locationURI>copy_PARENT/SRC/Core</locationURI>
+			<locationURI>PARENT-1-PROJECT_LOC/SRC/Core</locationURI>
 		</link>
 		<link>
 			<name>Debug</name>
 			<type>2</type>
-			<locationURI>copy_PARENT/SRC/Debug</locationURI>
+			<locationURI>PARENT-1-PROJECT_LOC/SRC/Debug</locationURI>
 		</link>
 		<link>
 			<name>Ld</name>
 			<type>2</type>
-			<locationURI>copy_PARENT/SRC/Ld</locationURI>
+			<locationURI>PARENT-1-PROJECT_LOC/SRC/Ld</locationURI>
 		</link>
 		<link>
 			<name>Peripheral</name>
 			<type>2</type>
-			<locationURI>copy_PARENT/SRC/Peripheral</locationURI>
+			<locationURI>PARENT-1-PROJECT_LOC/SRC/Peripheral</locationURI>
 		</link>
 		<link>
 			<name>Startup</name>
 			<type>2</type>
-			<locationURI>copy_PARENT/SRC/Startup</locationURI>
+			<locationURI>PARENT-1-PROJECT_LOC/SRC/Startup</locationURI>
 		</link>
 	</linkedResources>
 	<filteredResources>
@@ -61,10 +61,4 @@
 			</matcher>
 		</filter>
 	</filteredResources>
-	<variableList>
-		<variable>
-			<name>copy_PARENT</name>
-			<value>$%7BPARENT-1-PROJECT_LOC%7D</value>
-		</variable>
-	</variableList>
 </projectDescription>
